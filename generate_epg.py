@@ -4,14 +4,12 @@ import sys
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
-from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import requests
 
 API_URL = "https://persianagroup.com/api/v1/home"
 OUT = Path("epg.xml")
-SOURCE_TZ = ZoneInfo("Europe/London")  # Used only to validate the upstream API clock.
 IRAN_TZ = timezone(timedelta(hours=3, minutes=30))
 
 def xmltv_time(value):
@@ -63,40 +61,18 @@ def normalize_rows(rows):
     return clean
 
 
-def parse_persiana_api_timestamps(item, schedule_date):
-    """
-    Validate the API's Unix timestamps against its London-local date and
-    minute-of-day fields. Unix timestamps remain the canonical instants.
-    """
-    day = datetime.strptime(str(schedule_date), "%Y-%m-%d").date()
-    start_minute = int(item["start"])
-    end_minute = int(item["end"])
-    start_ts = int(item["startsAt"])
-    end_ts = int(item["endsAt"])
-
-    if start_minute < 0 or end_minute < 0:
-        raise ValueError("Invalid API minute range")
-    # The source clock resets its end-minute counter to 00:00 at midnight.
-    # Convert that wrapped value to minutes on the following calendar day.
-    if end_minute <= start_minute:
-        end_minute += 1440
-    if end_minute <= start_minute:
-        raise ValueError("Invalid API programme duration")
-
-    expected_start = datetime.combine(day, datetime.min.time()) + timedelta(minutes=start_minute)
-    expected_end = datetime.combine(day, datetime.min.time()) + timedelta(minutes=end_minute)
-    actual_start = datetime.fromtimestamp(start_ts, SOURCE_TZ).replace(tzinfo=None)
-    actual_end = datetime.fromtimestamp(end_ts, SOURCE_TZ).replace(tzinfo=None)
-
-    if actual_start != expected_start or actual_end != expected_end:
-        raise ValueError(
-            "API date/minute fields do not match Unix timestamps "
-            f"(expected {expected_start}–{expected_end}, got {actual_start}–{actual_end})"
-        )
-    if end_ts <= start_ts:
-        raise ValueError("API programme ends before it starts")
+def parse_persiana_api_timestamps(item):
+    """Use API Unix seconds as canonical instants; never infer a source timezone."""
+    try:
+        start_ts = int(item["startsAt"])
+        end_ts = int(item["endsAt"])
+    except (KeyError, TypeError, ValueError, OverflowError) as exc:
+        raise ValueError("Missing or invalid Unix timestamps") from exc
+    if start_ts <= 0 or end_ts <= start_ts:
+        raise ValueError("Invalid API programme interval")
+    if start_ts > 100_000_000_000 or end_ts > 100_000_000_000:
+        raise ValueError("API timestamps must be Unix seconds, not milliseconds")
     return start_ts, end_ts
-
 
 def load_previous_channel_rows(channel_id, now_ts=None):
     if now_ts is None:
@@ -175,8 +151,9 @@ def main():
     if data.get("stale") is True:
         raise RuntimeError("Persiana API marks this schedule as stale; keeping previous epg.xml")
     schedule_date = data.get("date")
-    # Fail closed if the source date is missing or malformed.
-    datetime.strptime(str(schedule_date), "%Y-%m-%d")
+    # Source date is informational; Unix timestamps determine every instant.
+    if schedule_date is not None:
+        datetime.strptime(str(schedule_date), "%Y-%m-%d")
 
     channels = data.get("channels") or []
     epg = data["epg"]
@@ -277,7 +254,7 @@ def main():
         for item in items:
             try:
                 # Validate full instants against the source's London-local date and clock.
-                start, end = parse_persiana_api_timestamps(item, schedule_date)
+                start, end = parse_persiana_api_timestamps(item)
                 accepted_api_items += 1
                 # Discard only programmes whose complete end instant has passed.
                 if end <= now_ts:
