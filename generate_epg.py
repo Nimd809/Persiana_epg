@@ -112,6 +112,8 @@ def import_bbc_persian_schedule(tv, channel_id):
         response = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PersianaEPG/1.0)"}, timeout=45)
         response.raise_for_status()
         soup = BeautifulSoup(response.content, "html.parser")
+        if offset == 0:
+            print("BBC DEBUG", response.status_code, len(response.content), soup.title.get_text(strip=True) if soup.title else "none", repr(soup.get_text(" ", strip=True)[:1000]))
         time_pattern = r"(\d{2}:\d{2})\s*GMT"
         seen = set()
         for time_node in soup.find_all(string=re.compile(r"\b\d{2}:\d{2}\b")):
