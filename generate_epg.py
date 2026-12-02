@@ -103,63 +103,73 @@ def import_voa_schedule(tv, channel_id):
     return rows
 
 def import_bbc_persian_schedule(tv, channel_id):
-    base = "https://wspartners.bbc.com/schedules/bbc_persian_tv/day/"
-    today = datetime.now(timezone.utc).date()
     rows = []
+    api_url = "https://programmes.api.bbc.com/nitro/api/schedules"
     for offset in range(7):
-        schedule_date = today + timedelta(days=offset)
-        url = base + schedule_date.isoformat()
-        response = requests.get(url, headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-            "Accept-Language": "en-GB,en;q=0.9,fa;q=0.8",
-            "Referer": "https://wspartners.bbc.com/",
-        }, timeout=25)
+        schedule_date = datetime.now(timezone.utc).date() + timedelta(days=offset)
+        params = {
+            "sid": "bbc_persian_tv",
+            "schedule_day": schedule_date.isoformat(),
+            "sort": "scheduled_start",
+            "sort_direction": "asc",
+            "page_size": 100,
+            "mixin": "titles",
+        }
+        response = requests.get(api_url, params=params, headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+            "Accept": "application/json",
+            "Referer": "https://www.bbc.com/",
+        }, timeout=20)
         response.raise_for_status()
-        soup = BeautifulSoup(response.content, "html.parser")
-        if offset == 0:
-            print("BBC DEBUG", response.status_code, len(response.content), soup.title.get_text(strip=True) if soup.title else "none", repr(soup.get_text(" ", strip=True)[:1000]))
-        time_pattern = r"(\d{2}:\d{2})\s*GMT"
+        payload = response.json()
+        broadcasts = []
+
+        def collect(value):
+            if isinstance(value, dict):
+                start_value = value.get("scheduled_start") or value.get("start")
+                end_value = value.get("scheduled_end") or value.get("end")
+                if start_value and end_value:
+                    item = value.get("item") or value.get("programme") or value.get("broadcast") or {}
+                    if not isinstance(item, dict):
+                        item = {}
+                    title = item.get("title") or value.get("title")
+                    if isinstance(title, dict):
+                        title = title.get("text") or title.get("title")
+                    if not title and isinstance(value.get("titles"), dict):
+                        title = value["titles"].get("primary_title") or value["titles"].get("title")
+                    description = item.get("short_synopsis") or item.get("synopsis") or item.get("description") or value.get("description") or ""
+                    try:
+                        start_dt = datetime.fromisoformat(str(start_value).replace("Z", "+00:00"))
+                        end_dt = datetime.fromisoformat(str(end_value).replace("Z", "+00:00"))
+                        if start_dt.tzinfo is None:
+                            start_dt = start_dt.replace(tzinfo=timezone.utc)
+                        if end_dt.tzinfo is None:
+                            end_dt = end_dt.replace(tzinfo=timezone.utc)
+                        if title:
+                            broadcasts.append((start_dt, end_dt, str(title), str(description)))
+                    except (TypeError, ValueError):
+                        pass
+                for child in value.values():
+                    collect(child)
+            elif isinstance(value, list):
+                for child in value:
+                    collect(child)
+
+        collect(payload)
         seen = set()
-        for time_node in soup.find_all(string=re.compile(r"\b\d{2}:\d{2}\b")):
-            container = nearest_schedule_container(time_node.parent, time_pattern, duration_required=True)
-            if container is None:
-                continue
-            text = normalize_digits(container.get_text(" ", strip=True))
-            time_match = re.search(time_pattern, text)
-            duration_match = re.search(r"\b(\d{2}):(\d{2}):(\d{2})\b", text)
-            if not time_match or not duration_match:
-                continue
-            title_node = container.find(["h2", "h3", "h4", "h5"])
-            if title_node is None:
-                links = [a for a in container.find_all("a") if a.get_text(" ", strip=True)]
-                title_node = links[0] if links else None
-            if title_node is None:
-                continue
-            title = title_node.get_text(" ", strip=True)
-            if not title:
-                continue
-            key = (time_match.group(1), title)
+        for start_dt, end_dt, title, description in broadcasts:
+            key = (start_dt.isoformat(), end_dt.isoformat(), title)
             if key in seen:
                 continue
             seen.add(key)
-            hour, minute = map(int, time_match.group(1).split(":"))
-            duration = timedelta(hours=int(duration_match.group(1)), minutes=int(duration_match.group(2)), seconds=int(duration_match.group(3)))
-            start = datetime.combine(schedule_date, datetime.min.time(), tzinfo=timezone.utc).replace(hour=hour, minute=minute)
-            end = start + duration
-            description = ""
-            for paragraph in container.find_all("p"):
-                candidate = paragraph.get_text(" ", strip=True)
-                if candidate and candidate != title:
-                    description = candidate
-                    break
-            node = append_external_programme(tv, channel_id, start, end, title, description)
+            node = append_external_programme(tv, channel_id, start_dt, end_dt, title, description)
             if node is not None:
-                rows.append((int(start.timestamp()), int(end.timestamp()), node))
+                rows.append((int(start_dt.timestamp()), int(end_dt.timestamp()), node))
+
     if len(rows) < 20:
-        raise RuntimeError(f"Only {len(rows)} BBC Persian schedule entries parsed across 7 days; refusing incomplete import")
+        raise RuntimeError(f"BBC schedule API returned only {len(rows)} usable broadcasts for 7 days")
     rows.sort(key=lambda row: (row[0], row[1]))
-    print(f"Imported {len(rows)} BBC Persian programmes across 7 days")
+    print(f"Imported {len(rows)} BBC Persian programmes from BBC Nitro schedule API")
     return rows
 
 
