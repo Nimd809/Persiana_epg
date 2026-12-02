@@ -12,9 +12,13 @@ API_URL = "https://persianagroup.com/api/v1/home"
 OUT = Path("epg.xml")
 IRAN_TZ = timezone(timedelta(hours=3, minutes=30))
 
+EPG_SHIFT_SECONDS = 3 * 60 * 60 + 30 * 60
+
+
 def xmltv_time(value):
-    """Render every XMLTV instant as Iran local time (fixed UTC+03:30)."""
-    return datetime.fromtimestamp(int(value), tz=IRAN_TZ).strftime("%Y%m%d%H%M%S +0330")
+    """Shift all programme instants forward by 3h30, then render in Iran time."""
+    shifted = int(value) + EPG_SHIFT_SECONDS
+    return datetime.fromtimestamp(shifted, tz=IRAN_TZ).strftime("%Y%m%d%H%M%S +0330")
 
 
 def parse_xmltv_timestamp(value):
