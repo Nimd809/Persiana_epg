@@ -380,3 +380,21 @@ def main():
         appended += 1
 
 
+    tv = merged
+    channel_ids = {node.get("id") for node in tv.findall("channel")}
+    for node in tv.findall("programme"):
+        if node.get("channel") not in channel_ids:
+            raise RuntimeError(f"Programme references unknown channel: {node.get('channel')}")
+    emitted = len(tv.findall("programme"))
+    print(
+        f"Smart merge: retained {retained_history} completed history entries and "
+        f"{retained_fallback} fallback entries; appended {appended} fresh current/future "
+        f"programmes; total={emitted}"
+    )
+
+    ET.indent(tv, space="  ")
+    ET.ElementTree(tv).write(OUT, encoding="utf-8", xml_declaration=True)
+    print(f"Generated {OUT}: {len(known)} channels, {emitted} programmes; API date={data.get('date')}, builtAt={data.get('builtAt')}")
+
+if __name__ == "__main__":
+    main()
