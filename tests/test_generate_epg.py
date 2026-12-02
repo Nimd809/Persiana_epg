@@ -2,7 +2,7 @@ import unittest
 from datetime import datetime, timezone
 from xml.etree import ElementTree as ET
 
-from generate_epg import normalize_rows, parse_persiana_api_timestamps, parse_xmltv_timestamp, xmltv_time
+from generate_epg import normalize_rows, parse_persiana_api_timestamps, xmltv_time
 
 
 class PersianaTimeTests(unittest.TestCase):
@@ -27,22 +27,22 @@ class PersianaTimeTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 parse_persiana_api_timestamps(item)
 
-    def test_xmltv_time_keeps_iran_wall_clock_for_london_pvr(self):
+    def test_xmltv_time_preserves_source_clock_for_london_pvr(self):
         cases = [
-            ("2026-12-02T20:30:00", "20261203000000 +0000"),
-            ("2026-12-03T00:00:00", "20261203033000 +0000"),
-            ("2026-07-02T19:30:00", "20260702230000 +0000"),
+            ("2026-12-02T20:30:00", "20261202203000 +0000"),
+            ("2026-12-03T00:00:00", "20261203000000 +0000"),
+            ("2026-07-02T19:30:00", "20260702193000 +0000"),
         ]
         for instant_text, expected in cases:
             self.assertEqual(xmltv_time(self.epoch(instant_text)), expected)
 
-    def test_normalize_rows_writes_iran_wall_clock_to_both_boundaries(self):
+    def test_normalize_rows_writes_source_clock_to_both_boundaries(self):
         instant = self.epoch("2026-12-02T20:30:00")
         node = ET.Element("programme")
-        ET.SubElement(node, "title").text = "Midnight"
+        ET.SubElement(node, "title").text = "Programme"
         rows = normalize_rows([(instant, instant + 3600, node)])
-        self.assertEqual(rows[0][2].get("start"), "20261203000000 +0000")
-        self.assertEqual(rows[0][2].get("stop"), "20261203010000 +0000")
+        self.assertEqual(rows[0][2].get("start"), "20261202203000 +0000")
+        self.assertEqual(rows[0][2].get("stop"), "20261202213000 +0000")
 
     def test_overlap_truncates_previous_entry_without_reopening_it(self):
         a = ET.Element("programme")
