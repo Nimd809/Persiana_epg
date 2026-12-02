@@ -96,18 +96,18 @@
     <display-name xml:lang="en">MBC Persia</display-name>
     <display-name xml:lang="fa">ام‌بی‌سی پرشیا</display-name>
   </channel>
-  <programme start="20261202233000 +0330" stop="20261203031700 +0330" channel="fight">
+  <programme start="20261202200000 +0330" stop="20261202234700 +0330" channel="fight">
     <title xml:lang="fa">مسابقات جودو PGF</title>
     <desc xml:lang="fa">https://m.youtube.com/watch?v=wSLljLsVTdc&amp;pp=ygUIUGdmIGp1ZG8%3D&amp;ra=m</desc>
     <category xml:lang="fa">مسابقه ورزشی</category>
   </programme>
-  <programme start="20261203013000 +0330" stop="20261203043000 +0330" channel="Podcast">
+  <programme start="20261202220000 +0330" stop="20261203010000 +0330" channel="Podcast">
     <title xml:lang="fa">هوش مصنوعی در پزشکی؛ تحولی در درمان بیماران و کشف داروهای جدید</title>
     <title xml:lang="en">AI in healthcare: the potential to transform patient care and drug discovery</title>
     <desc xml:lang="fa">https://www.youtube.com/watch?v=iXVNe9yoIX0</desc>
     <category xml:lang="fa">تاک‌شو</category>
   </programme>
-  <programme start="20261203020000 +0330" stop="20261203035300 +0330" channel="cinema">
+  <programme start="20261202223000 +0330" stop="20261203002300 +0330" channel="cinema">
     <title xml:lang="fa">محاکمهٔ شبکه‌های اجتماعی</title>
     <title xml:lang="en">The Social Reckoning</title>
     <desc xml:lang="fa">فرانسیس هاوگن، مهندس جوان فیسبوک، با کمک جف هوروویتز، خبرنگار وال‌استریت ژورنال، وارد مسیری خطرناک می‌شود که به افشای پنهان‌ترین رازهای این شبکه اجتماعی می‌انجامد.</desc>
@@ -118,7 +118,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg" />
   </programme>
-  <programme start="20261203020000 +0330" stop="20261203023000 +0330" channel="plus">
+  <programme start="20261202223000 +0330" stop="20261202230000 +0330" channel="plus">
     <title xml:lang="fa">کارآگاه چن ۲</title>
     <title xml:lang="en">Detective Chen 2</title>
     <desc xml:lang="fa">در شانگهای دهه ۱۹۳۰، قهرمانی که به‌اشتباه محکوم شده از مرگ می‌گریزد و توطئه‌ای مرگبار را فاش می‌کند؛ او با دشمنان می‌جنگد و نقشه‌ای خارجی را برملا می‌سازد که کشورش را تهدید می‌کند.</desc>
@@ -129,13 +129,13 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/yJjVE6MBMfqy7PE6i9iBqdl4eP2.jpg" />
   </programme>
-  <programme start="20261203023000 +0330" stop="20261203040500 +0330" channel="MBC.Persia.ir">
+  <programme start="20261202230000 +0330" stop="20261203003500 +0330" channel="MBC.Persia.ir">
     <title>Palido</title>
     <desc>A wife and brother murdered. A daughter gone missing. Pushed beyond the unthinkable, an attorney with a military past becomes unstoppable as he hunts the gang that destroyed his family.
 </desc>
     <icon src="https://shahid.mbc.net/mediaObject/2d89c577-b08a-46ec-a2d2-d109fe0636ce?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203023000 +0330" stop="20261203034500 +0330" channel="iranintl.iitv">
+  <programme start="20261202230000 +0330" stop="20261203001500 +0330" channel="iranintl.iitv">
     <title lang="fa">برنامه با کامبیز حسینی</title>
     <desc lang="fa">«برنامه» روایات نادرست جمهوری اسلامی و قدرتمندان را گاهی با زبان طنز، گاهی با به‌رخ کشیدن اشتباهات، و با روایت خبرنگاران و مهمانان به چالش می‌کشد. ما صدای مردم را در «برنامه» خواهیم داشت. «برنامه» از هیچ گروه یا حزب سیاسی جانبداری نمی‌کند. ما از ارزش‌های جهانی مانند دموکراسی، آزادی بیان و کرامت انسانی دفاع می‌کنیم. «برنامه» ریاکاری، فساد و سوء‌استفاده از قدرت را به چالش می‌کشد و تمرکز اصلی آن بر ع</desc>
     <category lang="en">Talk</category>
@@ -143,7 +143,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/98c8db98658ec0febb5c10c8fbfe2ef53c984eb1-450x253.jpg" />
     <url>https://www.iranintl.com/fa/program/the-kambiz-show</url>
   </programme>
-  <programme start="20261203023000 +0330" stop="20261203025400 +0330" channel="junior">
+  <programme start="20261202230000 +0330" stop="20261202232400 +0330" channel="junior">
     <title xml:lang="fa">قصه‌های حماسی کاپیتان زیرشلواری</title>
     <title xml:lang="en">The Epic Tales of Captain Underpants</title>
     <sub-title xml:lang="fa">کاپیتان زیرشلواری و گُوِه نگران‌کنندهٔ جنگ‌افروزانِ آب</sub-title>
@@ -156,7 +156,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/hLaK7YPB4VofyDyBcztee8CbnHH.jpg" />
   </programme>
-  <programme start="20261203023000 +0330" stop="20261203043000 +0330" channel="plus">
+  <programme start="20261202230000 +0330" stop="20261203010000 +0330" channel="plus">
     <title xml:lang="fa">آقای ایکس</title>
     <title xml:lang="en">Mr. X</title>
     <desc xml:lang="fa">این داستان درباره پرونده‌های یک سازمان اطلاعاتی مخفی است که با عملیات پنهانی، پنج تهدید بزرگ ملی را خنثی می‌کند.</desc>
@@ -167,7 +167,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/7aqx7T9FNu1HPCyb0CBjJtjshoU.jpg" />
   </programme>
-  <programme start="20261203030000 +0330" stop="20261203032100 +0330" channel="junior">
+  <programme start="20261202233000 +0330" stop="20261202235100 +0330" channel="junior">
     <title xml:lang="fa">لاک‌پشت‌های نینجای جهش‌یافته نوجوان</title>
     <title xml:lang="en">Teenage Mutant Ninja Turtles</title>
     <sub-title xml:lang="fa">بازگشت نیروهای عدالت</sub-title>
@@ -180,7 +180,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg" />
   </programme>
-  <programme start="20261203033000 +0330" stop="20261203041700 +0330" channel="China">
+  <programme start="20261203000000 +0330" stop="20261203004700 +0330" channel="China">
     <title xml:lang="fa">نظارت طولانی</title>
     <title xml:lang="en">The Long Watch</title>
     <sub-title xml:lang="fa">قسمت ۳</sub-title>
@@ -193,7 +193,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" />
   </programme>
-  <programme start="20261203033000 +0330" stop="20261203041700 +0330" channel="docs">
+  <programme start="20261203000000 +0330" stop="20261203004700 +0330" channel="docs">
     <title xml:lang="fa">رازهای اقیانوس‌ها</title>
     <title xml:lang="en">Drain the Oceans</title>
     <sub-title xml:lang="fa">جهان‌های گمشدهٔ مدیترانه</sub-title>
@@ -206,7 +206,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/fif5p0FxXFCIuasdjkwyOaI3xxo.jpg" />
   </programme>
-  <programme start="20261203033000 +0330" stop="20261203035100 +0330" channel="junior">
+  <programme start="20261203000000 +0330" stop="20261203002100 +0330" channel="junior">
     <title xml:lang="fa">داک‌تیلز</title>
     <title xml:lang="en">DuckTales</title>
     <sub-title xml:lang="fa">تولدت مبارک، دوفوس دریک!</sub-title>
@@ -219,7 +219,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg" />
   </programme>
-  <programme start="20261203033000 +0330" stop="20261203033200 +0330" channel="korea">
+  <programme start="20261203000000 +0330" stop="20261203000200 +0330" channel="korea">
     <title xml:lang="fa">پارتنر خوب</title>
     <title xml:lang="en">Good Partner</title>
     <sub-title xml:lang="fa">قسمت ۷</sub-title>
@@ -232,7 +232,7 @@
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-317062.20261125-073441.jpg" />
   </programme>
-  <programme start="20261203033000 +0330" stop="20261203041500 +0330" channel="medical">
+  <programme start="20261203000000 +0330" stop="20261203004500 +0330" channel="medical">
     <title xml:lang="fa">۹۹۹: تماس اضطراری</title>
     <title xml:lang="en">999: Emergency Call Out</title>
     <sub-title xml:lang="fa">قسمت ۸</sub-title>
@@ -245,7 +245,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/ckHTTYFoEtyggk1Pn8N1crxuriz.jpg" />
   </programme>
-  <programme start="20261203033000 +0330" stop="20261203042800 +0330" channel="reality">
+  <programme start="20261203000000 +0330" stop="20261203005800 +0330" channel="reality">
     <title xml:lang="fa">نقشه شیطان</title>
     <title xml:lang="en">The Devil's Plan</title>
     <sub-title xml:lang="fa">قسمت ششم</sub-title>
@@ -258,7 +258,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/jNY6UVgvKz03yrSgCflkF5NF25K.jpg" />
   </programme>
-  <programme start="20261203033000 +0330" stop="20261203044000 +0330" channel="turkey">
+  <programme start="20261203000000 +0330" stop="20261203011000 +0330" channel="turkey">
     <title xml:lang="fa">ولیعهد</title>
     <title xml:lang="en">Crown Prince</title>
     <sub-title xml:lang="fa">قسمت ۹</sub-title>
@@ -271,7 +271,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/7kc0Mr2bRCpzIexZqq0ALnamvvY.jpg" />
   </programme>
-  <programme start="20261203034500 +0330" stop="20261203040000 +0330" channel="iranintl.iitv">
+  <programme start="20261203001500 +0330" stop="20261203003000 +0330" channel="iranintl.iitv">
     <title lang="fa">اقتصاد و بازار</title>
     <desc lang="fa">در اقتصاد و بازار، از شنبه تا چهارشنبه با تیمی از برجسته‌ترین خبرنگاران و تحلیلگران اقتصادی، واقعیت‌های اقتصاد ایران را با نگاهی به تازه‌ترین خبرهای این حوزه، به خانه شما می‌آوریم</desc>
     <category lang="en">Talk</category>
@@ -279,7 +279,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/4d78baada536ff28f5767de69ad3c59323ab5c0b-450x253.png" />
     <url>https://www.iranintl.com/fa/program/economics-daily</url>
   </programme>
-  <programme start="20261203040000 +0330" stop="20261203043000 +0330" channel="iranintl.iitv">
+  <programme start="20261203003000 +0330" stop="20261203010000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -287,7 +287,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261203040000 +0330" stop="20261203042200 +0330" channel="junior">
+  <programme start="20261203003000 +0330" stop="20261203005200 +0330" channel="junior">
     <title xml:lang="fa">بن ۱۰: اومنیورس</title>
     <title xml:lang="en">Ben 10: Omniverse</title>
     <sub-title xml:lang="fa">مهمانی هیولایی دیوانه‌وار</sub-title>
@@ -300,11 +300,11 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/Re9I5tauOspaJxYCIqRqavKT4F.jpg" />
   </programme>
-  <programme start="20261203040500 +0330" stop="20261203043000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203003500 +0330" stop="20261203010000 +0330" channel="MBC.Persia.ir">
     <title>Celebrity Scoop</title>
     <desc>Celebrity Scoop offers an insight into the lives of the world’s biggest celebrities, bringing all the juicy gossip straight to your screen.</desc>
   </programme>
-  <programme start="20261203043000 +0330" stop="20261203044300 +0330" channel="China">
+  <programme start="20261203010000 +0330" stop="20261203011300 +0330" channel="China">
     <title xml:lang="fa">تجدید دیدار در گذر زمان</title>
     <title xml:lang="en">Reunion Across Time</title>
     <sub-title xml:lang="fa">قسمت ۵</sub-title>
@@ -317,17 +317,17 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" />
   </programme>
-  <programme start="20261203043000 +0330" stop="20261203050000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203010000 +0330" stop="20261203013000 +0330" channel="MBC.Persia.ir">
     <title>Making The Movies</title>
     <desc>Making The Movies tells you all there is to know about how films come to life, from cool technics and engaging themes to all the production trends from Hollywood.</desc>
   </programme>
-  <programme start="20261203043000 +0330" stop="20261203070000 +0330" channel="Podcast">
+  <programme start="20261203010000 +0330" stop="20261203033000 +0330" channel="Podcast">
     <title xml:lang="fa">بازگشت جنسن هوانگ، GTA VI و جنجال برند رودِ هیلی بیبر</title>
     <title xml:lang="en">Jensen Huang Returns, GTA VI &amp; Hailey Bieber’s Rhode Rage</title>
     <desc xml:lang="fa">https://www.youtube.com/watch?v=1rponSUD1L8</desc>
     <category xml:lang="fa">تاک‌شو</category>
   </programme>
-  <programme start="20261203043000 +0330" stop="20261203060800 +0330" channel="cinema">
+  <programme start="20261203010000 +0330" stop="20261203023800 +0330" channel="cinema">
     <title xml:lang="fa">مرغ دریایی</title>
     <title xml:lang="en">The Seagull</title>
     <desc xml:lang="fa">در عمارتی کنار دریاچه، مثلث عشقی میان ایرینا، دیوای افسانه‌ای، معشوقش بوریس و نینا، دختر جوان و معصوم، شکل می‌گیرد.</desc>
@@ -338,12 +338,12 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/6nVjSIUScmDScEEfnc7i0eSBthc.jpg" />
   </programme>
-  <programme start="20261203043000 +0330" stop="20261203051500 +0330" channel="iranintl.iitv">
+  <programme start="20261203010000 +0330" stop="20261203014500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203043000 +0330" stop="20261203044100 +0330" channel="junior">
+  <programme start="20261203010000 +0330" stop="20261203011100 +0330" channel="junior">
     <title xml:lang="fa">مستر بین</title>
     <title xml:lang="en">Mr. Bean</title>
     <desc xml:lang="fa">ماجراهای روزمره و پرفرازونشیب آقای بینِ تنها، ساده‌دل اما زیرک، که با کمک دوست همیشگی‌اش تدی از یک دردسر به دردسر بعدی می‌افتد و برای ساده‌ترین مشکلات، راه‌حل‌های عجیب و پیچیده پیدا می‌کند.</desc>
@@ -354,7 +354,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg" />
   </programme>
-  <programme start="20261203043000 +0330" stop="20261203053000 +0330" channel="plus">
+  <programme start="20261203010000 +0330" stop="20261203020000 +0330" channel="plus">
     <title xml:lang="fa">ژاکت زردها</title>
     <title xml:lang="en">Yellowjackets</title>
     <sub-title xml:lang="fa">دایرهٔ کامل</sub-title>
@@ -367,7 +367,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg" />
   </programme>
-  <programme start="20261203044500 +0330" stop="20261203053500 +0330" channel="family">
+  <programme start="20261203011500 +0330" stop="20261203020500 +0330" channel="family">
     <title xml:lang="fa">چرخ زمان</title>
     <title xml:lang="en">The Wheel of Time</title>
     <desc xml:lang="fa">دربارهٔ زنی به نام موارین از سازمان آیس سدای است، که با گروهی از افرادی سفر می‌کند که معتقد به تناسخ شخصی هستند که موجب نجات یا نابودی بشریت خواهد شد.</desc>
@@ -379,7 +379,7 @@
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68345.20261120-001842.jpg" />
   </programme>
-  <programme start="20261203044500 +0330" stop="20261203052800 +0330" channel="medical">
+  <programme start="20261203011500 +0330" stop="20261203015800 +0330" channel="medical">
     <title xml:lang="fa">تیم پزشکی شیکاگو</title>
     <title xml:lang="en">Chicago Med</title>
     <sub-title xml:lang="fa">داستان‌هایی که برای خودمان می‌گوییم</sub-title>
@@ -392,7 +392,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" />
   </programme>
-  <programme start="20261203044500 +0330" stop="20261203053000 +0330" channel="series">
+  <programme start="20261203011500 +0330" stop="20261203020000 +0330" channel="series">
     <title xml:lang="fa">۹۱۱</title>
     <title xml:lang="en">9-1-1</title>
     <desc xml:lang="fa">داستان نیروهای موقعیت‌های ویژه که سریعاً و به‌عنوان اولین واحد به موقعیت اعزام می‌شوند تا با بدترین و وخیم‌ترین وضعیت‌ها دست و پنجه نرم کنند.</desc>
@@ -404,11 +404,11 @@
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-52767.20260826-101409.jpg" />
   </programme>
-  <programme start="20261203050000 +0330" stop="20261203053000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203013000 +0330" stop="20261203020000 +0330" channel="MBC.Persia.ir">
     <title>The Football Review</title>
     <desc>Innovative, bold and provocative, The Football Review illustrates what's influencing results and developments in all European leagues and internationals.</desc>
   </programme>
-  <programme start="20261203050000 +0330" stop="20261203060000 +0330" channel="docs">
+  <programme start="20261203013000 +0330" stop="20261203023000 +0330" channel="docs">
     <title xml:lang="fa">تشخیص اشتباه من</title>
     <title xml:lang="en">My Misdiagnosis</title>
     <sub-title xml:lang="fa">ویتنی و کلی</sub-title>
@@ -418,7 +418,7 @@
     <episode-num system="onscreen">S01E08</episode-num>
     <icon src="https://image.tmdb.org/t/p/w300/zGTHe94xlS0bY3XzcyeM7R9rRtM.jpg" />
   </programme>
-  <programme start="20261203050000 +0330" stop="20261203052300 +0330" channel="junior">
+  <programme start="20261203013000 +0330" stop="20261203015300 +0330" channel="junior">
     <title xml:lang="fa">نگهبان شیر</title>
     <title xml:lang="en">The Lion Guard</title>
     <sub-title xml:lang="fa">بازگشت به سرزمینِ غرور</sub-title>
@@ -431,7 +431,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/AtDL8ZrOZxW1jakT2R3LcMdLvQD.jpg" />
   </programme>
-  <programme start="20261203050000 +0330" stop="20261203060400 +0330" channel="korea">
+  <programme start="20261203013000 +0330" stop="20261203023400 +0330" channel="korea">
     <title xml:lang="fa">دکتر ایکس</title>
     <title xml:lang="en">Doctor X: Mafia in White</title>
     <sub-title xml:lang="fa">قسمت ۵</sub-title>
@@ -444,7 +444,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/nDDVzQfv95PGwj9nV2fJvUrkcvU.jpg" />
   </programme>
-  <programme start="20261203050000 +0330" stop="20261203054200 +0330" channel="reality">
+  <programme start="20261203013000 +0330" stop="20261203021200 +0330" channel="reality">
     <title xml:lang="fa">محو کردن</title>
     <title xml:lang="en">Wipeout</title>
     <sub-title xml:lang="fa">اضطراری در پنیر</sub-title>
@@ -457,7 +457,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/eU9W6rliGjyyPFndxVaugCzKaId.jpg" />
   </programme>
-  <programme start="20261203050000 +0330" stop="20261203061500 +0330" channel="turkey">
+  <programme start="20261203013000 +0330" stop="20261203024500 +0330" channel="turkey">
     <title xml:lang="fa">بهار</title>
     <title xml:lang="en">Bahar</title>
     <sub-title xml:lang="fa">قسمت ۳۲</sub-title>
@@ -470,12 +470,12 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" />
   </programme>
-  <programme start="20261203051500 +0330" stop="20261203053000 +0330" channel="iranintl.iitv">
+  <programme start="20261203014500 +0330" stop="20261203020000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203053000 +0330" stop="20261203061600 +0330" channel="China">
+  <programme start="20261203020000 +0330" stop="20261203024600 +0330" channel="China">
     <title xml:lang="fa">پادشاه کمدی</title>
     <title xml:lang="en">King of Comedy</title>
     <sub-title xml:lang="fa">قسمت سیزدهم</sub-title>
@@ -488,11 +488,11 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/dnzBSFuqgLjP8pyuWEvnQpF322c.jpg" />
   </programme>
-  <programme start="20261203053000 +0330" stop="20261203070000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203020000 +0330" stop="20261203033000 +0330" channel="MBC.Persia.ir">
     <title>Shark Tale</title>
     <desc>Oscar, a fast-talking little fish, and Lenny, a great white shark with a sensitive side, become the most unlikely of friends when a great white lie turns Oscar into an improbable hero and the truth about Lenny makes him an outcast.</desc>
   </programme>
-  <programme start="20261203053000 +0330" stop="20261203063000 +0330" channel="Voyage">
+  <programme start="20261203020000 +0330" stop="20261203030000 +0330" channel="Voyage">
     <title xml:lang="fa">ماجراجویی در طبیعت با بیر گریلز</title>
     <title xml:lang="en">Running Wild with Bear Grylls</title>
     <desc xml:lang="fa">بیر گریلز همراه با چهره های مشهور راهی برخی از دورافتاده ترین و خشن ترین نقاط جهان می شود تا در سفرهایی پرخطر با شرایط سخت، مسیرهای دشوار و چالش های بقا روبه رو شوند و توان جسمی و روحی خود را به آزمون بگذارند ...</desc>
@@ -504,7 +504,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/Au3cmwMLwmlvqe8a611Z0KYZ0Ho.jpg" />
   </programme>
-  <programme start="20261203053000 +0330" stop="20261203061500 +0330" channel="comedy">
+  <programme start="20261203020000 +0330" stop="20261203024500 +0330" channel="comedy">
     <title xml:lang="fa">کوچه آقاقیا</title>
     <title xml:lang="en">Kooche Aghaghia</title>
     <sub-title xml:lang="fa">قسمت ۲۸</sub-title>
@@ -514,12 +514,12 @@
     <episode-num system="onscreen">S01E22</episode-num>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" />
   </programme>
-  <programme start="20261203053000 +0330" stop="20261203054500 +0330" channel="iranintl.iitv">
+  <programme start="20261203020000 +0330" stop="20261203021500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203054500 +0330" stop="20261203063000 +0330" channel="iranintl.iitv">
+  <programme start="20261203021500 +0330" stop="20261203030000 +0330" channel="iranintl.iitv">
     <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
     <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
     <category lang="en">Talk</category>
@@ -527,7 +527,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
     <url>https://www.iranintl.com/fa/program/talk-show</url>
   </programme>
-  <programme start="20261203060000 +0330" stop="20261203070000 +0330" channel="family">
+  <programme start="20261203023000 +0330" stop="20261203033000 +0330" channel="family">
     <title xml:lang="fa">وان پیس</title>
     <title xml:lang="en">One Piece</title>
     <desc xml:lang="fa">در دنیای دریانوردی، یک کاپیتان دزد دریایی جوان به همراه خدمه خود برای رسیدن به عنوان پادشاه دزدان دریایی و کشف گنج اسطوره ای معروف به "One Piece" حرکت می کند</desc>
@@ -539,7 +539,7 @@
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-69985.20261130-132103.jpg" />
   </programme>
-  <programme start="20261203060000 +0330" stop="20261203064300 +0330" channel="medical">
+  <programme start="20261203023000 +0330" stop="20261203031300 +0330" channel="medical">
     <title xml:lang="fa">نیو آمستردام</title>
     <title xml:lang="en">New Amsterdam</title>
     <sub-title xml:lang="fa">کار ناتمام</sub-title>
@@ -552,7 +552,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/jsH4AeGZn5Q6h314A3OTUHKxHhR.jpg" />
   </programme>
-  <programme start="20261203060000 +0330" stop="20261203074000 +0330" channel="reality">
+  <programme start="20261203023000 +0330" stop="20261203041000 +0330" channel="reality">
     <title xml:lang="fa">اجرای زنده کینگ گنو در توکیو دوم</title>
     <title xml:lang="en">King Gnu Live at TOKYO DOME</title>
     <desc xml:lang="fa">اولین اجرای King Gnu در توکیو دوم، اوج پنج سال فعالیتشان بود؛ کنسرتی دو روزه که نزدیک به ۱۰۰ هزار نفر را کشاند و با اجرای نفس‌گیر ۲۴ آهنگ، از هیت‌های قدیمی تا جدید، به خاطره‌ای فراموش‌نشدنی بدل شد.</desc>
@@ -563,7 +563,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/Xy5P0M5il64DBeapjeTx5r9eEA.jpg" />
   </programme>
-  <programme start="20261203060000 +0330" stop="20261203064300 +0330" channel="series">
+  <programme start="20261203023000 +0330" stop="20261203031300 +0330" channel="series">
     <title xml:lang="fa">فلش</title>
     <title xml:lang="en">The Flash</title>
     <sub-title xml:lang="fa">رستاخیز</sub-title>
@@ -576,7 +576,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/uDnx0j18nFM4JFLMviF3GK1biTF.jpg" />
   </programme>
-  <programme start="20261203063000 +0330" stop="20261203070900 +0330" channel="China">
+  <programme start="20261203030000 +0330" stop="20261203033900 +0330" channel="China">
     <title xml:lang="fa">ملاقات با شما</title>
     <title xml:lang="en">Meeting You</title>
     <sub-title xml:lang="fa">آشنایی با تو</sub-title>
@@ -589,19 +589,19 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" />
   </programme>
-  <programme start="20261203063000 +0330" stop="20261203073000 +0330" channel="docs">
+  <programme start="20261203030000 +0330" stop="20261203040000 +0330" channel="docs">
     <title xml:lang="fa">اسلاید</title>
     <desc xml:lang="fa">هر قاب عکس قصه‌ای دارد</desc>
     <category xml:lang="fa">برنامه تلویزیونی</category>
     <episode-num system="onscreen">S01E11</episode-num>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-67448.20261129-224605.jpg" />
   </programme>
-  <programme start="20261203063000 +0330" stop="20261203064500 +0330" channel="iranintl.iitv">
+  <programme start="20261203030000 +0330" stop="20261203031500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203063000 +0330" stop="20261203073400 +0330" channel="korea">
+  <programme start="20261203030000 +0330" stop="20261203040400 +0330" channel="korea">
     <title xml:lang="fa">منو به وجد بیار</title>
     <title xml:lang="en">Love in Disguise</title>
     <sub-title xml:lang="fa">قسمت اول</sub-title>
@@ -614,7 +614,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/c9DEtqCDZBPL9i06WmbDrcndrBy.jpg" />
   </programme>
-  <programme start="20261203063000 +0330" stop="20261203071500 +0330" channel="turkey">
+  <programme start="20261203030000 +0330" stop="20261203034500 +0330" channel="turkey">
     <title xml:lang="fa">خانواده</title>
     <title xml:lang="en">The Family</title>
     <sub-title xml:lang="fa">قسمت سیزدهم</sub-title>
@@ -627,13 +627,13 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/o1FRgsUSD0mqrmwZtCDtGmZbCh3.jpg" />
   </programme>
-  <programme start="20261203064500 +0330" stop="20261203081500 +0330" channel="Voyage">
+  <programme start="20261203031500 +0330" stop="20261203044500 +0330" channel="Voyage">
     <title xml:lang="fa">فیلیپینِ ناشناخته</title>
     <title xml:lang="en">UNSEEN PHILIPPINES</title>
     <desc xml:lang="fa">https://www.youtube.com/watch?v=EyYOJ4EL_EE</desc>
     <category xml:lang="fa">فیلم مستند</category>
   </programme>
-  <programme start="20261203064500 +0330" stop="20261203065500 +0330" channel="cinema">
+  <programme start="20261203031500 +0330" stop="20261203032500 +0330" channel="cinema">
     <title xml:lang="fa">فصل گمشده بیل را بکش: انتقام یاکی</title>
     <title xml:lang="en">Kil Bill The Lost Chapter: Yuki's Revenge</title>
     <desc xml:lang="fa">کوئنتین تارانتینو سال‌ها پیش رؤیای فصلی از Kill Bill به نام «انتقام یوکی» را داشت که هرگز روی پرده نرفت؛ حالا پس از بیش از بیست سال، او و اپیک این داستان را در فورتنایت زنده کرده‌اند.</desc>
@@ -644,7 +644,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/x14YpgJ9Z77vufopLaPGDFSftcM.jpg" />
   </programme>
-  <programme start="20261203064500 +0330" stop="20261203070400 +0330" channel="comedy">
+  <programme start="20261203031500 +0330" stop="20261203033400 +0330" channel="comedy">
     <title xml:lang="fa">اولین ازدواج جورجی و مندی</title>
     <title xml:lang="en">Georgie &amp; Mandy's First Marriage</title>
     <sub-title xml:lang="fa">خانه‌ای دوپاره</sub-title>
@@ -657,7 +657,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" />
   </programme>
-  <programme start="20261203064500 +0330" stop="20261203073000 +0330" channel="iranintl.iitv">
+  <programme start="20261203031500 +0330" stop="20261203040000 +0330" channel="iranintl.iitv">
     <title lang="fa">۲۴ با فرداد فرحزاد</title>
     <desc lang="fa">فرداد فرحزاد، اخبار فوری، گفتگوهای عمیق و گزارش‌های بی‌نظیر را از سراسر جهان برای شما به ارمغان می آورد</desc>
     <category lang="en">Talk</category>
@@ -665,17 +665,17 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/2b063327637f5133866dac1418bde46fd9cb44cb-450x253.png" />
     <url>https://www.iranintl.com/fa/program/24-with-fardad</url>
   </programme>
-  <programme start="20261203070000 +0330" stop="20261203083500 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203033000 +0330" stop="20261203050500 +0330" channel="MBC.Persia.ir">
     <title>Undisputed 2</title>
     <desc>Former heavy-weight champion George Chambers is wrongly imprisoned in Russia as part of a mob scam to get him to fight the prisons legendary brutal champion.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/fd494ec6-9183-48aa-8750-38d472f3d8d5?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203073000 +0330" stop="20261203081500 +0330" channel="iranintl.iitv">
+  <programme start="20261203040000 +0330" stop="20261203044500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203081500 +0330" stop="20261203083000 +0330" channel="iranintl.iitv">
+  <programme start="20261203044500 +0330" stop="20261203050000 +0330" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
     <category lang="en">Talk</category>
@@ -683,22 +683,22 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
     <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
   </programme>
-  <programme start="20261203083000 +0330" stop="20261203084500 +0330" channel="iranintl.iitv">
+  <programme start="20261203050000 +0330" stop="20261203051500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203083500 +0330" stop="20261203100500 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203050500 +0330" stop="20261203063500 +0330" channel="MBC.Persia.ir">
     <title>Undisputed III: Redemption</title>
     <desc>Eight prisoners from maximum security prisons around the world are brought together by a powerful underground gambling syndicate for a secret and fierce battle for their freedom.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/4c24cb13-0e32-4d6b-843b-b7cf4fea925d?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203084500 +0330" stop="20261203090000 +0330" channel="iranintl.iitv">
+  <programme start="20261203051500 +0330" stop="20261203053000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203090000 +0330" stop="20261203093000 +0330" channel="iranintl.iitv">
+  <programme start="20261203053000 +0330" stop="20261203060000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -706,26 +706,26 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261203093000 +0330" stop="20261203101500 +0330" channel="iranintl.iitv">
+  <programme start="20261203060000 +0330" stop="20261203064500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203100500 +0330" stop="20261203113000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203063500 +0330" stop="20261203080000 +0330" channel="MBC.Persia.ir">
     <title>Mr. Peabody &amp; Sherman</title>
     <desc>When mischievous boy Sherman and his dog Mr. Peabody take their time machine - the WABAC - out for a joyride to impress his friend, they accidentally rip a hole in the universe, wreaking havoc on the most important events in world history.</desc>
   </programme>
-  <programme start="20261203101500 +0330" stop="20261203103000 +0330" channel="iranintl.iitv">
+  <programme start="20261203064500 +0330" stop="20261203070000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203103000 +0330" stop="20261203111500 +0330" channel="iranintl.iitv">
+  <programme start="20261203070000 +0330" stop="20261203074500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203111500 +0330" stop="20261203113000 +0330" channel="iranintl.iitv">
+  <programme start="20261203074500 +0330" stop="20261203080000 +0330" channel="iranintl.iitv">
     <title lang="fa">اقتصاد و بازار</title>
     <desc lang="fa">در اقتصاد و بازار، از شنبه تا چهارشنبه با تیمی از برجسته‌ترین خبرنگاران و تحلیلگران اقتصادی، واقعیت‌های اقتصاد ایران را با نگاهی به تازه‌ترین خبرهای این حوزه، به خانه شما می‌آوریم</desc>
     <category lang="en">Talk</category>
@@ -733,22 +733,22 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/4d78baada536ff28f5767de69ad3c59323ab5c0b-450x253.png" />
     <url>https://www.iranintl.com/fa/program/economics-daily</url>
   </programme>
-  <programme start="20261203113000 +0330" stop="20261203120000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203080000 +0330" stop="20261203083000 +0330" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 161</title>
     <desc>Nuzhet confesses his crime to Nalan, driving her to report him. While Nur tries to save the family, Cihan and Seniha reconcile. Halit uncovers a prison cover-up.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203113000 +0330" stop="20261203120000 +0330" channel="iranintl.iitv">
+  <programme start="20261203080000 +0330" stop="20261203083000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203120000 +0330" stop="20261203123000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203083000 +0330" stop="20261203090000 +0330" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 162</title>
     <desc>Nalan drops the charges against Nuzhet. Halit, Seniha, and Cihan plot to trap Nur, who blackmails Turkan.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203120000 +0330" stop="20261203123000 +0330" channel="iranintl.iitv">
+  <programme start="20261203083000 +0330" stop="20261203090000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -756,20 +756,20 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261203123000 +0330" stop="20261203130000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203090000 +0330" stop="20261203093000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261203123000 +0330" stop="20261203130000 +0330" channel="iranintl.iitv">
+  <programme start="20261203090000 +0330" stop="20261203093000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203130000 +0330" stop="20261203133000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203093000 +0330" stop="20261203100000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261203130000 +0330" stop="20261203131500 +0330" channel="iranintl.iitv">
+  <programme start="20261203093000 +0330" stop="20261203094500 +0330" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
     <category lang="en">Talk</category>
@@ -777,39 +777,39 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
     <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
   </programme>
-  <programme start="20261203131500 +0330" stop="20261203133000 +0330" channel="iranintl.iitv">
+  <programme start="20261203094500 +0330" stop="20261203100000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203133000 +0330" stop="20261203140000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203100000 +0330" stop="20261203103000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261203133000 +0330" stop="20261203141500 +0330" channel="iranintl.iitv">
+  <programme start="20261203100000 +0330" stop="20261203104500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203140000 +0330" stop="20261203143000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203103000 +0330" stop="20261203110000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261203141500 +0330" stop="20261203143000 +0330" channel="iranintl.iitv">
+  <programme start="20261203104500 +0330" stop="20261203110000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203143000 +0330" stop="20261203150000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203110000 +0330" stop="20261203113000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261203143000 +0330" stop="20261203144500 +0330" channel="iranintl.iitv">
+  <programme start="20261203110000 +0330" stop="20261203111500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203144500 +0330" stop="20261203153000 +0330" channel="iranintl.iitv">
+  <programme start="20261203111500 +0330" stop="20261203120000 +0330" channel="iranintl.iitv">
     <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
     <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
     <category lang="en">Talk</category>
@@ -817,22 +817,22 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
     <url>https://www.iranintl.com/fa/program/talk-show</url>
   </programme>
-  <programme start="20261203150000 +0330" stop="20261203154500 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203113000 +0330" stop="20261203121500 +0330" channel="MBC.Persia.ir">
     <title>Wa Tabqa Layla Season 1 Episode 104</title>
     <desc>Teji's negative remarks about Aarav upset Katha. Maya instructs Teji to keep Ashan from meeting Viaan at any cost. Later, Farah secretly gives Ashan a dose of sleeping pills.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203153000 +0330" stop="20261203161500 +0330" channel="iranintl.iitv">
+  <programme start="20261203120000 +0330" stop="20261203124500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203154500 +0330" stop="20261203163000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203121500 +0330" stop="20261203130000 +0330" channel="MBC.Persia.ir">
     <title>Wa Tabqa Layla Season 1 Episode 105</title>
     <desc>Maya secures CCTV footage of Katha at the hotel. Ashan and Vanya meet up with Katha and Viaan at the Garewal mansion. Reet and her brother are infuriated as Kailash fulfills his promise to Aarav.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203161500 +0330" stop="20261203163000 +0330" channel="iranintl.iitv">
+  <programme start="20261203124500 +0330" stop="20261203130000 +0330" channel="iranintl.iitv">
     <title lang="fa">چرتکه</title>
     <desc lang="fa">در این برنامه محمد ماشین‌چیان با منطق بازار و ابزارهای اقتصادی چرتکه می‌اندازد تا گره‌های پیچیده اقتصاد را باز کرده و بینندگان را به تصمیم‌های بهتر برساند.</desc>
     <category lang="en">Talk</category>
@@ -840,52 +840,52 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/f390ab0f1f17bbb4ff33bf8b106ad84717880cf8-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/chortkeh</url>
   </programme>
-  <programme start="20261203163000 +0330" stop="20261203171500 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203130000 +0330" stop="20261203134500 +0330" channel="MBC.Persia.ir">
     <title>Wa Tabqa Layla Season 1 Episode 106</title>
     <desc>In a bid to stay one step ahead of Reet, Maya intends to show the footage to Yuvraj, as the latter finds out from Reet everything that transpired between Katha and Viaan.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203163000 +0330" stop="20261203171500 +0330" channel="iranintl.iitv">
+  <programme start="20261203130000 +0330" stop="20261203134500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203171500 +0330" stop="20261203180000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203134500 +0330" stop="20261203143000 +0330" channel="MBC.Persia.ir">
     <title>Wa Tabqa Layla Season 1 Episode 107</title>
     <desc>Ashan confesses his love for Vanya. Reet riles Yuvraj up, leading to an assault at Viaan’s wedding.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203171500 +0330" stop="20261203173000 +0330" channel="iranintl.iitv">
+  <programme start="20261203134500 +0330" stop="20261203140000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203173000 +0330" stop="20261203181500 +0330" channel="iranintl.iitv">
+  <programme start="20261203140000 +0330" stop="20261203144500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203180000 +0330" stop="20261203190000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203143000 +0330" stop="20261203153000 +0330" channel="MBC.Persia.ir">
     <title>Wa Tabqa Layla Season 1 Episode 108</title>
     <desc>Kailash urges Yuvraj to admit to his crime after he’s taken into custody. Meanwhile, Maya pushes Katha to walk away from Viaan.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203181500 +0330" stop="20261203183000 +0330" channel="iranintl.iitv">
+  <programme start="20261203144500 +0330" stop="20261203150000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر ورزشی</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203183000 +0330" stop="20261203190000 +0330" channel="iranintl.iitv">
+  <programme start="20261203150000 +0330" stop="20261203153000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203190000 +0330" stop="20261203193000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203153000 +0330" stop="20261203160000 +0330" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 153</title>
     <desc>Suspicion ripples through the household after Aziz’s abduction. From prison, Mediha pleads for Seniha’s sympathy. Cihan uncovers evidence suggesting Mediha’s fall was no accident.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203190000 +0330" stop="20261203193000 +0330" channel="iranintl.iitv">
+  <programme start="20261203153000 +0330" stop="20261203160000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -893,102 +893,102 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261203193000 +0330" stop="20261203200000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203160000 +0330" stop="20261203163000 +0330" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 154</title>
     <desc>Seniha confesses to pushing Mediha, shattering Cihan’s trust and throwing their marriage into turmoil. Nalan’s role in Aziz’s kidnapping is exposed as part of a dangerous plot to prevent the divorce.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203193000 +0330" stop="20261203201500 +0330" channel="iranintl.iitv">
+  <programme start="20261203160000 +0330" stop="20261203164500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203200000 +0330" stop="20261203203000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203163000 +0330" stop="20261203170000 +0330" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 155</title>
     <desc>Unable to overlook his wife’s lies and betrayal, Cihan walks away. As the kidnapping scheme unravels, Fikret’s involvement in it comes to light.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203201500 +0330" stop="20261203203000 +0330" channel="iranintl.iitv">
+  <programme start="20261203164500 +0330" stop="20261203170000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203203000 +0330" stop="20261203210000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203170000 +0330" stop="20261203173000 +0330" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 156</title>
     <desc>Everyone is devastated after Nalan is accused of kidnapping Aziz and threatening Mukerrem with her son. Tensions escalate while Mediha attempts to take her own life.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203203000 +0330" stop="20261203211500 +0330" channel="iranintl.iitv">
+  <programme start="20261203170000 +0330" stop="20261203174500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203210000 +0330" stop="20261203213000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203173000 +0330" stop="20261203180000 +0330" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 157</title>
     <desc>Nalan’s threats against Mukerrem are exposed, while Halit accuses Nuzhet and Nur of murdering Anwar. Doubts begin to eat away at Nalan.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203211500 +0330" stop="20261203213000 +0330" channel="iranintl.iitv">
+  <programme start="20261203174500 +0330" stop="20261203180000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203213000 +0330" stop="20261203220000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203180000 +0330" stop="20261203183000 +0330" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 158</title>
     <desc>Convinced that the truth has been buried for years, Nalan and Turkan move to reopen Anwar’s case by exhuming his body and reinvestigating his death.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261203213000 +0330" stop="20261203221500 +0330" channel="iranintl.iitv">
+  <programme start="20261203180000 +0330" stop="20261203184500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203220000 +0330" stop="20261203223000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203183000 +0330" stop="20261203190000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261203221500 +0330" stop="20261203223000 +0330" channel="iranintl.iitv">
+  <programme start="20261203184500 +0330" stop="20261203190000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر ورزشی</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203223000 +0330" stop="20261203230000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203190000 +0330" stop="20261203193000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261203223000 +0330" stop="20261203230000 +0330" channel="iranintl.iitv">
+  <programme start="20261203190000 +0330" stop="20261203193000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203230000 +0330" stop="20261203233000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203193000 +0330" stop="20261203200000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261203230000 +0330" stop="20261203231500 +0330" channel="iranintl.iitv">
+  <programme start="20261203193000 +0330" stop="20261203194500 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203231500 +0330" stop="20261203233000 +0330" channel="iranintl.iitv">
+  <programme start="20261203194500 +0330" stop="20261203200000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261203233000 +0330" stop="20261204000000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203200000 +0330" stop="20261203203000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261203233000 +0330" stop="20261204000000 +0330" channel="iranintl.iitv">
+  <programme start="20261203200000 +0330" stop="20261203203000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204000000 +0330" stop="20261204003000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203203000 +0330" stop="20261203210000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261204000000 +0330" stop="20261204001500 +0330" channel="iranintl.iitv">
+  <programme start="20261203203000 +0330" stop="20261203204500 +0330" channel="iranintl.iitv">
     <title lang="fa">چرتکه</title>
     <desc lang="fa">در این برنامه محمد ماشین‌چیان با منطق بازار و ابزارهای اقتصادی چرتکه می‌اندازد تا گره‌های پیچیده اقتصاد را باز کرده و بینندگان را به تصمیم‌های بهتر برساند.</desc>
     <category lang="en">Talk</category>
@@ -996,16 +996,16 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/f390ab0f1f17bbb4ff33bf8b106ad84717880cf8-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/chortkeh</url>
   </programme>
-  <programme start="20261204001500 +0330" stop="20261204003000 +0330" channel="iranintl.iitv">
+  <programme start="20261203204500 +0330" stop="20261203210000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204003000 +0330" stop="20261204030000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203210000 +0330" stop="20261203233000 +0330" channel="MBC.Persia.ir">
     <title>Namaste England</title>
     <desc>An Indian couple goes to great lengths to move to London.</desc>
   </programme>
-  <programme start="20261204003000 +0330" stop="20261204010000 +0330" channel="iranintl.iitv">
+  <programme start="20261203210000 +0330" stop="20261203213000 +0330" channel="iranintl.iitv">
     <title lang="fa">دومینو</title>
     <desc lang="fa">تحلیلی از علی حسین قاضی زاده در مورد آخرین اخبار ایران</desc>
     <category lang="en">Talk</category>
@@ -1013,12 +1013,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/0f2196696133e6720ebc5b18dfd74614488a6342-450x253.png" />
     <url>https://www.iranintl.com/fa/program/domino-live</url>
   </programme>
-  <programme start="20261204010000 +0330" stop="20261204013000 +0330" channel="iranintl.iitv">
+  <programme start="20261203213000 +0330" stop="20261203220000 +0330" channel="iranintl.iitv">
     <title lang="fa">گفت‌وگوی ویژه</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204013000 +0330" stop="20261204021500 +0330" channel="iranintl.iitv">
+  <programme start="20261203220000 +0330" stop="20261203224500 +0330" channel="iranintl.iitv">
     <title lang="fa">۲۴ با فرداد فرحزاد</title>
     <desc lang="fa">فرداد فرحزاد، اخبار فوری، گفتگوهای عمیق و گزارش‌های بی‌نظیر را از سراسر جهان برای شما به ارمغان می آورد</desc>
     <category lang="en">Talk</category>
@@ -1026,12 +1026,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/2b063327637f5133866dac1418bde46fd9cb44cb-450x253.png" />
     <url>https://www.iranintl.com/fa/program/24-with-fardad</url>
   </programme>
-  <programme start="20261204021500 +0330" stop="20261204023000 +0330" channel="iranintl.iitv">
+  <programme start="20261203224500 +0330" stop="20261203230000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204023000 +0330" stop="20261204034500 +0330" channel="iranintl.iitv">
+  <programme start="20261203230000 +0330" stop="20261204001500 +0330" channel="iranintl.iitv">
     <title lang="fa">برنامه با کامبیز حسینی</title>
     <desc lang="fa">«برنامه» روایات نادرست جمهوری اسلامی و قدرتمندان را گاهی با زبان طنز، گاهی با به‌رخ کشیدن اشتباهات، و با روایت خبرنگاران و مهمانان به چالش می‌کشد. ما صدای مردم را در «برنامه» خواهیم داشت. «برنامه» از هیچ گروه یا حزب سیاسی جانبداری نمی‌کند. ما از ارزش‌های جهانی مانند دموکراسی، آزادی بیان و کرامت انسانی دفاع می‌کنیم. «برنامه» ریاکاری، فساد و سوء‌استفاده از قدرت را به چالش می‌کشد و تمرکز اصلی آن بر ع</desc>
     <category lang="en">Talk</category>
@@ -1039,18 +1039,18 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/98c8db98658ec0febb5c10c8fbfe2ef53c984eb1-450x253.jpg" />
     <url>https://www.iranintl.com/fa/program/the-kambiz-show</url>
   </programme>
-  <programme start="20261204030000 +0330" stop="20261204043000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261203233000 +0330" stop="20261204010000 +0330" channel="MBC.Persia.ir">
     <title>You're Killing Me</title>
     <desc>Eden attends a coveted ‘Heaven and Hell’ party, hoping to get a letter of recommendation to an elite university from her classmate’s wealthy parents. But the night of opportunity quickly turns into a fight for her life…
 </desc>
     <icon src="https://shahid.mbc.net/mediaObject/b71145d8-26ee-4ab0-840f-6153346d0440?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261204034500 +0330" stop="20261204040000 +0330" channel="iranintl.iitv">
+  <programme start="20261204001500 +0330" stop="20261204003000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204040000 +0330" stop="20261204043000 +0330" channel="iranintl.iitv">
+  <programme start="20261204003000 +0330" stop="20261204010000 +0330" channel="iranintl.iitv">
     <title lang="fa">فریدون</title>
     <desc lang="fa">در این برنامه علیرضا کیانی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -1058,43 +1058,43 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/af5399906d8763b7cc0349129dfa7c37fb6a6551-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/fereydoun</url>
   </programme>
-  <programme start="20261204043000 +0330" stop="20261204050000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261204010000 +0330" stop="20261204013000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261204043000 +0330" stop="20261204051500 +0330" channel="iranintl.iitv">
+  <programme start="20261204010000 +0330" stop="20261204014500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204050000 +0330" stop="20261204053000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261204013000 +0330" stop="20261204020000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261204051500 +0330" stop="20261204053000 +0330" channel="iranintl.iitv">
+  <programme start="20261204014500 +0330" stop="20261204020000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204053000 +0330" stop="20261204060000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261204020000 +0330" stop="20261204023000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261204053000 +0330" stop="20261204054500 +0330" channel="iranintl.iitv">
+  <programme start="20261204020000 +0330" stop="20261204021500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204054500 +0330" stop="20261204060000 +0330" channel="iranintl.iitv">
+  <programme start="20261204021500 +0330" stop="20261204023000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204060000 +0330" stop="20261204063000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261204023000 +0330" stop="20261204030000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261204060000 +0330" stop="20261204063000 +0330" channel="iranintl.iitv">
+  <programme start="20261204023000 +0330" stop="20261204030000 +0330" channel="iranintl.iitv">
     <title lang="fa">دومینو</title>
     <desc lang="fa">تحلیلی از علی حسین قاضی زاده در مورد آخرین اخبار ایران</desc>
     <category lang="en">Talk</category>
@@ -1102,16 +1102,16 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/0f2196696133e6720ebc5b18dfd74614488a6342-450x253.png" />
     <url>https://www.iranintl.com/fa/program/domino-live</url>
   </programme>
-  <programme start="20261204063000 +0330" stop="20261204070000 +0330" channel="MBC.Persia.ir">
+  <programme start="20261204030000 +0330" stop="20261204033000 +0330" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
   </programme>
-  <programme start="20261204063000 +0330" stop="20261204064500 +0330" channel="iranintl.iitv">
+  <programme start="20261204030000 +0330" stop="20261204031500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204064500 +0330" stop="20261204073000 +0330" channel="iranintl.iitv">
+  <programme start="20261204031500 +0330" stop="20261204040000 +0330" channel="iranintl.iitv">
     <title lang="fa">۲۴ با فرداد فرحزاد</title>
     <desc lang="fa">فرداد فرحزاد، اخبار فوری، گفتگوهای عمیق و گزارش‌های بی‌نظیر را از سراسر جهان برای شما به ارمغان می آورد</desc>
     <category lang="en">Talk</category>
@@ -1119,99 +1119,99 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/2b063327637f5133866dac1418bde46fd9cb44cb-450x253.png" />
     <url>https://www.iranintl.com/fa/program/24-with-fardad</url>
   </programme>
-  <programme start="20261204070000 +0330" stop="20261204085300 +0330" channel="MBC.Persia.ir">
+  <programme start="20261204033000 +0330" stop="20261204052300 +0330" channel="MBC.Persia.ir">
     <title>Undisputed</title>
     <desc>When the heavyweight world champion is imprisoned, an ex-mob boss decides to call in favours from outside to organize a showdown with the prison’s undefeated champ. 
 </desc>
     <icon src="https://shahid.mbc.net/mediaObject/49169609-8370-4486-88f5-375200242d2f?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261204073000 +0330" stop="20261204081500 +0330" channel="iranintl.iitv">
+  <programme start="20261204040000 +0330" stop="20261204044500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204081500 +0330" stop="20261204083000 +0330" channel="iranintl.iitv">
+  <programme start="20261204044500 +0330" stop="20261204050000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204083000 +0330" stop="20261204084500 +0330" channel="iranintl.iitv">
+  <programme start="20261204050000 +0330" stop="20261204051500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204084500 +0330" stop="20261204090000 +0330" channel="iranintl.iitv">
+  <programme start="20261204051500 +0330" stop="20261204053000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261204053000 +0330" stop="20261204060000 +0330" channel="iranintl.iitv">
+    <title lang="fa">فریدون</title>
+    <desc lang="fa">در این برنامه علیرضا کیانی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/af5399906d8763b7cc0349129dfa7c37fb6a6551-1920x1080.png" />
+    <url>https://www.iranintl.com/fa/program/fereydoun</url>
+  </programme>
+  <programme start="20261204060000 +0330" stop="20261204064500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261204064500 +0330" stop="20261204070000 +0330" channel="iranintl.iitv">
+    <title lang="fa">پوشش ویژه خبری</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261204070000 +0330" stop="20261204074500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261204074500 +0330" stop="20261204080000 +0330" channel="iranintl.iitv">
+    <title lang="fa">پوشش ویژه خبری</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261204080000 +0330" stop="20261204083000 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261204083000 +0330" stop="20261204090000 +0330" channel="iranintl.iitv">
+    <title lang="fa">فریدون</title>
+    <desc lang="fa">در این برنامه علیرضا کیانی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/af5399906d8763b7cc0349129dfa7c37fb6a6551-1920x1080.png" />
+    <url>https://www.iranintl.com/fa/program/fereydoun</url>
   </programme>
   <programme start="20261204090000 +0330" stop="20261204093000 +0330" channel="iranintl.iitv">
-    <title lang="fa">فریدون</title>
-    <desc lang="fa">در این برنامه علیرضا کیانی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/af5399906d8763b7cc0349129dfa7c37fb6a6551-1920x1080.png" />
-    <url>https://www.iranintl.com/fa/program/fereydoun</url>
-  </programme>
-  <programme start="20261204093000 +0330" stop="20261204101500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204101500 +0330" stop="20261204103000 +0330" channel="iranintl.iitv">
-    <title lang="fa">پوشش ویژه خبری</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261204103000 +0330" stop="20261204111500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261204111500 +0330" stop="20261204113000 +0330" channel="iranintl.iitv">
-    <title lang="fa">پوشش ویژه خبری</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261204113000 +0330" stop="20261204120000 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261204120000 +0330" stop="20261204123000 +0330" channel="iranintl.iitv">
-    <title lang="fa">فریدون</title>
-    <desc lang="fa">در این برنامه علیرضا کیانی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/af5399906d8763b7cc0349129dfa7c37fb6a6551-1920x1080.png" />
-    <url>https://www.iranintl.com/fa/program/fereydoun</url>
-  </programme>
-  <programme start="20261204123000 +0330" stop="20261204130000 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261204130000 +0330" stop="20261204133000 +0330" channel="iranintl.iitv">
+  <programme start="20261204093000 +0330" stop="20261204100000 +0330" channel="iranintl.iitv">
     <title lang="fa">گفت‌وگوی ویژه</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204133000 +0330" stop="20261204141500 +0330" channel="iranintl.iitv">
+  <programme start="20261204100000 +0330" stop="20261204104500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204141500 +0330" stop="20261204143000 +0330" channel="iranintl.iitv">
+  <programme start="20261204104500 +0330" stop="20261204110000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204143000 +0330" stop="20261204144500 +0330" channel="iranintl.iitv">
+  <programme start="20261204110000 +0330" stop="20261204111500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204144500 +0330" stop="20261204151500 +0330" channel="iranintl.iitv">
+  <programme start="20261204111500 +0330" stop="20261204114500 +0330" channel="iranintl.iitv">
     <title lang="fa">دومینو</title>
     <desc lang="fa">تحلیلی از علی حسین قاضی زاده در مورد آخرین اخبار ایران</desc>
     <category lang="en">Talk</category>
@@ -1219,7 +1219,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/0f2196696133e6720ebc5b18dfd74614488a6342-450x253.png" />
     <url>https://www.iranintl.com/fa/program/domino-live</url>
   </programme>
-  <programme start="20261204151500 +0330" stop="20261204153000 +0330" channel="iranintl.iitv">
+  <programme start="20261204114500 +0330" stop="20261204120000 +0330" channel="iranintl.iitv">
     <title lang="fa">چرتکه</title>
     <desc lang="fa">در این برنامه محمد ماشین‌چیان با منطق بازار و ابزارهای اقتصادی چرتکه می‌اندازد تا گره‌های پیچیده اقتصاد را باز کرده و بینندگان را به تصمیم‌های بهتر برساند.</desc>
     <category lang="en">Talk</category>
@@ -1227,82 +1227,82 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/f390ab0f1f17bbb4ff33bf8b106ad84717880cf8-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/chortkeh</url>
   </programme>
-  <programme start="20261204153000 +0330" stop="20261204161500 +0330" channel="iranintl.iitv">
+  <programme start="20261204120000 +0330" stop="20261204124500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204161500 +0330" stop="20261204163000 +0330" channel="iranintl.iitv">
+  <programme start="20261204124500 +0330" stop="20261204130000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204163000 +0330" stop="20261204171500 +0330" channel="iranintl.iitv">
+  <programme start="20261204130000 +0330" stop="20261204134500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204171500 +0330" stop="20261204173000 +0330" channel="iranintl.iitv">
+  <programme start="20261204134500 +0330" stop="20261204140000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204173000 +0330" stop="20261204181500 +0330" channel="iranintl.iitv">
+  <programme start="20261204140000 +0330" stop="20261204144500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204181500 +0330" stop="20261204183000 +0330" channel="iranintl.iitv">
+  <programme start="20261204144500 +0330" stop="20261204150000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر ورزشی</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204183000 +0330" stop="20261204190000 +0330" channel="iranintl.iitv">
+  <programme start="20261204150000 +0330" stop="20261204153000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204190000 +0330" stop="20261204193000 +0330" channel="iranintl.iitv">
+  <programme start="20261204153000 +0330" stop="20261204160000 +0330" channel="iranintl.iitv">
     <title lang="fa">گفت‌وگوی ویژه با شهلا شفیق</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204193000 +0330" stop="20261204201500 +0330" channel="iranintl.iitv">
+  <programme start="20261204160000 +0330" stop="20261204164500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204201500 +0330" stop="20261204203000 +0330" channel="iranintl.iitv">
+  <programme start="20261204164500 +0330" stop="20261204170000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204203000 +0330" stop="20261204211500 +0330" channel="iranintl.iitv">
+  <programme start="20261204170000 +0330" stop="20261204174500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204211500 +0330" stop="20261204213000 +0330" channel="iranintl.iitv">
+  <programme start="20261204174500 +0330" stop="20261204180000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204213000 +0330" stop="20261204221500 +0330" channel="iranintl.iitv">
+  <programme start="20261204180000 +0330" stop="20261204184500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204221500 +0330" stop="20261204223000 +0330" channel="iranintl.iitv">
+  <programme start="20261204184500 +0330" stop="20261204190000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر ورزشی</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204223000 +0330" stop="20261204230000 +0330" channel="iranintl.iitv">
+  <programme start="20261204190000 +0330" stop="20261204193000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261204230000 +0330" stop="20261204233000 +0330" channel="iranintl.iitv">
+  <programme start="20261204193000 +0330" stop="20261204200000 +0330" channel="iranintl.iitv">
     <title lang="fa">فریدون</title>
     <desc lang="fa">در این برنامه علیرضا کیانی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -1310,13 +1310,62 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/af5399906d8763b7cc0349129dfa7c37fb6a6551-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/fereydoun</url>
   </programme>
-  <programme start="20261204233000 +0330" stop="20261205000000 +0330" channel="iranintl.iitv">
+  <programme start="20261204200000 +0330" stop="20261204203000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205000000 +0330" stop="20261205003000 +0330" channel="iranintl.iitv">
+  <programme start="20261204203000 +0330" stop="20261204210000 +0330" channel="iranintl.iitv">
     <title lang="fa">گفت‌وگوی ویژه</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261204210000 +0330" stop="20261204213000 +0330" channel="iranintl.iitv">
+    <title lang="fa">حرف آخر با پوریا زراعتی</title>
+    <desc lang="fa">حرف آخر با پوریا زراعتی٬ یک برنامه تحلیلی هفتگی‌ است که هر جمعه ساعت ۲۱:۰۰ به وقت تهران از ایران اینترنشنال پخش می‌شود.این برنامه فارغ از رویدادهای روزمره و با تاکید بر آینده‌ای بهتر برای ایرانیان، نگاهی عمیق‌تر دارد به مسائل اصلی که ایران امروز با آن‌ها روبرو است. شخصیت‌های سرشناس ایرانی، کارشناسان و تحلیلگران شناخته‌شده در حوزه‌های مختلف و همچنین چهره‌های جوان فعال در عرصه‌های سیاسی و اقتصادی، م</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/8bee83f2ea134304c1486fb1f252081e2911f942-450x253.png" />
+    <url>https://www.iranintl.com/fa/program/the-last-word</url>
+  </programme>
+  <programme start="20261204213000 +0330" stop="20261204220000 +0330" channel="iranintl.iitv">
+    <title lang="fa">گفت‌وگوی ویژه با شهلا شفیق</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261204220000 +0330" stop="20261204224500 +0330" channel="iranintl.iitv">
+    <title lang="fa">۲۴ با فرداد فرحزاد</title>
+    <desc lang="fa">فرداد فرحزاد، اخبار فوری، گفتگوهای عمیق و گزارش‌های بی‌نظیر را از سراسر جهان برای شما به ارمغان می آورد</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/2b063327637f5133866dac1418bde46fd9cb44cb-450x253.png" />
+    <url>https://www.iranintl.com/fa/program/24-with-fardad</url>
+  </programme>
+  <programme start="20261204224500 +0330" stop="20261204230000 +0330" channel="iranintl.iitv">
+    <title lang="fa">پوشش ویژه خبری</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261204230000 +0330" stop="20261204234500 +0330" channel="iranintl.iitv">
+    <title lang="fa">هت‌تریک با مزدک میرزایی</title>
+    <desc lang="fa">فوتبال، این پدیده جذاب اجتماعی و برنامه‌ای که به متن و حواشی آن می‌پردازد. هت‌تریک با مزدک میرزایی</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/132eedb8f7fbef53c1416a2682cf968af33f190c-450x253.png" />
+    <url>https://www.iranintl.com/fa/program/hattrick</url>
+  </programme>
+  <programme start="20261204234500 +0330" stop="20261205000000 +0330" channel="iranintl.iitv">
+    <title lang="fa">پوشش ویژه خبری</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261205000000 +0330" stop="20261205001500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261205001500 +0330" stop="20261205003000 +0330" channel="iranintl.iitv">
+    <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
@@ -1328,25 +1377,22 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/8bee83f2ea134304c1486fb1f252081e2911f942-450x253.png" />
     <url>https://www.iranintl.com/fa/program/the-last-word</url>
   </programme>
-  <programme start="20261205010000 +0330" stop="20261205013000 +0330" channel="iranintl.iitv">
-    <title lang="fa">گفت‌وگوی ویژه با شهلا شفیق</title>
+  <programme start="20261205010000 +0330" stop="20261205014500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205013000 +0330" stop="20261205021500 +0330" channel="iranintl.iitv">
-    <title lang="fa">۲۴ با فرداد فرحزاد</title>
-    <desc lang="fa">فرداد فرحزاد، اخبار فوری، گفتگوهای عمیق و گزارش‌های بی‌نظیر را از سراسر جهان برای شما به ارمغان می آورد</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/2b063327637f5133866dac1418bde46fd9cb44cb-450x253.png" />
-    <url>https://www.iranintl.com/fa/program/24-with-fardad</url>
-  </programme>
-  <programme start="20261205021500 +0330" stop="20261205023000 +0330" channel="iranintl.iitv">
+  <programme start="20261205014500 +0330" stop="20261205020000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205023000 +0330" stop="20261205031500 +0330" channel="iranintl.iitv">
+  <programme start="20261205020000 +0330" stop="20261205021500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261205021500 +0330" stop="20261205030000 +0330" channel="iranintl.iitv">
     <title lang="fa">هت‌تریک با مزدک میرزایی</title>
     <desc lang="fa">فوتبال، این پدیده جذاب اجتماعی و برنامه‌ای که به متن و حواشی آن می‌پردازد. هت‌تریک با مزدک میرزایی</desc>
     <category lang="en">Talk</category>
@@ -1354,30 +1400,30 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/132eedb8f7fbef53c1416a2682cf968af33f190c-450x253.png" />
     <url>https://www.iranintl.com/fa/program/hattrick</url>
   </programme>
-  <programme start="20261205031500 +0330" stop="20261205033000 +0330" channel="iranintl.iitv">
-    <title lang="fa">پوشش ویژه خبری</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261205033000 +0330" stop="20261205034500 +0330" channel="iranintl.iitv">
+  <programme start="20261205030000 +0330" stop="20261205031500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205034500 +0330" stop="20261205040000 +0330" channel="iranintl.iitv">
+  <programme start="20261205031500 +0330" stop="20261205040000 +0330" channel="iranintl.iitv">
+    <title lang="fa">۲۴ با فرداد فرحزاد</title>
+    <desc lang="fa">فرداد فرحزاد، اخبار فوری، گفتگوهای عمیق و گزارش‌های بی‌نظیر را از سراسر جهان برای شما به ارمغان می آورد</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/2b063327637f5133866dac1418bde46fd9cb44cb-450x253.png" />
+    <url>https://www.iranintl.com/fa/program/24-with-fardad</url>
+  </programme>
+  <programme start="20261205040000 +0330" stop="20261205044500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261205044500 +0330" stop="20261205050000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205040000 +0330" stop="20261205043000 +0330" channel="iranintl.iitv">
-    <title lang="fa">حرف آخر با پوریا زراعتی</title>
-    <desc lang="fa">حرف آخر با پوریا زراعتی٬ یک برنامه تحلیلی هفتگی‌ است که هر جمعه ساعت ۲۱:۰۰ به وقت تهران از ایران اینترنشنال پخش می‌شود.این برنامه فارغ از رویدادهای روزمره و با تاکید بر آینده‌ای بهتر برای ایرانیان، نگاهی عمیق‌تر دارد به مسائل اصلی که ایران امروز با آن‌ها روبرو است. شخصیت‌های سرشناس ایرانی، کارشناسان و تحلیلگران شناخته‌شده در حوزه‌های مختلف و همچنین چهره‌های جوان فعال در عرصه‌های سیاسی و اقتصادی، م</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/8bee83f2ea134304c1486fb1f252081e2911f942-450x253.png" />
-    <url>https://www.iranintl.com/fa/program/the-last-word</url>
-  </programme>
-  <programme start="20261205043000 +0330" stop="20261205051500 +0330" channel="iranintl.iitv">
+  <programme start="20261205050000 +0330" stop="20261205051500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
@@ -1387,53 +1433,7 @@
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205053000 +0330" stop="20261205054500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261205054500 +0330" stop="20261205063000 +0330" channel="iranintl.iitv">
-    <title lang="fa">هت‌تریک با مزدک میرزایی</title>
-    <desc lang="fa">فوتبال، این پدیده جذاب اجتماعی و برنامه‌ای که به متن و حواشی آن می‌پردازد. هت‌تریک با مزدک میرزایی</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/132eedb8f7fbef53c1416a2682cf968af33f190c-450x253.png" />
-    <url>https://www.iranintl.com/fa/program/hattrick</url>
-  </programme>
-  <programme start="20261205063000 +0330" stop="20261205064500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261205064500 +0330" stop="20261205073000 +0330" channel="iranintl.iitv">
-    <title lang="fa">۲۴ با فرداد فرحزاد</title>
-    <desc lang="fa">فرداد فرحزاد، اخبار فوری، گفتگوهای عمیق و گزارش‌های بی‌نظیر را از سراسر جهان برای شما به ارمغان می آورد</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/2b063327637f5133866dac1418bde46fd9cb44cb-450x253.png" />
-    <url>https://www.iranintl.com/fa/program/24-with-fardad</url>
-  </programme>
-  <programme start="20261205073000 +0330" stop="20261205081500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261205081500 +0330" stop="20261205083000 +0330" channel="iranintl.iitv">
-    <title lang="fa">پوشش ویژه خبری</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261205083000 +0330" stop="20261205084500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261205084500 +0330" stop="20261205090000 +0330" channel="iranintl.iitv">
-    <title lang="fa">پوشش ویژه خبری</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261205090000 +0330" stop="20261205093000 +0330" channel="iranintl.iitv">
+  <programme start="20261205053000 +0330" stop="20261205060000 +0330" channel="iranintl.iitv">
     <title lang="fa">دومینو</title>
     <desc lang="fa">تحلیلی از علی حسین قاضی زاده در مورد آخرین اخبار ایران</desc>
     <category lang="en">Talk</category>
@@ -1441,42 +1441,42 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/0f2196696133e6720ebc5b18dfd74614488a6342-450x253.png" />
     <url>https://www.iranintl.com/fa/program/domino-live</url>
   </programme>
-  <programme start="20261205093000 +0330" stop="20261205101500 +0330" channel="iranintl.iitv">
+  <programme start="20261205060000 +0330" stop="20261205064500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205101500 +0330" stop="20261205103000 +0330" channel="iranintl.iitv">
+  <programme start="20261205064500 +0330" stop="20261205070000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205103000 +0330" stop="20261205111500 +0330" channel="iranintl.iitv">
+  <programme start="20261205070000 +0330" stop="20261205074500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205111500 +0330" stop="20261205113000 +0330" channel="iranintl.iitv">
+  <programme start="20261205074500 +0330" stop="20261205080000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205113000 +0330" stop="20261205120000 +0330" channel="iranintl.iitv">
+  <programme start="20261205080000 +0330" stop="20261205083000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205120000 +0330" stop="20261205123000 +0330" channel="iranintl.iitv">
+  <programme start="20261205083000 +0330" stop="20261205090000 +0330" channel="iranintl.iitv">
     <title lang="fa">گفت‌وگوی ویژه</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205123000 +0330" stop="20261205130000 +0330" channel="iranintl.iitv">
+  <programme start="20261205090000 +0330" stop="20261205093000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205130000 +0330" stop="20261205133000 +0330" channel="iranintl.iitv">
+  <programme start="20261205093000 +0330" stop="20261205100000 +0330" channel="iranintl.iitv">
     <title lang="fa">حرف آخر با پوریا زراعتی</title>
     <desc lang="fa">حرف آخر با پوریا زراعتی٬ یک برنامه تحلیلی هفتگی‌ است که هر جمعه ساعت ۲۱:۰۰ به وقت تهران از ایران اینترنشنال پخش می‌شود.این برنامه فارغ از رویدادهای روزمره و با تاکید بر آینده‌ای بهتر برای ایرانیان، نگاهی عمیق‌تر دارد به مسائل اصلی که ایران امروز با آن‌ها روبرو است. شخصیت‌های سرشناس ایرانی، کارشناسان و تحلیلگران شناخته‌شده در حوزه‌های مختلف و همچنین چهره‌های جوان فعال در عرصه‌های سیاسی و اقتصادی، م</desc>
     <category lang="en">Talk</category>
@@ -1484,67 +1484,67 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/8bee83f2ea134304c1486fb1f252081e2911f942-450x253.png" />
     <url>https://www.iranintl.com/fa/program/the-last-word</url>
   </programme>
-  <programme start="20261205133000 +0330" stop="20261205141500 +0330" channel="iranintl.iitv">
+  <programme start="20261205100000 +0330" stop="20261205104500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205141500 +0330" stop="20261205143000 +0330" channel="iranintl.iitv">
+  <programme start="20261205104500 +0330" stop="20261205110000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205143000 +0330" stop="20261205144500 +0330" channel="iranintl.iitv">
+  <programme start="20261205110000 +0330" stop="20261205111500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205144500 +0330" stop="20261205151500 +0330" channel="iranintl.iitv">
+  <programme start="20261205111500 +0330" stop="20261205114500 +0330" channel="iranintl.iitv">
     <title lang="fa">گفت‌وگوی ویژه با شهلا شفیق</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205151500 +0330" stop="20261205153000 +0330" channel="iranintl.iitv">
+  <programme start="20261205114500 +0330" stop="20261205120000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205153000 +0330" stop="20261205161500 +0330" channel="iranintl.iitv">
+  <programme start="20261205120000 +0330" stop="20261205124500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205161500 +0330" stop="20261205163000 +0330" channel="iranintl.iitv">
+  <programme start="20261205124500 +0330" stop="20261205130000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205163000 +0330" stop="20261205171500 +0330" channel="iranintl.iitv">
+  <programme start="20261205130000 +0330" stop="20261205134500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205171500 +0330" stop="20261205173000 +0330" channel="iranintl.iitv">
+  <programme start="20261205134500 +0330" stop="20261205140000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205173000 +0330" stop="20261205181500 +0330" channel="iranintl.iitv">
+  <programme start="20261205140000 +0330" stop="20261205144500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205181500 +0330" stop="20261205183000 +0330" channel="iranintl.iitv">
+  <programme start="20261205144500 +0330" stop="20261205150000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر ورزشی</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205183000 +0330" stop="20261205190000 +0330" channel="iranintl.iitv">
+  <programme start="20261205150000 +0330" stop="20261205153000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205190000 +0330" stop="20261205193000 +0330" channel="iranintl.iitv">
+  <programme start="20261205153000 +0330" stop="20261205160000 +0330" channel="iranintl.iitv">
     <title lang="fa">حرف آخر با پوریا زراعتی</title>
     <desc lang="fa">حرف آخر با پوریا زراعتی٬ یک برنامه تحلیلی هفتگی‌ است که هر جمعه ساعت ۲۱:۰۰ به وقت تهران از ایران اینترنشنال پخش می‌شود.این برنامه فارغ از رویدادهای روزمره و با تاکید بر آینده‌ای بهتر برای ایرانیان، نگاهی عمیق‌تر دارد به مسائل اصلی که ایران امروز با آن‌ها روبرو است. شخصیت‌های سرشناس ایرانی، کارشناسان و تحلیلگران شناخته‌شده در حوزه‌های مختلف و همچنین چهره‌های جوان فعال در عرصه‌های سیاسی و اقتصادی، م</desc>
     <category lang="en">Talk</category>
@@ -1552,32 +1552,32 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/8bee83f2ea134304c1486fb1f252081e2911f942-450x253.png" />
     <url>https://www.iranintl.com/fa/program/the-last-word</url>
   </programme>
-  <programme start="20261205193000 +0330" stop="20261205201500 +0330" channel="iranintl.iitv">
+  <programme start="20261205160000 +0330" stop="20261205164500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205201500 +0330" stop="20261205203000 +0330" channel="iranintl.iitv">
+  <programme start="20261205164500 +0330" stop="20261205170000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205203000 +0330" stop="20261205211500 +0330" channel="iranintl.iitv">
+  <programme start="20261205170000 +0330" stop="20261205174500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205211500 +0330" stop="20261205213000 +0330" channel="iranintl.iitv">
+  <programme start="20261205174500 +0330" stop="20261205180000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205213000 +0330" stop="20261205220000 +0330" channel="iranintl.iitv">
+  <programme start="20261205180000 +0330" stop="20261205183000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205220000 +0330" stop="20261205221500 +0330" channel="iranintl.iitv">
+  <programme start="20261205183000 +0330" stop="20261205184500 +0330" channel="iranintl.iitv">
     <title lang="fa">اقتصاد و بازار</title>
     <desc lang="fa">در اقتصاد و بازار، از شنبه تا چهارشنبه با تیمی از برجسته‌ترین خبرنگاران و تحلیلگران اقتصادی، واقعیت‌های اقتصاد ایران را با نگاهی به تازه‌ترین خبرهای این حوزه، به خانه شما می‌آوریم</desc>
     <category lang="en">Talk</category>
@@ -1585,17 +1585,17 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/4d78baada536ff28f5767de69ad3c59323ab5c0b-450x253.png" />
     <url>https://www.iranintl.com/fa/program/economics-daily</url>
   </programme>
-  <programme start="20261205221500 +0330" stop="20261205223000 +0330" channel="iranintl.iitv">
+  <programme start="20261205184500 +0330" stop="20261205190000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر ورزشی</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205223000 +0330" stop="20261205230000 +0330" channel="iranintl.iitv">
+  <programme start="20261205190000 +0330" stop="20261205193000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205230000 +0330" stop="20261205231500 +0330" channel="iranintl.iitv">
+  <programme start="20261205193000 +0330" stop="20261205194500 +0330" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
     <category lang="en">Talk</category>
@@ -1603,12 +1603,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
     <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
   </programme>
-  <programme start="20261205231500 +0330" stop="20261205233000 +0330" channel="iranintl.iitv">
+  <programme start="20261205194500 +0330" stop="20261205200000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261205233000 +0330" stop="20261206001500 +0330" channel="iranintl.iitv">
+  <programme start="20261205200000 +0330" stop="20261205204500 +0330" channel="iranintl.iitv">
     <title lang="fa">تیتر اول با نیوشا صارمی</title>
     <desc lang="fa">از شنبه تا چهارشنبه، تیتر اول همراه با تیمی زبده سراغ مهم‌ترین خبرهای روز می‌رود و در بخش «زیر ‌ذره‌بین» نگاهی عمیق و دقیق می‌اندازد به خبرهای جنجالی و راستی‌آزمایی آن‌چه سیاستمداران گفته‌اند.</desc>
     <category lang="en">Talk</category>
@@ -1616,12 +1616,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/387d51d0e97d66cbf1277758ce3fd8b0ef55fa30-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/titre-aval</url>
   </programme>
-  <programme start="20261206001500 +0330" stop="20261206003000 +0330" channel="iranintl.iitv">
+  <programme start="20261205204500 +0330" stop="20261205210000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206003000 +0330" stop="20261206011500 +0330" channel="iranintl.iitv">
+  <programme start="20261205210000 +0330" stop="20261205214500 +0330" channel="iranintl.iitv">
     <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
     <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
     <category lang="en">Talk</category>
@@ -1629,17 +1629,17 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
     <url>https://www.iranintl.com/fa/program/talk-show</url>
   </programme>
-  <programme start="20261206011500 +0330" stop="20261206013000 +0330" channel="iranintl.iitv">
+  <programme start="20261205214500 +0330" stop="20261205220000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206013000 +0330" stop="20261206021500 +0330" channel="iranintl.iitv">
+  <programme start="20261205220000 +0330" stop="20261205224500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206021500 +0330" stop="20261206023000 +0330" channel="iranintl.iitv">
+  <programme start="20261205224500 +0330" stop="20261205230000 +0330" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
     <category lang="en">Talk</category>
@@ -1647,12 +1647,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
     <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
   </programme>
-  <programme start="20261206023000 +0330" stop="20261206030000 +0330" channel="iranintl.iitv">
+  <programme start="20261205230000 +0330" stop="20261205233000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206030000 +0330" stop="20261206033000 +0330" channel="iranintl.iitv">
+  <programme start="20261205233000 +0330" stop="20261206000000 +0330" channel="iranintl.iitv">
     <title lang="fa">حرف آخر با پوریا زراعتی</title>
     <desc lang="fa">حرف آخر با پوریا زراعتی٬ یک برنامه تحلیلی هفتگی‌ است که هر جمعه ساعت ۲۱:۰۰ به وقت تهران از ایران اینترنشنال پخش می‌شود.این برنامه فارغ از رویدادهای روزمره و با تاکید بر آینده‌ای بهتر برای ایرانیان، نگاهی عمیق‌تر دارد به مسائل اصلی که ایران امروز با آن‌ها روبرو است. شخصیت‌های سرشناس ایرانی، کارشناسان و تحلیلگران شناخته‌شده در حوزه‌های مختلف و همچنین چهره‌های جوان فعال در عرصه‌های سیاسی و اقتصادی، م</desc>
     <category lang="en">Talk</category>
@@ -1660,12 +1660,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/8bee83f2ea134304c1486fb1f252081e2911f942-450x253.png" />
     <url>https://www.iranintl.com/fa/program/the-last-word</url>
   </programme>
-  <programme start="20261206033000 +0330" stop="20261206034500 +0330" channel="iranintl.iitv">
+  <programme start="20261206000000 +0330" stop="20261206001500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206034500 +0330" stop="20261206040000 +0330" channel="iranintl.iitv">
+  <programme start="20261206001500 +0330" stop="20261206003000 +0330" channel="iranintl.iitv">
     <title lang="fa">اقتصاد و بازار</title>
     <desc lang="fa">در اقتصاد و بازار، از شنبه تا چهارشنبه با تیمی از برجسته‌ترین خبرنگاران و تحلیلگران اقتصادی، واقعیت‌های اقتصاد ایران را با نگاهی به تازه‌ترین خبرهای این حوزه، به خانه شما می‌آوریم</desc>
     <category lang="en">Talk</category>
@@ -1673,7 +1673,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/4d78baada536ff28f5767de69ad3c59323ab5c0b-450x253.png" />
     <url>https://www.iranintl.com/fa/program/economics-daily</url>
   </programme>
-  <programme start="20261206040000 +0330" stop="20261206043000 +0330" channel="iranintl.iitv">
+  <programme start="20261206003000 +0330" stop="20261206010000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -1681,7 +1681,56 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261206043000 +0330" stop="20261206051500 +0330" channel="iranintl.iitv">
+  <programme start="20261206010000 +0330" stop="20261206014500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261206014500 +0330" stop="20261206020000 +0330" channel="iranintl.iitv">
+    <title lang="fa">پوشش ویژه خبری</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261206020000 +0330" stop="20261206021500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261206021500 +0330" stop="20261206030000 +0330" channel="iranintl.iitv">
+    <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
+    <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
+    <url>https://www.iranintl.com/fa/program/talk-show</url>
+  </programme>
+  <programme start="20261206030000 +0330" stop="20261206031500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261206031500 +0330" stop="20261206040000 +0330" channel="iranintl.iitv">
+    <title lang="fa">تیتر اول با نیوشا صارمی</title>
+    <desc lang="fa">از شنبه تا چهارشنبه، تیتر اول همراه با تیمی زبده سراغ مهم‌ترین خبرهای روز می‌رود و در بخش «زیر ‌ذره‌بین» نگاهی عمیق و دقیق می‌اندازد به خبرهای جنجالی و راستی‌آزمایی آن‌چه سیاستمداران گفته‌اند.</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/387d51d0e97d66cbf1277758ce3fd8b0ef55fa30-1920x1080.png" />
+    <url>https://www.iranintl.com/fa/program/titre-aval</url>
+  </programme>
+  <programme start="20261206040000 +0330" stop="20261206044500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261206044500 +0330" stop="20261206050000 +0330" channel="iranintl.iitv">
+    <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
+    <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
+    <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
+  </programme>
+  <programme start="20261206050000 +0330" stop="20261206051500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
@@ -1691,56 +1740,7 @@
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206053000 +0330" stop="20261206054500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206054500 +0330" stop="20261206063000 +0330" channel="iranintl.iitv">
-    <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
-    <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
-    <url>https://www.iranintl.com/fa/program/talk-show</url>
-  </programme>
-  <programme start="20261206063000 +0330" stop="20261206064500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206064500 +0330" stop="20261206073000 +0330" channel="iranintl.iitv">
-    <title lang="fa">تیتر اول با نیوشا صارمی</title>
-    <desc lang="fa">از شنبه تا چهارشنبه، تیتر اول همراه با تیمی زبده سراغ مهم‌ترین خبرهای روز می‌رود و در بخش «زیر ‌ذره‌بین» نگاهی عمیق و دقیق می‌اندازد به خبرهای جنجالی و راستی‌آزمایی آن‌چه سیاستمداران گفته‌اند.</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/387d51d0e97d66cbf1277758ce3fd8b0ef55fa30-1920x1080.png" />
-    <url>https://www.iranintl.com/fa/program/titre-aval</url>
-  </programme>
-  <programme start="20261206073000 +0330" stop="20261206081500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206081500 +0330" stop="20261206083000 +0330" channel="iranintl.iitv">
-    <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
-    <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
-    <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
-  </programme>
-  <programme start="20261206083000 +0330" stop="20261206084500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206084500 +0330" stop="20261206090000 +0330" channel="iranintl.iitv">
-    <title lang="fa">پوشش ویژه خبری</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206090000 +0330" stop="20261206093000 +0330" channel="iranintl.iitv">
+  <programme start="20261206053000 +0330" stop="20261206060000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -1748,22 +1748,22 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261206093000 +0330" stop="20261206101500 +0330" channel="iranintl.iitv">
+  <programme start="20261206060000 +0330" stop="20261206064500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206101500 +0330" stop="20261206103000 +0330" channel="iranintl.iitv">
+  <programme start="20261206064500 +0330" stop="20261206070000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206103000 +0330" stop="20261206111500 +0330" channel="iranintl.iitv">
+  <programme start="20261206070000 +0330" stop="20261206074500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206111500 +0330" stop="20261206113000 +0330" channel="iranintl.iitv">
+  <programme start="20261206074500 +0330" stop="20261206080000 +0330" channel="iranintl.iitv">
     <title lang="fa">اقتصاد و بازار</title>
     <desc lang="fa">در اقتصاد و بازار، از شنبه تا چهارشنبه با تیمی از برجسته‌ترین خبرنگاران و تحلیلگران اقتصادی، واقعیت‌های اقتصاد ایران را با نگاهی به تازه‌ترین خبرهای این حوزه، به خانه شما می‌آوریم</desc>
     <category lang="en">Talk</category>
@@ -1771,12 +1771,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/4d78baada536ff28f5767de69ad3c59323ab5c0b-450x253.png" />
     <url>https://www.iranintl.com/fa/program/economics-daily</url>
   </programme>
-  <programme start="20261206113000 +0330" stop="20261206120000 +0330" channel="iranintl.iitv">
+  <programme start="20261206080000 +0330" stop="20261206083000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206120000 +0330" stop="20261206123000 +0330" channel="iranintl.iitv">
+  <programme start="20261206083000 +0330" stop="20261206090000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -1784,12 +1784,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261206123000 +0330" stop="20261206130000 +0330" channel="iranintl.iitv">
+  <programme start="20261206090000 +0330" stop="20261206093000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206130000 +0330" stop="20261206131500 +0330" channel="iranintl.iitv">
+  <programme start="20261206093000 +0330" stop="20261206094500 +0330" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
     <category lang="en">Talk</category>
@@ -1797,27 +1797,27 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
     <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
   </programme>
-  <programme start="20261206131500 +0330" stop="20261206133000 +0330" channel="iranintl.iitv">
+  <programme start="20261206094500 +0330" stop="20261206100000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206133000 +0330" stop="20261206141500 +0330" channel="iranintl.iitv">
+  <programme start="20261206100000 +0330" stop="20261206104500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206141500 +0330" stop="20261206143000 +0330" channel="iranintl.iitv">
+  <programme start="20261206104500 +0330" stop="20261206110000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206143000 +0330" stop="20261206144500 +0330" channel="iranintl.iitv">
+  <programme start="20261206110000 +0330" stop="20261206111500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206144500 +0330" stop="20261206153000 +0330" channel="iranintl.iitv">
+  <programme start="20261206111500 +0330" stop="20261206120000 +0330" channel="iranintl.iitv">
     <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
     <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
     <category lang="en">Talk</category>
@@ -1825,93 +1825,93 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
     <url>https://www.iranintl.com/fa/program/talk-show</url>
   </programme>
-  <programme start="20261206153000 +0330" stop="20261206161500 +0330" channel="iranintl.iitv">
+  <programme start="20261206120000 +0330" stop="20261206124500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206161500 +0330" stop="20261206163000 +0330" channel="iranintl.iitv">
+  <programme start="20261206124500 +0330" stop="20261206130000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206163000 +0330" stop="20261206171500 +0330" channel="iranintl.iitv">
+  <programme start="20261206130000 +0330" stop="20261206134500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206171500 +0330" stop="20261206173000 +0330" channel="iranintl.iitv">
+  <programme start="20261206134500 +0330" stop="20261206140000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206173000 +0330" stop="20261206181500 +0330" channel="iranintl.iitv">
+  <programme start="20261206140000 +0330" stop="20261206144500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206181500 +0330" stop="20261206183000 +0330" channel="iranintl.iitv">
+  <programme start="20261206144500 +0330" stop="20261206150000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر ورزشی</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206183000 +0330" stop="20261206190000 +0330" channel="iranintl.iitv">
+  <programme start="20261206150000 +0330" stop="20261206153000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261206153000 +0330" stop="20261206160000 +0330" channel="iranintl.iitv">
+    <title lang="fa">سیاست با مراد ویسی</title>
+    <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
+    <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
+  </programme>
+  <programme start="20261206160000 +0330" stop="20261206164500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261206164500 +0330" stop="20261206170000 +0330" channel="iranintl.iitv">
+    <title lang="fa">پوشش ویژه خبری</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261206170000 +0330" stop="20261206174500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261206174500 +0330" stop="20261206180000 +0330" channel="iranintl.iitv">
+    <title lang="fa">پوشش ویژه خبری</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261206180000 +0330" stop="20261206183000 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261206183000 +0330" stop="20261206184500 +0330" channel="iranintl.iitv">
+    <title lang="fa">اقتصاد و بازار</title>
+    <desc lang="fa">در اقتصاد و بازار، از شنبه تا چهارشنبه با تیمی از برجسته‌ترین خبرنگاران و تحلیلگران اقتصادی، واقعیت‌های اقتصاد ایران را با نگاهی به تازه‌ترین خبرهای این حوزه، به خانه شما می‌آوریم</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/4d78baada536ff28f5767de69ad3c59323ab5c0b-450x253.png" />
+    <url>https://www.iranintl.com/fa/program/economics-daily</url>
+  </programme>
+  <programme start="20261206184500 +0330" stop="20261206190000 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر ورزشی</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
   <programme start="20261206190000 +0330" stop="20261206193000 +0330" channel="iranintl.iitv">
-    <title lang="fa">سیاست با مراد ویسی</title>
-    <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
-    <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
-  </programme>
-  <programme start="20261206193000 +0330" stop="20261206201500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206201500 +0330" stop="20261206203000 +0330" channel="iranintl.iitv">
-    <title lang="fa">پوشش ویژه خبری</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206203000 +0330" stop="20261206211500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206211500 +0330" stop="20261206213000 +0330" channel="iranintl.iitv">
-    <title lang="fa">پوشش ویژه خبری</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206213000 +0330" stop="20261206220000 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206220000 +0330" stop="20261206221500 +0330" channel="iranintl.iitv">
-    <title lang="fa">اقتصاد و بازار</title>
-    <desc lang="fa">در اقتصاد و بازار، از شنبه تا چهارشنبه با تیمی از برجسته‌ترین خبرنگاران و تحلیلگران اقتصادی، واقعیت‌های اقتصاد ایران را با نگاهی به تازه‌ترین خبرهای این حوزه، به خانه شما می‌آوریم</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/4d78baada536ff28f5767de69ad3c59323ab5c0b-450x253.png" />
-    <url>https://www.iranintl.com/fa/program/economics-daily</url>
-  </programme>
-  <programme start="20261206221500 +0330" stop="20261206223000 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر ورزشی</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206223000 +0330" stop="20261206230000 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206230000 +0330" stop="20261206231500 +0330" channel="iranintl.iitv">
+  <programme start="20261206193000 +0330" stop="20261206194500 +0330" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
     <category lang="en">Talk</category>
@@ -1919,12 +1919,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
     <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
   </programme>
-  <programme start="20261206231500 +0330" stop="20261206233000 +0330" channel="iranintl.iitv">
+  <programme start="20261206194500 +0330" stop="20261206200000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261206233000 +0330" stop="20261207001500 +0330" channel="iranintl.iitv">
+  <programme start="20261206200000 +0330" stop="20261206204500 +0330" channel="iranintl.iitv">
     <title lang="fa">تیتر اول با نیوشا صارمی</title>
     <desc lang="fa">از شنبه تا چهارشنبه، تیتر اول همراه با تیمی زبده سراغ مهم‌ترین خبرهای روز می‌رود و در بخش «زیر ‌ذره‌بین» نگاهی عمیق و دقیق می‌اندازد به خبرهای جنجالی و راستی‌آزمایی آن‌چه سیاستمداران گفته‌اند.</desc>
     <category lang="en">Talk</category>
@@ -1932,12 +1932,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/387d51d0e97d66cbf1277758ce3fd8b0ef55fa30-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/titre-aval</url>
   </programme>
-  <programme start="20261207001500 +0330" stop="20261207003000 +0330" channel="iranintl.iitv">
+  <programme start="20261206204500 +0330" stop="20261206210000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207003000 +0330" stop="20261207011500 +0330" channel="iranintl.iitv">
+  <programme start="20261206210000 +0330" stop="20261206214500 +0330" channel="iranintl.iitv">
     <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
     <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
     <category lang="en">Talk</category>
@@ -1945,17 +1945,17 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
     <url>https://www.iranintl.com/fa/program/talk-show</url>
   </programme>
-  <programme start="20261207011500 +0330" stop="20261207013000 +0330" channel="iranintl.iitv">
+  <programme start="20261206214500 +0330" stop="20261206220000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207013000 +0330" stop="20261207021500 +0330" channel="iranintl.iitv">
+  <programme start="20261206220000 +0330" stop="20261206224500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207021500 +0330" stop="20261207023000 +0330" channel="iranintl.iitv">
+  <programme start="20261206224500 +0330" stop="20261206230000 +0330" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
     <category lang="en">Talk</category>
@@ -1963,7 +1963,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
     <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
   </programme>
-  <programme start="20261207023000 +0330" stop="20261207031500 +0330" channel="iranintl.iitv">
+  <programme start="20261206230000 +0330" stop="20261206234500 +0330" channel="iranintl.iitv">
     <title lang="fa">هت‌تریک با مزدک میرزایی</title>
     <desc lang="fa">فوتبال، این پدیده جذاب اجتماعی و برنامه‌ای که به متن و حواشی آن می‌پردازد. هت‌تریک با مزدک میرزایی</desc>
     <category lang="en">Talk</category>
@@ -1971,17 +1971,17 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/132eedb8f7fbef53c1416a2682cf968af33f190c-450x253.png" />
     <url>https://www.iranintl.com/fa/program/hattrick</url>
   </programme>
-  <programme start="20261207031500 +0330" stop="20261207033000 +0330" channel="iranintl.iitv">
+  <programme start="20261206234500 +0330" stop="20261207000000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207033000 +0330" stop="20261207034500 +0330" channel="iranintl.iitv">
+  <programme start="20261207000000 +0330" stop="20261207001500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207034500 +0330" stop="20261207040000 +0330" channel="iranintl.iitv">
+  <programme start="20261207001500 +0330" stop="20261207003000 +0330" channel="iranintl.iitv">
     <title lang="fa">اقتصاد و بازار</title>
     <desc lang="fa">در اقتصاد و بازار، از شنبه تا چهارشنبه با تیمی از برجسته‌ترین خبرنگاران و تحلیلگران اقتصادی، واقعیت‌های اقتصاد ایران را با نگاهی به تازه‌ترین خبرهای این حوزه، به خانه شما می‌آوریم</desc>
     <category lang="en">Talk</category>
@@ -1989,7 +1989,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/4d78baada536ff28f5767de69ad3c59323ab5c0b-450x253.png" />
     <url>https://www.iranintl.com/fa/program/economics-daily</url>
   </programme>
-  <programme start="20261207040000 +0330" stop="20261207043000 +0330" channel="iranintl.iitv">
+  <programme start="20261207003000 +0330" stop="20261207010000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -1997,7 +1997,56 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261207043000 +0330" stop="20261207051500 +0330" channel="iranintl.iitv">
+  <programme start="20261207010000 +0330" stop="20261207014500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261207014500 +0330" stop="20261207020000 +0330" channel="iranintl.iitv">
+    <title lang="fa">پوشش ویژه خبری</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261207020000 +0330" stop="20261207021500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261207021500 +0330" stop="20261207030000 +0330" channel="iranintl.iitv">
+    <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
+    <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
+    <url>https://www.iranintl.com/fa/program/talk-show</url>
+  </programme>
+  <programme start="20261207030000 +0330" stop="20261207031500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261207031500 +0330" stop="20261207040000 +0330" channel="iranintl.iitv">
+    <title lang="fa">هت‌تریک با مزدک میرزایی</title>
+    <desc lang="fa">فوتبال، این پدیده جذاب اجتماعی و برنامه‌ای که به متن و حواشی آن می‌پردازد. هت‌تریک با مزدک میرزایی</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/132eedb8f7fbef53c1416a2682cf968af33f190c-450x253.png" />
+    <url>https://www.iranintl.com/fa/program/hattrick</url>
+  </programme>
+  <programme start="20261207040000 +0330" stop="20261207044500 +0330" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261207044500 +0330" stop="20261207050000 +0330" channel="iranintl.iitv">
+    <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
+    <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
+    <category lang="en">Talk</category>
+    <language lang="fa">فارسی</language>
+    <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
+    <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
+  </programme>
+  <programme start="20261207050000 +0330" stop="20261207051500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
@@ -2007,56 +2056,7 @@
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207053000 +0330" stop="20261207054500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261207054500 +0330" stop="20261207063000 +0330" channel="iranintl.iitv">
-    <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
-    <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
-    <url>https://www.iranintl.com/fa/program/talk-show</url>
-  </programme>
-  <programme start="20261207063000 +0330" stop="20261207064500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261207064500 +0330" stop="20261207073000 +0330" channel="iranintl.iitv">
-    <title lang="fa">هت‌تریک با مزدک میرزایی</title>
-    <desc lang="fa">فوتبال، این پدیده جذاب اجتماعی و برنامه‌ای که به متن و حواشی آن می‌پردازد. هت‌تریک با مزدک میرزایی</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/132eedb8f7fbef53c1416a2682cf968af33f190c-450x253.png" />
-    <url>https://www.iranintl.com/fa/program/hattrick</url>
-  </programme>
-  <programme start="20261207073000 +0330" stop="20261207081500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261207081500 +0330" stop="20261207083000 +0330" channel="iranintl.iitv">
-    <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
-    <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
-    <category lang="en">Talk</category>
-    <language lang="fa">فارسی</language>
-    <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
-    <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
-  </programme>
-  <programme start="20261207083000 +0330" stop="20261207084500 +0330" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261207084500 +0330" stop="20261207090000 +0330" channel="iranintl.iitv">
-    <title lang="fa">پوشش ویژه خبری</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261207090000 +0330" stop="20261207093000 +0330" channel="iranintl.iitv">
+  <programme start="20261207053000 +0330" stop="20261207060000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -2064,22 +2064,22 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261207093000 +0330" stop="20261207101500 +0330" channel="iranintl.iitv">
+  <programme start="20261207060000 +0330" stop="20261207064500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207101500 +0330" stop="20261207103000 +0330" channel="iranintl.iitv">
+  <programme start="20261207064500 +0330" stop="20261207070000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207103000 +0330" stop="20261207111500 +0330" channel="iranintl.iitv">
+  <programme start="20261207070000 +0330" stop="20261207074500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207111500 +0330" stop="20261207113000 +0330" channel="iranintl.iitv">
+  <programme start="20261207074500 +0330" stop="20261207080000 +0330" channel="iranintl.iitv">
     <title lang="fa">اقتصاد و بازار</title>
     <desc lang="fa">در اقتصاد و بازار، از شنبه تا چهارشنبه با تیمی از برجسته‌ترین خبرنگاران و تحلیلگران اقتصادی، واقعیت‌های اقتصاد ایران را با نگاهی به تازه‌ترین خبرهای این حوزه، به خانه شما می‌آوریم</desc>
     <category lang="en">Talk</category>
@@ -2087,12 +2087,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/4d78baada536ff28f5767de69ad3c59323ab5c0b-450x253.png" />
     <url>https://www.iranintl.com/fa/program/economics-daily</url>
   </programme>
-  <programme start="20261207113000 +0330" stop="20261207120000 +0330" channel="iranintl.iitv">
+  <programme start="20261207080000 +0330" stop="20261207083000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207120000 +0330" stop="20261207123000 +0330" channel="iranintl.iitv">
+  <programme start="20261207083000 +0330" stop="20261207090000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -2100,12 +2100,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261207123000 +0330" stop="20261207130000 +0330" channel="iranintl.iitv">
+  <programme start="20261207090000 +0330" stop="20261207093000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207130000 +0330" stop="20261207131500 +0330" channel="iranintl.iitv">
+  <programme start="20261207093000 +0330" stop="20261207094500 +0330" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
     <category lang="en">Talk</category>
@@ -2113,17 +2113,17 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
     <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
   </programme>
-  <programme start="20261207131500 +0330" stop="20261207133000 +0330" channel="iranintl.iitv">
+  <programme start="20261207094500 +0330" stop="20261207100000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207133000 +0330" stop="20261207141500 +0330" channel="iranintl.iitv">
+  <programme start="20261207100000 +0330" stop="20261207104500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207141500 +0330" stop="20261207143000 +0330" channel="iranintl.iitv">
+  <programme start="20261207104500 +0330" stop="20261207110000 +0330" channel="iranintl.iitv">
     <title lang="fa">چرتکه</title>
     <desc lang="fa">در این برنامه محمد ماشین‌چیان با منطق بازار و ابزارهای اقتصادی چرتکه می‌اندازد تا گره‌های پیچیده اقتصاد را باز کرده و بینندگان را به تصمیم‌های بهتر برساند.</desc>
     <category lang="en">Talk</category>
@@ -2131,12 +2131,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/f390ab0f1f17bbb4ff33bf8b106ad84717880cf8-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/chortkeh</url>
   </programme>
-  <programme start="20261207143000 +0330" stop="20261207144500 +0330" channel="iranintl.iitv">
+  <programme start="20261207110000 +0330" stop="20261207111500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207144500 +0330" stop="20261207153000 +0330" channel="iranintl.iitv">
+  <programme start="20261207111500 +0330" stop="20261207120000 +0330" channel="iranintl.iitv">
     <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
     <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
     <category lang="en">Talk</category>
@@ -2144,42 +2144,42 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
     <url>https://www.iranintl.com/fa/program/talk-show</url>
   </programme>
-  <programme start="20261207153000 +0330" stop="20261207161500 +0330" channel="iranintl.iitv">
+  <programme start="20261207120000 +0330" stop="20261207124500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207161500 +0330" stop="20261207163000 +0330" channel="iranintl.iitv">
+  <programme start="20261207124500 +0330" stop="20261207130000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207163000 +0330" stop="20261207171500 +0330" channel="iranintl.iitv">
+  <programme start="20261207130000 +0330" stop="20261207134500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207171500 +0330" stop="20261207173000 +0330" channel="iranintl.iitv">
+  <programme start="20261207134500 +0330" stop="20261207140000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207173000 +0330" stop="20261207181500 +0330" channel="iranintl.iitv">
+  <programme start="20261207140000 +0330" stop="20261207144500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207181500 +0330" stop="20261207183000 +0330" channel="iranintl.iitv">
+  <programme start="20261207144500 +0330" stop="20261207150000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر ورزشی</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207183000 +0330" stop="20261207190000 +0330" channel="iranintl.iitv">
+  <programme start="20261207150000 +0330" stop="20261207153000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207190000 +0330" stop="20261207193000 +0330" channel="iranintl.iitv">
+  <programme start="20261207153000 +0330" stop="20261207160000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -2187,32 +2187,32 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261207193000 +0330" stop="20261207201500 +0330" channel="iranintl.iitv">
+  <programme start="20261207160000 +0330" stop="20261207164500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207201500 +0330" stop="20261207203000 +0330" channel="iranintl.iitv">
+  <programme start="20261207164500 +0330" stop="20261207170000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207203000 +0330" stop="20261207211500 +0330" channel="iranintl.iitv">
+  <programme start="20261207170000 +0330" stop="20261207174500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207211500 +0330" stop="20261207213000 +0330" channel="iranintl.iitv">
+  <programme start="20261207174500 +0330" stop="20261207180000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207213000 +0330" stop="20261207220000 +0330" channel="iranintl.iitv">
+  <programme start="20261207180000 +0330" stop="20261207183000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207220000 +0330" stop="20261207221500 +0330" channel="iranintl.iitv">
+  <programme start="20261207183000 +0330" stop="20261207184500 +0330" channel="iranintl.iitv">
     <title lang="fa">اقتصاد و بازار</title>
     <desc lang="fa">در اقتصاد و بازار، از شنبه تا چهارشنبه با تیمی از برجسته‌ترین خبرنگاران و تحلیلگران اقتصادی، واقعیت‌های اقتصاد ایران را با نگاهی به تازه‌ترین خبرهای این حوزه، به خانه شما می‌آوریم</desc>
     <category lang="en">Talk</category>
@@ -2220,17 +2220,17 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/4d78baada536ff28f5767de69ad3c59323ab5c0b-450x253.png" />
     <url>https://www.iranintl.com/fa/program/economics-daily</url>
   </programme>
-  <programme start="20261207221500 +0330" stop="20261207223000 +0330" channel="iranintl.iitv">
+  <programme start="20261207184500 +0330" stop="20261207190000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر ورزشی</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207223000 +0330" stop="20261207230000 +0330" channel="iranintl.iitv">
+  <programme start="20261207190000 +0330" stop="20261207193000 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207230000 +0330" stop="20261207231500 +0330" channel="iranintl.iitv">
+  <programme start="20261207193000 +0330" stop="20261207194500 +0330" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
     <category lang="en">Talk</category>
@@ -2238,12 +2238,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
     <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
   </programme>
-  <programme start="20261207231500 +0330" stop="20261207233000 +0330" channel="iranintl.iitv">
+  <programme start="20261207194500 +0330" stop="20261207200000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261207233000 +0330" stop="20261208001500 +0330" channel="iranintl.iitv">
+  <programme start="20261207200000 +0330" stop="20261207204500 +0330" channel="iranintl.iitv">
     <title lang="fa">تیتر اول با نیوشا صارمی</title>
     <desc lang="fa">از شنبه تا چهارشنبه، تیتر اول همراه با تیمی زبده سراغ مهم‌ترین خبرهای روز می‌رود و در بخش «زیر ‌ذره‌بین» نگاهی عمیق و دقیق می‌اندازد به خبرهای جنجالی و راستی‌آزمایی آن‌چه سیاستمداران گفته‌اند.</desc>
     <category lang="en">Talk</category>
@@ -2251,7 +2251,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/387d51d0e97d66cbf1277758ce3fd8b0ef55fa30-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/titre-aval</url>
   </programme>
-  <programme start="20261208001500 +0330" stop="20261208003000 +0330" channel="iranintl.iitv">
+  <programme start="20261207204500 +0330" stop="20261207210000 +0330" channel="iranintl.iitv">
     <title lang="fa">چرتکه</title>
     <desc lang="fa">در این برنامه محمد ماشین‌چیان با منطق بازار و ابزارهای اقتصادی چرتکه می‌اندازد تا گره‌های پیچیده اقتصاد را باز کرده و بینندگان را به تصمیم‌های بهتر برساند.</desc>
     <category lang="en">Talk</category>
@@ -2259,7 +2259,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/f390ab0f1f17bbb4ff33bf8b106ad84717880cf8-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/chortkeh</url>
   </programme>
-  <programme start="20261208003000 +0330" stop="20261208011500 +0330" channel="iranintl.iitv">
+  <programme start="20261207210000 +0330" stop="20261207214500 +0330" channel="iranintl.iitv">
     <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
     <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
     <category lang="en">Talk</category>
@@ -2267,12 +2267,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
     <url>https://www.iranintl.com/fa/program/talk-show</url>
   </programme>
-  <programme start="20261208011500 +0330" stop="20261208013000 +0330" channel="iranintl.iitv">
+  <programme start="20261207214500 +0330" stop="20261207220000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261208013000 +0330" stop="20261208021500 +0330" channel="iranintl.iitv">
+  <programme start="20261207220000 +0330" stop="20261207224500 +0330" channel="iranintl.iitv">
     <title lang="fa">۲۴ با فرداد فرحزاد</title>
     <desc lang="fa">فرداد فرحزاد، اخبار فوری، گفتگوهای عمیق و گزارش‌های بی‌نظیر را از سراسر جهان برای شما به ارمغان می آورد</desc>
     <category lang="en">Talk</category>
@@ -2280,7 +2280,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/2b063327637f5133866dac1418bde46fd9cb44cb-450x253.png" />
     <url>https://www.iranintl.com/fa/program/24-with-fardad</url>
   </programme>
-  <programme start="20261208021500 +0330" stop="20261208023000 +0330" channel="iranintl.iitv">
+  <programme start="20261207224500 +0330" stop="20261207230000 +0330" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
     <category lang="en">Talk</category>
@@ -2288,7 +2288,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
     <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
   </programme>
-  <programme start="20261208023000 +0330" stop="20261208034500 +0330" channel="iranintl.iitv">
+  <programme start="20261207230000 +0330" stop="20261208001500 +0330" channel="iranintl.iitv">
     <title lang="fa">برنامه با کامبیز حسینی</title>
     <desc lang="fa">«برنامه» روایات نادرست جمهوری اسلامی و قدرتمندان را گاهی با زبان طنز، گاهی با به‌رخ کشیدن اشتباهات، و با روایت خبرنگاران و مهمانان به چالش می‌کشد. ما صدای مردم را در «برنامه» خواهیم داشت. «برنامه» از هیچ گروه یا حزب سیاسی جانبداری نمی‌کند. ما از ارزش‌های جهانی مانند دموکراسی، آزادی بیان و کرامت انسانی دفاع می‌کنیم. «برنامه» ریاکاری، فساد و سوء‌استفاده از قدرت را به چالش می‌کشد و تمرکز اصلی آن بر ع</desc>
     <category lang="en">Talk</category>
@@ -2296,7 +2296,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/98c8db98658ec0febb5c10c8fbfe2ef53c984eb1-450x253.jpg" />
     <url>https://www.iranintl.com/fa/program/the-kambiz-show</url>
   </programme>
-  <programme start="20261208034500 +0330" stop="20261208040000 +0330" channel="iranintl.iitv">
+  <programme start="20261208001500 +0330" stop="20261208003000 +0330" channel="iranintl.iitv">
     <title lang="fa">اقتصاد و بازار</title>
     <desc lang="fa">در اقتصاد و بازار، از شنبه تا چهارشنبه با تیمی از برجسته‌ترین خبرنگاران و تحلیلگران اقتصادی، واقعیت‌های اقتصاد ایران را با نگاهی به تازه‌ترین خبرهای این حوزه، به خانه شما می‌آوریم</desc>
     <category lang="en">Talk</category>
@@ -2304,7 +2304,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/4d78baada536ff28f5767de69ad3c59323ab5c0b-450x253.png" />
     <url>https://www.iranintl.com/fa/program/economics-daily</url>
   </programme>
-  <programme start="20261208040000 +0330" stop="20261208043000 +0330" channel="iranintl.iitv">
+  <programme start="20261208003000 +0330" stop="20261208010000 +0330" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
     <category lang="en">Talk</category>
@@ -2312,22 +2312,22 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261208043000 +0330" stop="20261208051500 +0330" channel="iranintl.iitv">
+  <programme start="20261208010000 +0330" stop="20261208014500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261208051500 +0330" stop="20261208053000 +0330" channel="iranintl.iitv">
+  <programme start="20261208014500 +0330" stop="20261208020000 +0330" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261208053000 +0330" stop="20261208054500 +0330" channel="iranintl.iitv">
+  <programme start="20261208020000 +0330" stop="20261208021500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261208054500 +0330" stop="20261208063000 +0330" channel="iranintl.iitv">
+  <programme start="20261208021500 +0330" stop="20261208030000 +0330" channel="iranintl.iitv">
     <title lang="fa">چشم‌انداز با مهدی مهدوی‌آزاد</title>
     <desc lang="fa">چشم‌انداز، برنامه‌ تحلیلی ایران اینترنشنال است که با حضور کارشناسان مختلف به مدت یک ساعت به بررسی آخرین اخبار و رویدادهای سیاسی، فرهنگی و اجتماعی می‌پردازد. چشم‌انداز نگاهی دارد به زوایای مختلف رویدادها در دنیای پرهیاهوی امروز ما. دنیایی که هر کس از زاویه دید خود آن را می‌بیند و چشم‌انداز فرصتی است برای بینندگانش تا با این تفاوت دیدگاه‌ها و تحلیل‌ها آشنا شوند.</desc>
     <category lang="en">Talk</category>
@@ -2335,12 +2335,12 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
     <url>https://www.iranintl.com/fa/program/talk-show</url>
   </programme>
-  <programme start="20261208063000 +0330" stop="20261208064500 +0330" channel="iranintl.iitv">
+  <programme start="20261208030000 +0330" stop="20261208031500 +0330" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261208064500 +0330" stop="20261208073000 +0330" channel="iranintl.iitv">
+  <programme start="20261208031500 +0330" stop="20261208040000 +0330" channel="iranintl.iitv">
     <title lang="fa">۲۴ با فرداد فرحزاد</title>
     <desc lang="fa">فرداد فرحزاد، اخبار فوری، گفتگوهای عمیق و گزارش‌های بی‌نظیر را از سراسر جهان برای شما به ارمغان می آورد</desc>
     <category lang="en">Talk</category>
