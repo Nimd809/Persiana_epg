@@ -74,31 +74,6 @@ def parse_persiana_api_timestamps(item):
         raise ValueError("API timestamps must be Unix seconds, not milliseconds")
     return start_ts, end_ts
 
-def load_previous_channel_rows(channel_id, now_ts=None):
-    if now_ts is None:
-        now_ts = int(datetime.now(timezone.utc).timestamp())
-    if not OUT.exists():
-        return []
-    try:
-        previous = ET.parse(OUT).getroot()
-    except (ET.ParseError, OSError):
-        return []
-    rows = []
-    for node in previous.findall("programme"):
-        if node.get("channel") != channel_id:
-            continue
-        try:
-            start_ts = parse_xmltv_timestamp(node.get("start"))
-            end_ts = parse_xmltv_timestamp(node.get("stop"))
-        except ValueError:
-            continue
-        # Never resurrect a programme whose full date/time has already passed.
-        if end_ts <= now_ts:
-            continue
-        rows.append((start_ts, end_ts, ET.fromstring(ET.tostring(node, encoding="utf-8"))))
-    return normalize_rows(rows)
-
-
 def add_text(parent, tag, value, lang="fa"):
     if value is None:
         return
@@ -204,32 +179,23 @@ def main():
     rejected_api_items = 0
     accepted_api_items = 0
     populated_channels = set()
-    all_starts = []
-    all_ends = []
-    programmes_by_channel = {}
-
     # Iran International: import its maintained XMLTV schedule.
     iranintl_url = "https://raw.githubusercontent.com/SandObserver/live-tv-guide/main/output/iranintl.xml"
     try:
         rows = import_xmltv_schedule(iranintl_url, "iranintl.iitv", "iranintl.iitv", minimum=100, now_ts=now_ts)
-        programmes_by_channel["iranintl.iitv"] = rows
         populated_channels.add("iranintl.iitv")
         for start_ts, end_ts, node in rows:
             tv.append(node)
-            all_starts.append(start_ts)
-            all_ends.append(end_ts)
             emitted += 1
         print(f"Imported {len(rows)} Iran International programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
         # Never replay yesterday's last-known schedule when the live feed fails.
-        programmes_by_channel["iranintl.iitv"] = []
         print(f"WARNING: Iran International left empty; live schedule unavailable: {exc}")
 
     # MBC Persia: remap the upstream Shahid channel ID to our playlist tvg-id.
     mbc_url = "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/persiana.xml"
     try:
         rows = import_xmltv_schedule(mbc_url, "shahid-418308", "MBC.Persia.ir", minimum=20, now_ts=now_ts)
-        programmes_by_channel["MBC.Persia.ir"] = rows
         populated_channels.add("MBC.Persia.ir")
         for start_ts, end_ts, node in rows:
             tv.append(node)
@@ -239,7 +205,6 @@ def main():
         print(f"Imported {len(rows)} MBC Persia programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
         # An empty guide is safer than showing stale programmes from a previous date.
-        programmes_by_channel["MBC.Persia.ir"] = []
         print(f"WARNING: MBC Persia left empty; live schedule unavailable: {exc}")
     for channel_id, items in epg.items():
         if "voa" in str(channel_id).casefold():
@@ -253,7 +218,7 @@ def main():
         channel_programmes = []
         for item in items:
             try:
-                # Validate full instants against the source's London-local date and clock.
+                # API Unix seconds are canonical; output conversion is centralized.
                 start, end = parse_persiana_api_timestamps(item)
                 accepted_api_items += 1
                 # Discard only programmes whose complete end instant has passed.
@@ -284,8 +249,6 @@ def main():
                     ET.SubElement(programme, "icon", {"src": str(poster)})
                 channel_programmes.append((start, end, programme))
                 populated_channels.add(str(channel_id))
-                all_starts.append(start)
-                all_ends.append(end)
             except (KeyError, TypeError, ValueError, OverflowError):
                 rejected_api_items += 1
                 continue
@@ -296,7 +259,6 @@ def main():
             all_starts.append(start_ts)
             all_ends.append(end_ts)
             emitted += 1
-        programmes_by_channel[str(channel_id)] = channel_programmes
 
     if accepted_api_items == 0 and total > 0:
         raise RuntimeError("All Persiana API programmes failed date/time validation; refusing to publish")
