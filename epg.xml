@@ -91,16 +91,10 @@
   <channel id="iranintl.iitv">
     <display-name xml:lang="en">Iran International</display-name>
     <display-name xml:lang="fa">ایران اینترنشنال</display-name>
-    <icon src="https://www.iranintl.com/images/ii/ii-logo-en.svg" />
-    <url>https://www.iranintl.com/live</url>
   </channel>
   <channel id="MBC.Persia.ir">
     <display-name xml:lang="en">MBC Persia</display-name>
     <display-name xml:lang="fa">ام‌بی‌سی پرشیا</display-name>
-  </channel>
-  <channel id="VOAFarsi.us">
-    <display-name xml:lang="en">VOA Persian</display-name>
-    <display-name xml:lang="fa">صدای آمریکا فارسی</display-name>
   </channel>
   <programme start="20261130235500 +0000" stop="20261201030500 +0000" channel="MBC.Persia.ir">
     <title>The Lord Of The Rings: The Return Of The King</title>
@@ -525,10 +519,6 @@
   <programme start="20261201213000 +0000" stop="20261201215900 +0000" channel="MBC.Persia.ir">
     <title>Action Zone</title>
     <desc>Action, horror, comedy, news, specials and the biggest stars: Action Zone has them all. The TV show that’s guaranteed to keep you on the edge of your seat!</desc>
-  </programme>
-  <programme start="20261201213000 +0000" stop="20261201223000 +0000" channel="VOAFarsi.us">
-    <title xml:lang="fa">اخبار ۱ بامداد</title>
-    <desc xml:lang="fa">اخبار یک بامداد، آخرین بخش خبری روز از تلویزیون صدای آمریکاست که ساعت یک بامداد به وقت ایران پخش می‌شود و با نگاهی کوتاه به تازه‌ترین تحولات و رخدادهای شبانه، مروری فشرده بر اخبار ارائه می‌دهد و مدت آن یک ساعت است.</desc>
   </programme>
   <programme start="20261201213000 +0000" stop="20261201221500 +0000" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
@@ -958,10 +948,6 @@
     <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261202113000 +0000" stop="20261202133000 +0000" channel="VOAFarsi.us">
-    <title xml:lang="fa">اخبار ساعت ۱۵</title>
-    <desc xml:lang="fa">اخبار ساعت پانزده، اولین بخش خبری روز از تلویزیون صدای آمریکاست که ساعت پانزده به وقت ایران پخش می‌شود و با ارائه پوششی جامع از تازه‌ترین تحولات ایران، آمریکا و جهان، در قالب برنامه‌ای دو ساعته مروری سریع و کامل بر مهم‌ترین رویدادهای روز ارائه می‌دهد.</desc>
-  </programme>
   <programme start="20261202113000 +0000" stop="20261202120000 +0000" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
@@ -1051,10 +1037,6 @@
     <title>Neeran Al Hasad Season 1 Episode 159</title>
     <desc>With Nalan intent on exhuming Anwar’s body, fear spreads through the Kizilbag family. Halit tries to mend the growing rift between Seniha and Cihan.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
-  </programme>
-  <programme start="20261202133000 +0000" stop="20261202153000 +0000" channel="VOAFarsi.us">
-    <title xml:lang="fa">اخبار ساعت ۱۷</title>
-    <desc xml:lang="fa">اخبار ساعت هفده، دومین بخش خبری روز از تلویزیون صدای آمریکاست که ساعت هفده به وقت ایران پخش می‌شود و با پوشش تازه‌ترین تحولات ایران، آمریکا و جهان، در قالب برنامه‌ای دو ساعته مهم‌ترین رویدادهای روز را به‌صورت جامع مرور می‌کند.</desc>
   </programme>
   <programme start="20261202133000 +0000" stop="20261202141500 +0000" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
@@ -1179,10 +1161,6 @@
     <title>The Football Review</title>
     <desc>Innovative, bold and provocative, The Football Review illustrates what's influencing results and developments in all European leagues and internationals.</desc>
   </programme>
-  <programme start="20261202153000 +0000" stop="20261202163000 +0000" channel="VOAFarsi.us">
-    <title xml:lang="fa">تفسیر خبر</title>
-    <desc xml:lang="fa">برنامه تفسیر خبر با اجرای مهدی آقازمانی هر شب ساعت ۱۹ به وقت ایران، مهم‌ترین رویدادهای روز را با کارشناسان، تحلیلگران و روزنامه‌نگاران به بحث می‌گذارد و به دنبال ارائه دقیق‌ترین تحلیل‌ها و تفسیر مهم‌ترین خبرهای روز است</desc>
-  </programme>
   <programme start="20261202153000 +0000" stop="20261202181700 +0000" channel="cinema">
     <title xml:lang="fa">عشق ممکن</title>
     <title xml:lang="en">Possible Love</title>
@@ -1257,10 +1235,6 @@
     <title>Fareed Season 1 Episode 39</title>
     <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
-  </programme>
-  <programme start="20261202163000 +0000" stop="20261202183000 +0000" channel="VOAFarsi.us">
-    <title xml:lang="fa">اخبار ساعت ۲۰</title>
-    <desc xml:lang="fa">اخبار ساعت بیست، سومین بخش خبری روز از تلویزیون صدای آمریکاست که روزانه ساعت بیست به وقت ایران پخش می‌شود و با تمرکز بر مهم‌ترین تحولات ایران و جهان، در قالب برنامه‌ای دو ساعته جمع‌بندی کامل و دقیقی از اخبار روز ارائه می‌دهد.</desc>
   </programme>
   <programme start="20261202163000 +0000" stop="20261202201700 +0000" channel="fight">
     <title xml:lang="fa">مسابقات جودو PGF</title>
@@ -1345,10 +1319,6 @@
     <desc xml:lang="fa">https://www.youtube.com/watch?v=iXVNe9yoIX0</desc>
     <category xml:lang="fa">تاک‌شو</category>
   </programme>
-  <programme start="20261202183000 +0000" stop="20261202193000 +0000" channel="VOAFarsi.us">
-    <title xml:lang="fa">میدان</title>
-    <desc xml:lang="fa">فهیمه خضر حیدری شنبه تا چهارشنبه ساعت ۱۰ شبِ ایران در «میدان» با شما همراه می‌شود و با میزبانی از مهمانان کارشناس و تحلیلگر، مهم‌ترین اخبار و وقایع روز را به بحث می‌گذارد. «میدان» دعوتی است به گفت‌وگو در امتداد خبرهای روز؛ هرچند فراتر از آن.</desc>
-  </programme>
   <programme start="20261202183000 +0000" stop="20261202191500 +0000" channel="iranintl.iitv">
     <title lang="fa">۲۴ با فرداد فرحزاد</title>
     <desc lang="fa">فرداد فرحزاد، اخبار فوری، گفتگوهای عمیق و گزارش‌های بی‌نظیر را از سراسر جهان برای شما به ارمغان می آورد</desc>
@@ -1403,10 +1373,6 @@
     <desc>A wife and brother murdered. A daughter gone missing. Pushed beyond the unthinkable, an attorney with a military past becomes unstoppable as he hunts the gang that destroyed his family.
 </desc>
     <icon src="https://shahid.mbc.net/mediaObject/2d89c577-b08a-46ec-a2d2-d109fe0636ce?height=270&amp;width=480&amp;version=1" />
-  </programme>
-  <programme start="20261202193000 +0000" stop="20261202213000 +0000" channel="VOAFarsi.us">
-    <title xml:lang="fa">اخبار ساعت ۲۳</title>
-    <desc xml:lang="fa">اخبار ساعت بیست و سه، چهارمین بخش خبری روز از تلویزیون صدای آمریکاست که روزانه ساعت بیست و سه به وقت ایران پخش می‌شود و با ارائه آخرین به‌روزرسانی‌ها از رویدادهای مهم، در قالب برنامه‌ای دو ساعته مروری نهایی بر اخبار روز در اختیار مخاطبان قرار می‌دهد.</desc>
   </programme>
   <programme start="20261202193000 +0000" stop="20261202204500 +0000" channel="iranintl.iitv">
     <title lang="fa">برنامه با کامبیز حسینی</title>
