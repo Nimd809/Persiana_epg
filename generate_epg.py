@@ -104,7 +104,7 @@ def import_voa_schedule(tv, channel_id):
 
 def import_bbc_persian_schedule(tv, channel_id):
     rows = []
-    api_url = "https://programmes.api.bbc.com/nitro/api/schedules"
+    api_url = "https://programmes.api.bbc.com/schedules"
     for offset in range(7):
         schedule_date = datetime.now(timezone.utc).date() + timedelta(days=offset)
         params = {
