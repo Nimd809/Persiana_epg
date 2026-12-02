@@ -917,6 +917,11 @@
     <desc>Shuja’ and Abed join forces for a perilous plan. Amjad and Reda honour Maya’s wish. Noura unearths a secret at the amusement park that could change everything.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/94d9d89d-a230-4d12-bc35-06ee951deb22?height=270&amp;width=480&amp;version=1" />
   </programme>
+  <programme start="20261202131500 +0000" stop="20261202133000 +0000" channel="iranintl.iitv">
+    <title lang="fa">پوشش ویژه خبری</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
   <programme start="20261202130000 +0000" stop="20261202153000 +0000" channel="Podcast">
     <title xml:lang="fa">بازگشت جنسن هوانگ، GTA VI و جنجال برند رودِ هیلی بیبر</title>
     <title xml:lang="en">Jensen Huang Returns, GTA VI &amp; Hailey Bieber’s Rhode Rage</title>
@@ -933,11 +938,6 @@
       <value>5.8</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/6nVjSIUScmDScEEfnc7i0eSBthc.jpg" />
-  </programme>
-  <programme start="20261202131500 +0000" stop="20261202133000 +0000" channel="iranintl.iitv">
-    <title lang="fa">پوشش ویژه خبری</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
   </programme>
   <programme start="20261202133000 +0000" stop="20261202140000 +0000" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 159</title>
@@ -1513,19 +1513,6 @@
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-317062.20261125-073441.jpg" />
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203004500 +0000" channel="medical">
-    <title xml:lang="fa">۹۹۹: تماس اضطراری</title>
-    <title xml:lang="en">999: Emergency Call Out</title>
-    <sub-title xml:lang="fa">قسمت ۸</sub-title>
-    <desc xml:lang="fa">مستندی درباره تیم‌های مشترک پلیس و اورژانس است که با یک خودروی پرسرعت کنار هم به حوادث می‌رسند و در لحظه‌های بحرانی برای نجات جان‌ها می‌جنگند.</desc>
-    <category xml:lang="fa">مجموعه مستند</category>
-    <date xml:lang="en">2023</date>
-    <episode-num system="onscreen">S02E08</episode-num>
-    <rating>
-      <value>3</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/ckHTTYFoEtyggk1Pn8N1crxuriz.jpg" />
-  </programme>
   <programme start="20261203000000 +0000" stop="20261203005800 +0000" channel="reality">
     <title xml:lang="fa">نقشه شیطان</title>
     <title xml:lang="en">The Devil's Plan</title>
@@ -1643,19 +1630,6 @@
     <language lang="fa">فارسی</language>
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/e0bc9d97afa8acfb4f93cddbab98175bee3812f4-450x253.png" />
     <url>https://www.iranintl.com/fa/program/daily-report-with-mojtaba-pourmohesen</url>
-  </programme>
-  <programme start="20261203011500 +0000" stop="20261203015800 +0000" channel="medical">
-    <title xml:lang="fa">تیم پزشکی شیکاگو</title>
-    <title xml:lang="en">Chicago Med</title>
-    <sub-title xml:lang="fa">داستان‌هایی که برای خودمان می‌گوییم</sub-title>
-    <desc xml:lang="fa">سفری پرتنش و احساسی در دل هرج‌ومرج یک بیمارستان شلوغ شهری و تیمی از پزشکان شجاع که آن را سرپا نگه می‌دارند؛ آن‌ها با پرونده‌های تازه و الهام‌گرفته از رویدادهای روز روبه‌رو می‌شوند و میان آشوب اورژانس، رابطه‌هایی پرشور می‌سازند.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2024</date>
-    <episode-num system="onscreen">S10E19</episode-num>
-    <rating>
-      <value>8.3</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" />
   </programme>
   <programme start="20261203011500 +0000" stop="20261203020000 +0000" channel="series">
     <title xml:lang="fa">۹۱۱</title>
@@ -1805,19 +1779,6 @@
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261203023000 +0000" stop="20261203031300 +0000" channel="medical">
-    <title xml:lang="fa">نیو آمستردام</title>
-    <title xml:lang="en">New Amsterdam</title>
-    <sub-title xml:lang="fa">کار ناتمام</sub-title>
-    <desc xml:lang="fa">مدیر پزشکی تازه با شکستن قوانین می‌خواهد قدیمی‌ترین بیمارستان دولتی آمریکا را از بحران نجات دهد. مکس گودوین با شعار «چطور می‌توانم کمک کنم؟» می‌کوشد بوروکراسی را کنار بزند، مراقبت عالی بدهد و به این بیمارستان فراموش‌شده جان تازه‌ای ببخشد.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2021</date>
-    <episode-num system="onscreen">S04E17</episode-num>
-    <rating>
-      <value>8.3</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/jsH4AeGZn5Q6h314A3OTUHKxHhR.jpg" />
   </programme>
   <programme start="20261203023000 +0000" stop="20261203041000 +0000" channel="reality">
     <title xml:lang="fa">اجرای زنده کینگ گنو در توکیو دوم</title>
