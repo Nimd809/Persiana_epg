@@ -13,8 +13,8 @@ OUT = Path("epg.xml")
 IRAN_TZ = timezone(timedelta(hours=3, minutes=30))
 
 
-def xmltv_time(value, output_tz=timezone.utc):
-    """Render source instants as wall-clock digits for PVR Live configured to London."""
+def xmltv_time(value, output_tz=IRAN_TZ):
+    """Write Iran wall-clock digits, tagged +0000 for PVR Live configured to London."""
     return datetime.fromtimestamp(int(value), tz=output_tz).strftime("%Y%m%d%H%M%S +0000")
 
 
