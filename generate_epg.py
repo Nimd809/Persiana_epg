@@ -1,11 +1,14 @@
 import json
 import os
 import sys
+import re
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import requests
+from bs4 import BeautifulSoup
 
 API_URL = "https://persianagroup.com/api/v1/home"
 OUT = Path("epg.xml")
@@ -24,6 +27,134 @@ def add_text(parent, tag, value, lang="fa"):
     node = ET.SubElement(parent, tag)
     node.set("{http://www.w3.org/XML/1998/namespace}lang", lang)
     node.text = value
+
+
+def normalize_digits(value):
+    table = str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789")
+    return str(value).translate(table)
+
+def nearest_schedule_container(node, time_pattern, duration_required=False):
+    for parent in [node, *list(node.parents)[:8]]:
+        text = parent.get_text(" ", strip=True)
+        if len(re.findall(time_pattern, normalize_digits(text))) != 1:
+            continue
+        if duration_required and not re.search(r"\\b\\d{2}:\\d{2}:\\d{2}\\b", text):
+            continue
+        return parent
+    return None
+
+def append_external_programme(tv, channel_id, start_dt, end_dt, title, description=""):
+    if end_dt <= start_dt or not title:
+        return None
+    node = ET.SubElement(tv, "programme", {
+        "start": start_dt.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000"),
+        "stop": end_dt.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000"),
+        "channel": channel_id,
+    })
+    language = "fa" if re.search(r"[\\u0600-\\u06FF]", title) else "en"
+    add_text(node, "title", title, language)
+    add_text(node, "desc", description, language)
+    return node
+
+def import_voa_schedule(tv, channel_id):
+    url = "https://ir.voanews.com/schedule/tv/86"
+    response = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PersianaEPG/1.0)"}, timeout=45)
+    response.raise_for_status()
+    soup = BeautifulSoup(response.content, "html.parser")
+    tehran = ZoneInfo("Asia/Tehran")
+    schedule_date = datetime.now(tehran).date()
+    time_pattern = r"(\\d{1,2}:\\d{2})\\s*[-–]\\s*(\\d{1,2}:\\d{2})"
+    rows = []
+    seen = set()
+    for heading in soup.find_all(["h2", "h3", "h4", "h5"]):
+        title = heading.get_text(" ", strip=True)
+        if not title:
+            continue
+        container = nearest_schedule_container(heading, time_pattern)
+        if container is None:
+            continue
+        text = normalize_digits(container.get_text(" ", strip=True))
+        match = re.search(time_pattern, text)
+        if not match:
+            continue
+        key = (match.group(1), match.group(2), title)
+        if key in seen:
+            continue
+        seen.add(key)
+        sh, sm = map(int, match.group(1).split(":"))
+        eh, em = map(int, match.group(2).split(":"))
+        start = datetime.combine(schedule_date, datetime.min.time(), tzinfo=tehran).replace(hour=sh, minute=sm)
+        end = datetime.combine(schedule_date, datetime.min.time(), tzinfo=tehran).replace(hour=eh, minute=em)
+        if end <= start:
+            end += timedelta(days=1)
+        description = ""
+        for paragraph in container.find_all("p"):
+            candidate = paragraph.get_text(" ", strip=True)
+            if candidate and candidate != title and not re.search(time_pattern, normalize_digits(candidate)):
+                description = candidate
+                break
+        node = append_external_programme(tv, channel_id, start, end, title, description)
+        if node is not None:
+            rows.append((int(start.timestamp()), int(end.timestamp()), node))
+    if len(rows) < 4:
+        raise RuntimeError(f"Only {len(rows)} VOA schedule entries parsed; refusing incomplete import")
+    rows.sort(key=lambda row: (row[0], row[1]))
+    print(f"Imported {len(rows)} VOA Persian programmes from {url}")
+    return rows
+
+def import_bbc_persian_schedule(tv, channel_id):
+    base = "https://wspartners.bbc.com/schedules/bbc_persian_tv/day/"
+    today = datetime.now(timezone.utc).date()
+    rows = []
+    for offset in range(7):
+        schedule_date = today + timedelta(days=offset)
+        url = base + schedule_date.isoformat()
+        response = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PersianaEPG/1.0)"}, timeout=45)
+        response.raise_for_status()
+        soup = BeautifulSoup(response.content, "html.parser")
+        time_pattern = r"(\\d{2}:\\d{2})\\s*GMT"
+        seen = set()
+        for time_node in soup.find_all(string=re.compile(r"\\d{2}:\\d{2}\\s*GMT")):
+            container = nearest_schedule_container(time_node.parent, time_pattern, duration_required=True)
+            if container is None:
+                continue
+            text = normalize_digits(container.get_text(" ", strip=True))
+            time_match = re.search(time_pattern, text)
+            duration_match = re.search(r"\\b(\\d{2}):(\\d{2}):(\\d{2})\\b", text)
+            if not time_match or not duration_match:
+                continue
+            title_node = container.find(["h2", "h3", "h4", "h5"])
+            if title_node is None:
+                links = [a for a in container.find_all("a") if a.get_text(" ", strip=True)]
+                title_node = links[0] if links else None
+            if title_node is None:
+                continue
+            title = title_node.get_text(" ", strip=True)
+            if not title:
+                continue
+            key = (time_match.group(1), title)
+            if key in seen:
+                continue
+            seen.add(key)
+            hour, minute = map(int, time_match.group(1).split(":"))
+            duration = timedelta(hours=int(duration_match.group(1)), minutes=int(duration_match.group(2)), seconds=int(duration_match.group(3)))
+            start = datetime.combine(schedule_date, datetime.min.time(), tzinfo=timezone.utc).replace(hour=hour, minute=minute)
+            end = start + duration
+            description = ""
+            for paragraph in container.find_all("p"):
+                candidate = paragraph.get_text(" ", strip=True)
+                if candidate and candidate != title:
+                    description = candidate
+                    break
+            node = append_external_programme(tv, channel_id, start, end, title, description)
+            if node is not None:
+                rows.append((int(start.timestamp()), int(end.timestamp()), node))
+    if len(rows) < 20:
+        raise RuntimeError(f"Only {len(rows)} BBC Persian schedule entries parsed across 7 days; refusing incomplete import")
+    rows.sort(key=lambda row: (row[0], row[1]))
+    print(f"Imported {len(rows)} BBC Persian programmes across 7 days")
+    return rows
+
 
 def main():
     response = requests.get(API_URL, headers={
@@ -83,6 +214,18 @@ def main():
         add_text(mbc, "display-name", "MBC Persia", "en")
         add_text(mbc, "display-name", "ام‌بی‌سی پرشیا", "fa")
         known.add(mbc_id)
+
+
+    # Match the playlist IDs exactly; BBC here is BBC Persian, not BBC News English.
+    for channel_id, english_name, persian_name in [
+        ("VOAFarsi.us", "VOA Persian", "صدای آمریکا فارسی"),
+        ("BBCPersian.uk", "BBC Persian", "بی‌بی‌سی فارسی"),
+    ]:
+        if channel_id not in known:
+            channel_node = ET.SubElement(tv, "channel", {"id": channel_id})
+            add_text(channel_node, "display-name", english_name, "en")
+            add_text(channel_node, "display-name", persian_name, "fa")
+            known.add(channel_id)
 
     emitted = 0
     placeholders = 0
@@ -159,6 +302,29 @@ def main():
         print(f"Imported {len(mbc_rows)} MBC Persia programmes from {mbc_source_url}")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError) as exc:
         print(f"WARNING: Could not import MBC Persia schedule: {exc}")
+
+
+    # Import VOA Persian's official daily schedule (times published in Tehran time).
+    try:
+        voa_rows = import_voa_schedule(tv, "VOAFarsi.us")
+        programmes_by_channel["VOAFarsi.us"] = voa_rows
+        populated_channels.add("VOAFarsi.us")
+        all_starts.extend(row[0] for row in voa_rows)
+        all_ends.extend(row[1] for row in voa_rows)
+        emitted += len(voa_rows)
+    except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
+        print(f"WARNING: Could not import VOA Persian schedule: {exc}")
+
+    # Import BBC Persian TV schedule. BBC Partners publishes these slots in GMT/UTC.
+    try:
+        bbc_rows = import_bbc_persian_schedule(tv, "BBCPersian.uk")
+        programmes_by_channel["BBCPersian.uk"] = bbc_rows
+        populated_channels.add("BBCPersian.uk")
+        all_starts.extend(row[0] for row in bbc_rows)
+        all_ends.extend(row[1] for row in bbc_rows)
+        emitted += len(bbc_rows)
+    except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
+        print(f"WARNING: Could not import BBC Persian schedule: {exc}")
 
     for channel_id, items in epg.items():
         if not isinstance(items, list):
