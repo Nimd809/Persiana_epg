@@ -29,12 +29,12 @@ class PersianaTimeTests(unittest.TestCase):
 
     def test_xmltv_time_uses_iran_local_date_at_midnight(self):
         instant = self.epoch("2026-12-02T20:30:00")
-        self.assertEqual(xmltv_time(instant), "20261203033000 +0330")
+        self.assertEqual(xmltv_time(instant), "20261203000000 +0330")
 
     def test_xmltv_time_preserves_the_original_instant(self):
         for value in ("2026-12-02T20:30:00", "2026-12-03T00:00:00", "2026-07-02T19:30:00"):
             instant = self.epoch(value)
-            self.assertEqual(parse_xmltv_timestamp(xmltv_time(instant)), instant + 12600)
+            self.assertEqual(parse_xmltv_timestamp(xmltv_time(instant)), instant)
 
     def test_normalize_rows_writes_iran_time_to_both_boundaries(self):
         instant = self.epoch("2026-12-02T20:30:00")
@@ -42,7 +42,7 @@ class PersianaTimeTests(unittest.TestCase):
         ET.SubElement(node, "title").text = "Midnight"
         rows = normalize_rows([(instant, instant + 3600, node)])
         self.assertEqual(rows[0][2].get("start"), "20261203033000 +0330")
-        self.assertEqual(rows[0][2].get("stop"), "20261203043000 +0330")
+        self.assertEqual(rows[0][2].get("stop"), "20261203010000 +0330")
 
     def test_overlap_truncates_previous_entry_without_reopening_it(self):
         a = ET.Element("programme")
