@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="4U EPG collector" generator-info-url="https://4utv.tv/">
+  <channel id="4U.ir">
+    <display-name lang="en">4U</display-name>
+    <display-name lang="fa">فوریو</display-name>
+    <url>https://4utv.tv/</url>
+  </channel>
+</tv>
