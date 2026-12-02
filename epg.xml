@@ -653,6 +653,12 @@
     <title>Making The Movies</title>
     <desc>Making The Movies tells you all there is to know about how films come to life, from cool technics and engaging themes to all the production trends from Hollywood.</desc>
   </programme>
+  <programme start="20261202213000 +0000" stop="20261203000000 +0000" channel="Podcast">
+    <title xml:lang="fa">بازگشت جنسن هوانگ، GTA VI و جنجال برند رودِ هیلی بیبر</title>
+    <title xml:lang="en">Jensen Huang Returns, GTA VI &amp; Hailey Bieber’s Rhode Rage</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=1rponSUD1L8</desc>
+    <category xml:lang="fa">تاک‌شو</category>
+  </programme>
   <programme start="20261202213000 +0000" stop="20261202230800 +0000" channel="cinema">
     <title xml:lang="fa">مرغ دریایی</title>
     <title xml:lang="en">The Seagull</title>
@@ -853,6 +859,18 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/29017c1ae553cc374846afed6df7f43a7e4278af-450x253.png" />
     <url>https://www.iranintl.com/fa/program/talk-show</url>
   </programme>
+  <programme start="20261202230000 +0000" stop="20261203000000 +0000" channel="family">
+    <title xml:lang="fa">وان پیس</title>
+    <title xml:lang="en">One Piece</title>
+    <desc xml:lang="fa">در دنیای دریانوردی، یک کاپیتان دزد دریایی جوان به همراه خدمه خود برای رسیدن به عنوان پادشاه دزدان دریایی و کشف گنج اسطوره ای معروف به "One Piece" حرکت می کند</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2026</date>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>8.5</value>
+    </rating>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-69985.20261130-132103.jpg" />
+  </programme>
   <programme start="20261202230000 +0000" stop="20261202234300 +0000" channel="medical">
     <title xml:lang="fa">نیو آمستردام</title>
     <title xml:lang="en">New Amsterdam</title>
@@ -865,6 +883,17 @@
       <value>8.3</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/jsH4AeGZn5Q6h314A3OTUHKxHhR.jpg" />
+  </programme>
+  <programme start="20261202230000 +0000" stop="20261203004000 +0000" channel="reality">
+    <title xml:lang="fa">اجرای زنده کینگ گنو در توکیو دوم</title>
+    <title xml:lang="en">King Gnu Live at TOKYO DOME</title>
+    <desc xml:lang="fa">اولین اجرای King Gnu در توکیو دوم، اوج پنج سال فعالیتشان بود؛ کنسرتی دو روزه که نزدیک به ۱۰۰ هزار نفر را کشاند و با اجرای نفس‌گیر ۲۴ آهنگ، از هیت‌های قدیمی تا جدید، به خاطره‌ای فراموش‌نشدنی بدل شد.</desc>
+    <category xml:lang="fa">کنسرت</category>
+    <date xml:lang="en">2023</date>
+    <rating>
+      <value>7.2</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/Xy5P0M5il64DBeapjeTx5r9eEA.jpg" />
   </programme>
   <programme start="20261202230000 +0000" stop="20261202234300 +0000" channel="series">
     <title xml:lang="fa">فلش</title>
@@ -879,10 +908,62 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/uDnx0j18nFM4JFLMviF3GK1biTF.jpg" />
   </programme>
+  <programme start="20261202233000 +0000" stop="20261203000900 +0000" channel="China">
+    <title xml:lang="fa">ملاقات با شما</title>
+    <title xml:lang="en">Meeting You</title>
+    <sub-title xml:lang="fa">آشنایی با تو</sub-title>
+    <desc xml:lang="fa">عشق غیرمنتظره‌ای میان نابغه‌ای گوشه‌گیر و دختری پرشور و اجتماعی شکل می‌گیرد و مرزهای ارتباط و رفاقت را به چالش می‌کشد.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2020</date>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>7.7</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" />
+  </programme>
+  <programme start="20261202233000 +0000" stop="20261203003000 +0000" channel="docs">
+    <title xml:lang="fa">اسلاید</title>
+    <desc xml:lang="fa">هر قاب عکس قصه‌ای دارد</desc>
+    <category xml:lang="fa">برنامه تلویزیونی</category>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-67448.20261129-224605.jpg" />
+  </programme>
   <programme start="20261202233000 +0000" stop="20261202234500 +0000" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261202233000 +0000" stop="20261203003400 +0000" channel="korea">
+    <title xml:lang="fa">منو به وجد بیار</title>
+    <title xml:lang="en">Love in Disguise</title>
+    <sub-title xml:lang="fa">قسمت اول</sub-title>
+    <desc xml:lang="fa">یی‌جون، وارث گروه تائه‌کانگ، مظنون اصلی یک قتل تکان‌دهنده است. جائه‌هی برای کشف حقیقت با هویتی پنهان به او نزدیک می‌شود، اما هرچه به رازها نزدیک‌تر می‌شوند، عشقشان هم عمیق‌تر می‌شود؛ آیا می‌توانند با این همه دروغ و خطر، به هم برسند؟</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2026</date>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>8.8</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/c9DEtqCDZBPL9i06WmbDrcndrBy.jpg" />
+  </programme>
+  <programme start="20261202233000 +0000" stop="20261203001500 +0000" channel="turkey">
+    <title xml:lang="fa">خانواده</title>
+    <title xml:lang="en">The Family</title>
+    <sub-title xml:lang="fa">قسمت سیزدهم</sub-title>
+    <desc xml:lang="fa">داستان آسلان، پسر یک خانواده بزرگ و صاحب کلوب شبانه‌ای است؛ مردی زیرک، تاریک و مرموز. با ورود روان‌شناس دوین به زندگی او، همه‌چیز به رابطه‌ای پرتنش و پرهیجان تبدیل می‌شود.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2023</date>
+    <episode-num system="onscreen">S01E18</episode-num>
+    <rating>
+      <value>7.7</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/o1FRgsUSD0mqrmwZtCDtGmZbCh3.jpg" />
+  </programme>
+  <programme start="20261202234500 +0000" stop="20261203011500 +0000" channel="Voyage">
+    <title xml:lang="fa">فیلیپینِ ناشناخته</title>
+    <title xml:lang="en">UNSEEN PHILIPPINES</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=EyYOJ4EL_EE</desc>
+    <category xml:lang="fa">فیلم مستند</category>
   </programme>
   <programme start="20261202234500 +0000" stop="20261202235500 +0000" channel="cinema">
     <title xml:lang="fa">فصل گمشده بیل را بکش: انتقام یاکی</title>
@@ -894,6 +975,19 @@
       <value>6.1</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/x14YpgJ9Z77vufopLaPGDFSftcM.jpg" />
+  </programme>
+  <programme start="20261202234500 +0000" stop="20261203000400 +0000" channel="comedy">
+    <title xml:lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title xml:lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <sub-title xml:lang="fa">خانه‌ای دوپاره</sub-title>
+    <desc xml:lang="fa">جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2024</date>
+    <episode-num system="onscreen">S01E10</episode-num>
+    <rating>
+      <value>8</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" />
   </programme>
   <programme start="20261202234500 +0000" stop="20261203003000 +0000" channel="iranintl.iitv">
     <title lang="fa">۲۴ با فرداد فرحزاد</title>
