@@ -68,7 +68,7 @@ def import_voa_schedule(tv, channel_id):
     seen = set()
     for heading in soup.find_all(["h2", "h3", "h4", "h5"]):
         title = heading.get_text(" ", strip=True)
-        if not title:
+        if not title or title in {"مشترک شوید", "عضویت"}:
             continue
         container = nearest_schedule_container(heading, time_pattern)
         if container is None:
