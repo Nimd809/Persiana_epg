@@ -38,7 +38,7 @@ def nearest_schedule_container(node, time_pattern, duration_required=False):
         text = parent.get_text(" ", strip=True)
         if len(re.findall(time_pattern, normalize_digits(text))) != 1:
             continue
-        if duration_required and not re.search(r"\\b\\d{2}:\\d{2}:\\d{2}\\b", text):
+        if duration_required and not re.search(r"\b\d{2}:\d{2}:\d{2}\b", text):
             continue
         return parent
     return None
@@ -51,7 +51,7 @@ def append_external_programme(tv, channel_id, start_dt, end_dt, title, descripti
         "stop": end_dt.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000"),
         "channel": channel_id,
     })
-    language = "fa" if re.search(r"[\\u0600-\\u06FF]", title) else "en"
+    language = "fa" if re.search(r"[\u0600-\u06FF]", title) else "en"
     add_text(node, "title", title, language)
     add_text(node, "desc", description, language)
     return node
@@ -63,7 +63,7 @@ def import_voa_schedule(tv, channel_id):
     soup = BeautifulSoup(response.content, "html.parser")
     tehran = ZoneInfo("Asia/Tehran")
     schedule_date = datetime.now(tehran).date()
-    time_pattern = r"(\\d{1,2}:\\d{2})\\s*[-–]\\s*(\\d{1,2}:\\d{2})"
+    time_pattern = r"(\d{1,2}:\d{2})\s*[-–]\s*(\d{1,2}:\d{2})"
     rows = []
     seen = set()
     for heading in soup.find_all(["h2", "h3", "h4", "h5"]):
@@ -112,15 +112,15 @@ def import_bbc_persian_schedule(tv, channel_id):
         response = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PersianaEPG/1.0)"}, timeout=45)
         response.raise_for_status()
         soup = BeautifulSoup(response.content, "html.parser")
-        time_pattern = r"(\\d{2}:\\d{2})\\s*GMT"
+        time_pattern = r"(\d{2}:\d{2})\s*GMT"
         seen = set()
-        for time_node in soup.find_all(string=re.compile(r"\\d{2}:\\d{2}\\s*GMT")):
+        for time_node in soup.find_all(string=re.compile(r"\d{2}:\d{2}\s*GMT")):
             container = nearest_schedule_container(time_node.parent, time_pattern, duration_required=True)
             if container is None:
                 continue
             text = normalize_digits(container.get_text(" ", strip=True))
             time_match = re.search(time_pattern, text)
-            duration_match = re.search(r"\\b(\\d{2}):(\\d{2}):(\\d{2})\\b", text)
+            duration_match = re.search(r"\b(\d{2}):(\d{2}):(\d{2})\b", text)
             if not time_match or not duration_match:
                 continue
             title_node = container.find(["h2", "h3", "h4", "h5"])
