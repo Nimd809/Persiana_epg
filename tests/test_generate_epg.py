@@ -27,22 +27,22 @@ class PersianaTimeTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 parse_persiana_api_timestamps(item)
 
-    def test_xmltv_time_uses_iran_local_date_at_midnight(self):
-        instant = self.epoch("2026-12-02T20:30:00")
-        self.assertEqual(xmltv_time(instant), "20261203000000 +0330")
+    def test_xmltv_time_keeps_iran_wall_clock_for_london_pvr(self):
+        cases = [
+            ("2026-12-02T20:30:00", "20261203000000 +0000"),
+            ("2026-12-03T00:00:00", "20261203033000 +0000"),
+            ("2026-07-02T19:30:00", "20260702230000 +0000"),
+        ]
+        for instant_text, expected in cases:
+            self.assertEqual(xmltv_time(self.epoch(instant_text)), expected)
 
-    def test_xmltv_time_preserves_the_original_instant(self):
-        for value in ("2026-12-02T20:30:00", "2026-12-03T00:00:00", "2026-07-02T19:30:00"):
-            instant = self.epoch(value)
-            self.assertEqual(parse_xmltv_timestamp(xmltv_time(instant)), instant)
-
-    def test_normalize_rows_writes_iran_time_to_both_boundaries(self):
+    def test_normalize_rows_writes_iran_wall_clock_to_both_boundaries(self):
         instant = self.epoch("2026-12-02T20:30:00")
         node = ET.Element("programme")
         ET.SubElement(node, "title").text = "Midnight"
         rows = normalize_rows([(instant, instant + 3600, node)])
-        self.assertEqual(rows[0][2].get("start"), "20261203000000 +0330")
-        self.assertEqual(rows[0][2].get("stop"), "20261203010000 +0330")
+        self.assertEqual(rows[0][2].get("start"), "20261203000000 +0000")
+        self.assertEqual(rows[0][2].get("stop"), "20261203010000 +0000")
 
     def test_overlap_truncates_previous_entry_without_reopening_it(self):
         a = ET.Element("programme")
@@ -51,6 +51,7 @@ class PersianaTimeTests(unittest.TestCase):
         ET.SubElement(b, "title").text = "B"
         rows = normalize_rows([(100, 300, a), (200, 400, b)])
         self.assertEqual([(s, e) for s, e, _ in rows], [(100, 200), (200, 400)])
+
 
 if __name__ == "__main__":
     unittest.main()
