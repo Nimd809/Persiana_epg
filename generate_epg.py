@@ -114,7 +114,7 @@ def import_bbc_persian_schedule(tv, channel_id):
         soup = BeautifulSoup(response.content, "html.parser")
         time_pattern = r"(\d{2}:\d{2})\s*GMT"
         seen = set()
-        for time_node in soup.find_all(string=re.compile(r"\d{2}:\d{2}\s*GMT")):
+        for time_node in soup.find_all(string=re.compile(r"\b\d{2}:\d{2}\b")):
             container = nearest_schedule_container(time_node.parent, time_pattern, duration_required=True)
             if container is None:
                 continue
