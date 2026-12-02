@@ -197,7 +197,7 @@ def import_bbc_persian_schedule(tv, channel_id):
                     continue
                 # The BBC article publishes start times, not durations. Use conservative
                 # EPG slot lengths: 60 min for feature strands, 30 min for short magazine shows.
-                duration = 60 if title in {"آپارات", "۳۷ درجه"} else 30
+                duration = 60 if title == "۳۷ درجه" else 30
                 end_dt = start_dt + timedelta(minutes=duration)
                 node = append_external_programme(tv, channel_id, start_dt, end_dt, title)
                 if node is not None:
@@ -207,11 +207,22 @@ def import_bbc_persian_schedule(tv, channel_id):
     for row in rows:
         unique[(row[0], row[1], row[2].findtext("title") or "")] = row
     rows = sorted(unique.values(), key=lambda row: (row[0], row[1]))
+    # The BBC page publishes start times but not durations. Keep slots conservative and
+    # resolve conflicts by trimming the earlier estimated slot; drop it if less than 15m remains.
+    conflict_free = []
+    for index, row in enumerate(rows):
+        start_ts, end_ts, node = row
+        if index + 1 < len(rows) and end_ts > rows[index + 1][0]:
+            next_start = rows[index + 1][0]
+            if next_start - start_ts < 15 * 60:
+                print(f"WARNING: Skipping overlapping short BBC Persian slot: {node.findtext('title')} at {start_ts}")
+                continue
+            end_ts = next_start
+            node.set("stop", datetime.fromtimestamp(end_ts, timezone.utc).strftime("%Y%m%d%H%M%S +0000"))
+        conflict_free.append((start_ts, end_ts, node))
+    rows = conflict_free
     if len(rows) < 5:
         raise RuntimeError(f"Only {len(rows)} BBC Persian programme slots generated for the next 8 days")
-    for previous, current in zip(rows, rows[1:]):
-        if current[0] < previous[1] and current[2].findtext("title") != previous[2].findtext("title"):
-            print("WARNING: BBC Persian schedule contains overlapping programme slots")
     print(f"Imported {len(rows)} BBC Persian non-news programme slots from {source_url}; schedule times are Tehran local time")
     return rows
 
