@@ -1,0 +1,112 @@
+import json
+import os
+import sys
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from pathlib import Path
+
+import requests
+
+API_URL = "https://persianagroup.com/api/v1/home"
+OUT = Path("epg.xml")
+
+def xmltv_time(value):
+    return datetime.fromtimestamp(int(value), tz=timezone.utc).strftime("%Y%m%d%H%M%S +0000")
+
+def add_text(parent, tag, value, lang="fa"):
+    if value is None:
+        return
+    value = str(value).strip()
+    if not value:
+        return
+    node = ET.SubElement(parent, tag)
+    node.set("{http://www.w3.org/XML/1998/namespace}lang", lang)
+    node.text = value
+
+def main():
+    response = requests.get(API_URL, headers={
+        "User-Agent": "Mozilla/5.0 (compatible; PersianaEPG/1.0)",
+        "Accept": "application/json",
+        "Referer": "https://persianagroup.com/schedule.html",
+    }, timeout=45)
+    response.raise_for_status()
+    data = response.json()
+
+    if not isinstance(data, dict) or not isinstance(data.get("epg"), dict):
+        raise RuntimeError("Persiana API response has no EPG dictionary")
+    if data.get("stale") is True:
+        raise RuntimeError("Persiana API marks this schedule as stale; keeping previous epg.xml")
+
+    channels = data.get("channels") or []
+    epg = data["epg"]
+    total = sum(len(items) for items in epg.values() if isinstance(items, list))
+    if total < 1:
+        raise RuntimeError("No programme entries found; refusing to overwrite EPG")
+
+    tv = ET.Element("tv", {
+        "generator-info-name": "Persiana EPG automatic generator",
+        "generator-info-url": "https://persianagroup.com/schedule.html",
+    })
+
+    known = set()
+    for channel in channels:
+        cid = str(channel.get("id") or "").strip()
+        if not cid or cid in known:
+            continue
+        known.add(cid)
+        node = ET.SubElement(tv, "channel", {"id": cid})
+        add_text(node, "display-name", channel.get("name") or cid, "en")
+        add_text(node, "display-name", channel.get("nameFa") or channel.get("name") or cid, "fa")
+        logo = channel.get("logo")
+        if logo and str(logo).startswith("http"):
+            ET.SubElement(node, "icon", {"src": str(logo)})
+
+    emitted = 0
+    for channel_id, items in epg.items():
+        if not isinstance(items, list):
+            continue
+        if channel_id not in known:
+            node = ET.SubElement(tv, "channel", {"id": str(channel_id)})
+            add_text(node, "display-name", str(channel_id), "en")
+            known.add(channel_id)
+        for item in items:
+            try:
+                start = int(item.get("startsAt"))
+                end = int(item.get("endsAt"))
+                if end <= start:
+                    continue
+                title_fa = item.get("fa") or item.get("en") or "برنامه"
+                title_en = item.get("en")
+                programme = ET.SubElement(tv, "programme", {
+                    "start": xmltv_time(start),
+                    "stop": xmltv_time(end),
+                    "channel": str(channel_id),
+                })
+                add_text(programme, "title", title_fa, "fa")
+                if title_en and title_en != title_fa:
+                    add_text(programme, "title", title_en, "en")
+                add_text(programme, "sub-title", item.get("episodeTitle"), "fa")
+                add_text(programme, "desc", item.get("desc_fa") or item.get("descFa"), "fa")
+                add_text(programme, "desc", item.get("desc_en") or item.get("descEn"), "en")
+                add_text(programme, "category", item.get("type"), "fa")
+                add_text(programme, "date", item.get("year"), "en")
+                if item.get("season") is not None:
+                    ET.SubElement(programme, "episode-num", {"system": "onscreen"}).text = f"S{int(item['season']):02d}E{int(item.get('episode') or 0):02d}"
+                if item.get("imdb") is not None:
+                    ET.SubElement(programme, "rating").append(ET.Element("value"))
+                    programme.find("rating/value").text = str(item["imdb"])
+                poster = item.get("poster")
+                if poster and str(poster).startswith("http"):
+                    ET.SubElement(programme, "icon", {"src": str(poster)})
+                emitted += 1
+            except (TypeError, ValueError, OverflowError):
+                continue
+
+    if emitted < 1:
+        raise RuntimeError("No valid programmes could be converted")
+    ET.indent(tv, space="  ")
+    ET.ElementTree(tv).write(OUT, encoding="utf-8", xml_declaration=True)
+    print(f"Generated {OUT}: {len(known)} channels, {emitted} programmes; API date={data.get('date')}, builtAt={data.get('builtAt')}")
+
+if __name__ == "__main__":
+    main()
