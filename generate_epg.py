@@ -180,19 +180,13 @@ def import_bbc_persian_schedule(tv, channel_id):
             if day_rule == "monthly_first_wednesday":
                 if day.weekday() != 2 or day.day > 7:
                     continue
-                start_h, start_m = times[0]
-                if len(times) > 1:
-                    end_h, end_m = times[1]
-                    start_dt = datetime.combine(day, datetime.min.time(), tzinfo=tehran).replace(hour=start_h, minute=start_m)
-                    end_dt = datetime.combine(day, datetime.min.time(), tzinfo=tehran).replace(hour=end_h, minute=end_m)
-                    if end_dt <= start_dt:
-                        end_dt += timedelta(days=1)
-                else:
+                # The published line lists two transmission times, not one four-hour duration.
+                for start_h, start_m in times:
                     start_dt = datetime.combine(day, datetime.min.time(), tzinfo=tehran).replace(hour=start_h, minute=start_m)
                     end_dt = start_dt + timedelta(minutes=60)
-                node = append_external_programme(tv, channel_id, start_dt, end_dt, title)
-                if node is not None:
-                    rows.append((int(start_dt.timestamp()), int(end_dt.timestamp()), node))
+                    node = append_external_programme(tv, channel_id, start_dt, end_dt, title)
+                    if node is not None:
+                        rows.append((int(start_dt.timestamp()), int(end_dt.timestamp()), node))
                 continue
             if day.weekday() != day_rule:
                 continue
@@ -218,8 +212,6 @@ def import_bbc_persian_schedule(tv, channel_id):
     for previous, current in zip(rows, rows[1:]):
         if current[0] < previous[1] and current[2].findtext("title") != previous[2].findtext("title"):
             print("WARNING: BBC Persian schedule contains overlapping programme slots")
-    for _, _, node in rows:
-        tv.append(node)
     print(f"Imported {len(rows)} BBC Persian non-news programme slots from {source_url}; schedule times are Tehran local time")
     return rows
 
