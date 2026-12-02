@@ -80,6 +80,43 @@ def main():
     all_starts = []
     all_ends = []
     programmes_by_channel = {}
+
+    # Import the real MBC Persia schedule from the Shahid/Persiana XMLTV source.
+    # The source identifies this channel as shahid-418308; remap it to the
+    # playlist ID MBC.Persia.ir so the playlist and EPG match.
+    mbc_source_url = "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/persiana.xml"
+    try:
+        mbc_response = requests.get(mbc_source_url, headers={"User-Agent": "Mozilla/5.0"}, timeout=45)
+        mbc_response.raise_for_status()
+        mbc_root = ET.fromstring(mbc_response.content)
+        mbc_source_id = "shahid-418308"
+        mbc_target_id = "MBC.Persia.ir"
+        mbc_rows = []
+        for source_programme in mbc_root.findall("programme"):
+            if source_programme.get("channel") != mbc_source_id:
+                continue
+            cloned = ET.fromstring(ET.tostring(source_programme, encoding="utf-8"))
+            cloned.set("channel", mbc_target_id)
+            start_text = cloned.get("start", "")[:14]
+            end_text = cloned.get("stop", "")[:14]
+            start_dt = datetime.strptime(start_text, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+            end_dt = datetime.strptime(end_text, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+            start_ts, end_ts = int(start_dt.timestamp()), int(end_dt.timestamp())
+            if end_ts <= start_ts:
+                continue
+            tv.append(cloned)
+            mbc_rows.append((start_ts, end_ts, cloned))
+            all_starts.append(start_ts)
+            all_ends.append(end_ts)
+            emitted += 1
+        mbc_rows.sort(key=lambda row: (row[0], row[1]))
+        programmes_by_channel[mbc_target_id] = mbc_rows
+        if mbc_rows:
+            populated_channels.add(mbc_target_id)
+        print(f"Imported {len(mbc_rows)} MBC Persia programmes from {mbc_source_url}")
+    except (requests.RequestException, ET.ParseError, TypeError, ValueError) as exc:
+        print(f"WARNING: Could not import MBC Persia schedule: {exc}")
+
     for channel_id, items in epg.items():
         if not isinstance(items, list):
             continue
