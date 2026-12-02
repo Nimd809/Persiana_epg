@@ -55,7 +55,9 @@ def normalize_rows(rows):
     return clean
 
 
-def load_previous_channel_rows(channel_id):
+def load_previous_channel_rows(channel_id, now_ts=None):
+    if now_ts is None:
+        now_ts = int(datetime.now(timezone.utc).timestamp())
     if not OUT.exists():
         return []
     try:
@@ -70,6 +72,9 @@ def load_previous_channel_rows(channel_id):
             start_ts = parse_xmltv_timestamp(node.get("start"))
             end_ts = parse_xmltv_timestamp(node.get("stop"))
         except ValueError:
+            continue
+        # Never resurrect a programme whose full date/time has already passed.
+        if end_ts <= now_ts:
             continue
         rows.append((start_ts, end_ts, ET.fromstring(ET.tostring(node, encoding="utf-8"))))
     return normalize_rows(rows)
@@ -87,7 +92,9 @@ def add_text(parent, tag, value, lang="fa"):
     node.text = value
 
 
-def import_xmltv_schedule(url, source_channel_id, target_channel_id, minimum=1):
+def import_xmltv_schedule(url, source_channel_id, target_channel_id, minimum=1, now_ts=None):
+    if now_ts is None:
+        now_ts = int(datetime.now(timezone.utc).timestamp())
     response = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=45)
     response.raise_for_status()
     root = ET.fromstring(response.content)
@@ -102,7 +109,7 @@ def import_xmltv_schedule(url, source_channel_id, target_channel_id, minimum=1):
             end_ts = parse_xmltv_timestamp(node.get("stop"))
         except ValueError:
             continue
-        if end_ts <= start_ts:
+        if end_ts <= start_ts or end_ts <= now_ts:
             continue
         rows.append((start_ts, end_ts, node))
     rows = normalize_rows(rows)
@@ -118,6 +125,7 @@ def main():
     }, timeout=45)
     response.raise_for_status()
     data = response.json()
+    now_ts = int(datetime.now(timezone.utc).timestamp())
 
     if not isinstance(data, dict) or not isinstance(data.get("epg"), dict):
         raise RuntimeError("Persiana API response has no EPG dictionary")
@@ -178,7 +186,7 @@ def main():
     # Iran International: import its maintained XMLTV schedule.
     iranintl_url = "https://raw.githubusercontent.com/SandObserver/live-tv-guide/main/output/iranintl.xml"
     try:
-        rows = import_xmltv_schedule(iranintl_url, "iranintl.iitv", "iranintl.iitv", minimum=100)
+        rows = import_xmltv_schedule(iranintl_url, "iranintl.iitv", "iranintl.iitv", minimum=100, now_ts=now_ts)
         programmes_by_channel["iranintl.iitv"] = rows
         populated_channels.add("iranintl.iitv")
         for start_ts, end_ts, node in rows:
@@ -188,7 +196,7 @@ def main():
             emitted += 1
         print(f"Imported {len(rows)} Iran International programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        rows = load_previous_channel_rows("iranintl.iitv")
+        rows = load_previous_channel_rows("iranintl.iitv", now_ts=now_ts)
         if not rows:
             raise RuntimeError(f"Iran International schedule failed and no valid previous data exists: {exc}") from exc
         programmes_by_channel["iranintl.iitv"] = rows
@@ -201,7 +209,7 @@ def main():
     # MBC Persia: remap the upstream Shahid channel ID to our playlist tvg-id.
     mbc_url = "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/persiana.xml"
     try:
-        rows = import_xmltv_schedule(mbc_url, "shahid-418308", "MBC.Persia.ir", minimum=20)
+        rows = import_xmltv_schedule(mbc_url, "shahid-418308", "MBC.Persia.ir", minimum=20, now_ts=now_ts)
         programmes_by_channel["MBC.Persia.ir"] = rows
         populated_channels.add("MBC.Persia.ir")
         for start_ts, end_ts, node in rows:
@@ -211,7 +219,7 @@ def main():
             emitted += 1
         print(f"Imported {len(rows)} MBC Persia programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        rows = load_previous_channel_rows("MBC.Persia.ir")
+        rows = load_previous_channel_rows("MBC.Persia.ir", now_ts=now_ts)
         if not rows:
             raise RuntimeError(f"MBC Persia schedule failed and no valid previous data exists: {exc}") from exc
         programmes_by_channel["MBC.Persia.ir"] = rows
@@ -234,7 +242,8 @@ def main():
             try:
                 start = int(item.get("startsAt"))
                 end = int(item.get("endsAt"))
-                if end <= start:
+                # Compare full Unix timestamps, not clock time alone; discard expired entries.
+                if end <= start or end <= now_ts:
                     continue
                 title_fa = item.get("fa") or item.get("en") or "برنامه"
                 title_en = item.get("en")
