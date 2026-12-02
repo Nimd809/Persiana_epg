@@ -92,11 +92,199 @@
     <display-name xml:lang="en">MBC Persia</display-name>
     <display-name xml:lang="fa">ام‌بی‌سی پرشیا</display-name>
   </channel>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="MBC.Persia.ir">
+  <programme start="20261130235500 +0000" stop="20261201030500 +0000" channel="MBC.Persia.ir">
+    <title>The Lord Of The Rings: The Return Of The King</title>
+    <desc>As armies mass for a final battle that will decide the fate of the world, one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men.</desc>
+  </programme>
+  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="Rap">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="Rap">
+  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="folk">
     <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="iranian">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="music">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="nostalgia">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="setmix">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="travel">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261201030500 +0000" stop="20261201044500 +0000" channel="MBC.Persia.ir">
+    <title>Admission</title>
+    <desc>An admissions officer must re-evaluate her personal and professional existences as she finds herself bending the admissions rules for a student, putting at risk the future she thought she always wanted.</desc>
+  </programme>
+  <programme start="20261201044500 +0000" stop="20261201051800 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 157</title>
+    <desc>Nalan’s threats against Mukerrem are exposed, while Halit accuses Nuzhet and Nur of murdering Anwar. Doubts begin to eat away at Nalan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201051800 +0000" stop="20261201055500 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 158</title>
+    <desc>Convinced that the truth has been buried for years, Nalan and Turkan move to reopen Anwar’s case by exhuming his body and reinvestigating his death.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201055500 +0000" stop="20261201064800 +0000" channel="MBC.Persia.ir">
+    <title>Wa Tabqa Layla Season 1 Episode 106</title>
+    <desc>In a bid to stay one step ahead of Reet, Maya intends to show the footage to Yuvraj, as the latter finds out from Reet everything that transpired between Katha and Viaan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201064800 +0000" stop="20261201065900 +0000" channel="MBC.Persia.ir">
+    <title>Edmond And Lucy Season 1 Episode 9</title>
+    <desc>The Baby Bird</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/Thump_Edmond_and_Lucy/original/Thump_Edmond_and_Lucy.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201065900 +0000" stop="20261201071100 +0000" channel="MBC.Persia.ir">
+    <title>Edmond And Lucy Season 1 Episode 10</title>
+    <desc>The Trading Fair</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/Thump_Edmond_and_Lucy/original/Thump_Edmond_and_Lucy.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201071100 +0000" stop="20261201073800 +0000" channel="MBC.Persia.ir">
+    <title>Space Nova Season 2 Episode 2</title>
+    <desc>The Nova family races to save Ziggy and reclaim the Stardust Key after a hijack tears their ship apart, sending hope spiraling into the farthest reaches of space.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/01c681a2-0a0b-4adf-acdb-cc61d449fc44?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201073800 +0000" stop="20261201080400 +0000" channel="MBC.Persia.ir">
+    <title>Street Football Season 5 Episode 1</title>
+    <desc>After being rejected by the local street football club, an 11-year-old boy starts his own team to follow his dream of competing in the Street Football World Cup.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/e9a56120-06c3-4d2c-abc3-43015fcfbda8?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201080400 +0000" stop="20261201083000 +0000" channel="MBC.Persia.ir">
+    <title>Tales Of The Teenage Mutant Ninja Turtles</title>
+    <desc>Faced with new threats and teaming up with old allies, the Turtles will be challenged like never before as Leo, Raph, Donnie and Mikey each go it alone for the first time.</desc>
+  </programme>
+  <programme start="20261201083000 +0000" stop="20261201093000 +0000" channel="MBC.Persia.ir">
+    <title>Matbakh Al Madeena Season 1 Episode 26</title>
+    <desc>A brutal crime shakes the amusement park, forcing everyone to confront a harsh truth: protect yourself or pay the price. Talhat faces yet another blow tied to the restaurant.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/94d9d89d-a230-4d12-bc35-06ee951deb22?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201093000 +0000" stop="20261201100500 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 157</title>
+    <desc>Nalan’s threats against Mukerrem are exposed, while Halit accuses Nuzhet and Nur of murdering Anwar. Doubts begin to eat away at Nalan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201100500 +0000" stop="20261201104000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 158</title>
+    <desc>Convinced that the truth has been buried for years, Nalan and Turkan move to reopen Anwar’s case by exhuming his body and reinvestigating his death.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201104000 +0000" stop="20261201113000 +0000" channel="MBC.Persia.ir">
+    <title>Wa Tabqa Layla Season 1 Episode 107</title>
+    <desc>Ashan confesses his love for Vanya. Reet riles Yuvraj up, leading to an assault at Viaan’s wedding.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201113000 +0000" stop="20261201120500 +0000" channel="MBC.Persia.ir">
+    <title>Fareed Season 1 Episode 35</title>
+    <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201120500 +0000" stop="20261201123400 +0000" channel="MBC.Persia.ir">
+    <title>Fareed Season 1 Episode 36</title>
+    <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201123400 +0000" stop="20261201133000 +0000" channel="MBC.Persia.ir">
+    <title>Matbakh Al Madeena Season 1 Episode 26</title>
+    <desc>A brutal crime shakes the amusement park, forcing everyone to confront a harsh truth: protect yourself or pay the price. Talhat faces yet another blow tied to the restaurant.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/94d9d89d-a230-4d12-bc35-06ee951deb22?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201133000 +0000" stop="20261201140100 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 157</title>
+    <desc>Nalan’s threats against Mukerrem are exposed, while Halit accuses Nuzhet and Nur of murdering Anwar. Doubts begin to eat away at Nalan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201140100 +0000" stop="20261201143000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 158</title>
+    <desc>Convinced that the truth has been buried for years, Nalan and Turkan move to reopen Anwar’s case by exhuming his body and reinvestigating his death.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201143000 +0000" stop="20261201150200 +0000" channel="MBC.Persia.ir">
+    <title>Death Note Season 1 Episode 33</title>
+    <desc>A high school student receives power over life and death with the stroke of a pen and plans to rid the world of evil, namely the people he believes are evil.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2021/Amr/movies/Thump_Death_Note/original/Thump_Death_Note.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201150200 +0000" stop="20261201153000 +0000" channel="MBC.Persia.ir">
+    <title>Death Note Season 1 Episode 34</title>
+    <desc>A high school student receives power over life and death with the stroke of a pen and plans to rid the world of evil, namely the people he believes are evil.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2021/Amr/movies/Thump_Death_Note/original/Thump_Death_Note.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201153000 +0000" stop="20261201160000 +0000" channel="MBC.Persia.ir">
+    <title>Heroines Season 2 Episode 5</title>
+    <desc>A new era in women’s sport, Heroines celebrates its rise while tackling the unique challenges that still stand in its way.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/83821463-3c63-43b9-a5b2-d0ec142b1738?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201160000 +0000" stop="20261201163000 +0000" channel="MBC.Persia.ir">
+    <title>Action Zone</title>
+    <desc>Action, horror, comedy, news, specials and the biggest stars: Action Zone has them all. The TV show that’s guaranteed to keep you on the edge of your seat!</desc>
+  </programme>
+  <programme start="20261201163000 +0000" stop="20261201170400 +0000" channel="MBC.Persia.ir">
+    <title>Fareed Season 1 Episode 37</title>
+    <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201170400 +0000" stop="20261201173500 +0000" channel="MBC.Persia.ir">
+    <title>Fareed Season 1 Episode 38</title>
+    <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201173500 +0000" stop="20261201180700 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 159</title>
+    <desc>With Nalan intent on exhuming Anwar’s body, fear spreads through the Kizilbag family. Halit tries to mend the growing rift between Seniha and Cihan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201180700 +0000" stop="20261201183500 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 160</title>
+    <desc>Anwar's autopsy reveals that his death was a homicide, sparking a direct clash between Nuzhet and Nur on one side, and Halit and Seniha on the other. Nalan finally confronts her husband with the truth.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201183500 +0000" stop="20261201193000 +0000" channel="MBC.Persia.ir">
+    <title>Matbakh Al Madeena Season 1 Episode 27</title>
+    <desc>Shuja’ and Abed join forces for a perilous plan. Amjad and Reda honour Maya’s wish. Noura unearths a secret at the amusement park that could change everything.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/94d9d89d-a230-4d12-bc35-06ee951deb22?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201193000 +0000" stop="20261201210400 +0000" channel="MBC.Persia.ir">
+    <title>Mr. Peabody &amp; Sherman</title>
+    <desc>When mischievous boy Sherman and his dog Mr. Peabody take their time machine - the WABAC - out for a joyride to impress his friend, they accidentally rip a hole in the universe, wreaking havoc on the most important events in world history.</desc>
+  </programme>
+  <programme start="20261201210400 +0000" stop="20261201213000 +0000" channel="MBC.Persia.ir">
+    <title>Hollywood Buzz</title>
+    <desc>Hollywood Buzz features an energetic mix of the latest news and gossip from Hollywood stars, including exclusive interviews and behind-the-scenes footage.</desc>
+  </programme>
+  <programme start="20261201213000 +0000" stop="20261201215900 +0000" channel="MBC.Persia.ir">
+    <title>Action Zone</title>
+    <desc>Action, horror, comedy, news, specials and the biggest stars: Action Zone has them all. The TV show that’s guaranteed to keep you on the edge of your seat!</desc>
+  </programme>
+  <programme start="20261201215900 +0000" stop="20261201223000 +0000" channel="MBC.Persia.ir">
+    <title>Heroines Season 2 Episode 5</title>
+    <desc>A new era in women’s sport, Heroines celebrates its rise while tackling the unique challenges that still stand in its way.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/83821463-3c63-43b9-a5b2-d0ec142b1738?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201223000 +0000" stop="20261202000000 +0000" channel="MBC.Persia.ir">
+    <title>Helen's Dead</title>
+    <desc>Aimless Addie crashes a party to expose her boyfriend Adam’s affair with her cousin Helen—only to find her dead and every guest a suspect...
+</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/ee9614dd-e5a2-437b-8c95-a8aa92145e2f?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261201223000 +0000" stop="20261202000000 +0000" channel="MBC.Persia.ir">
+    <title>Helen's Dead</title>
+    <desc>Aimless Addie crashes a party to expose her boyfriend Adam’s affair with her cousin Helen—only to find her dead and every guest a suspect...
+</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/ee9614dd-e5a2-437b-8c95-a8aa92145e2f?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202023000 +0000" channel="MBC.Persia.ir">
+    <title>Batti Gul Meter Chalu</title>
+    <desc>The lives of childhood friends SK, Lalita, and Sundar take a shocking turn after Sundar's printing press receives a hugely inflated electricity bill.</desc>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202023000 +0000" channel="MBC.Persia.ir">
+    <title>Batti Gul Meter Chalu</title>
+    <desc>The lives of childhood friends SK, Lalita, and Sundar take a shocking turn after Sundar's printing press receives a hugely inflated electricity bill.</desc>
   </programme>
   <programme start="20261202000000 +0000" stop="20261202012100 +0000" channel="cinema">
     <title xml:lang="fa">سقوط آزاد</title>
@@ -108,24 +296,6 @@
       <value>5.5</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/ruUtAsLOTVruXpUeMIJ45Yi5Iny.jpg" />
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="folk">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="iranian">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="music">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="nostalgia">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="setmix">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="travel">
-    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202001500 +0000" stop="20261202011500 +0000" channel="Podcast">
     <title xml:lang="fa">با زندگی در لحظه، عمیق‌تر زندگی کنید | اکهارت تله</title>
@@ -157,6 +327,12 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/6M34aDRWttbjApzgWqYr43xpJzA.jpg" />
   </programme>
+  <programme start="20261202023000 +0000" stop="20261202040000 +0000" channel="MBC.Persia.ir">
+    <title>Undisputed</title>
+    <desc>When the heavyweight world champion is imprisoned, an ex-mob boss decides to call in favours from outside to organize a showdown with the prison’s undefeated champ. 
+</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/49169609-8370-4486-88f5-375200242d2f?height=270&amp;width=480&amp;version=1" />
+  </programme>
   <programme start="20261202030000 +0000" stop="20261202043000 +0000" channel="Podcast">
     <title xml:lang="fa">اسلاید</title>
     <desc xml:lang="fa">هر قاب عکس قصه ای دارد ...</desc>
@@ -171,6 +347,15 @@
     <category xml:lang="fa">برنامه تلویزیونی</category>
     <episode-num system="onscreen">S01E11</episode-num>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68609.20261129-225234.jpg" />
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202043000 +0000" channel="MBC.Persia.ir">
+    <title>Celebrity Scoop</title>
+    <desc>Celebrity Scoop offers an insight into the lives of the world’s biggest celebrities, bringing all the juicy gossip straight to your screen.</desc>
+  </programme>
+  <programme start="20261202043000 +0000" stop="20261202050800 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 159</title>
+    <desc>With Nalan intent on exhuming Anwar’s body, fear spreads through the Kizilbag family. Halit tries to mend the growing rift between Seniha and Cihan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
   <programme start="20261202043000 +0000" stop="20261202053000 +0000" channel="Podcast">
     <title xml:lang="fa">چگونه به فردی قابل‌اعتماد تبدیل شویم؟</title>
@@ -202,6 +387,16 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/yueXS3q8BtoWekcHOATFHicLl3e.jpg" />
   </programme>
+  <programme start="20261202050800 +0000" stop="20261202053500 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 160</title>
+    <desc>Anwar's autopsy reveals that his death was a homicide, sparking a direct clash between Nuzhet and Nur on one side, and Halit and Seniha on the other. Nalan finally confronts her husband with the truth.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261202053500 +0000" stop="20261202063000 +0000" channel="MBC.Persia.ir">
+    <title>Wa Tabqa Layla Season 1 Episode 107</title>
+    <desc>Ashan confesses his love for Vanya. Reet riles Yuvraj up, leading to an assault at Viaan’s wedding.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
   <programme start="20261202061500 +0000" stop="20261202070000 +0000" channel="plus">
     <title xml:lang="fa">عقرب</title>
     <title xml:lang="en">Scorpion</title>
@@ -215,11 +410,26 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/9KWG2wxaN3kUQVoVhyDlGRuLsZ5.jpg" />
   </programme>
+  <programme start="20261202063000 +0000" stop="20261202064500 +0000" channel="MBC.Persia.ir">
+    <title>Edmond And Lucy Season 1 Episode 11</title>
+    <desc>The Honey Festival</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/Thump_Edmond_and_Lucy/original/Thump_Edmond_and_Lucy.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
   <programme start="20261202063000 +0000" stop="20261202073000 +0000" channel="Podcast">
     <title xml:lang="fa">چگونه کسب‌وکار آنلاین خود را راه‌اندازی و توسعه دهیم؟</title>
     <title xml:lang="en">How To Build and Scale Your Online Business</title>
     <desc xml:lang="fa">https://www.youtube.com/watch?v=2eGds8kLszE</desc>
     <category xml:lang="fa">تاک‌شو</category>
+  </programme>
+  <programme start="20261202064500 +0000" stop="20261202070000 +0000" channel="MBC.Persia.ir">
+    <title>Edmond And Lucy Season 1 Episode 12</title>
+    <desc>The Old Teddy Bear</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/Thump_Edmond_and_Lucy/original/Thump_Edmond_and_Lucy.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261202070000 +0000" stop="20261202073000 +0000" channel="MBC.Persia.ir">
+    <title>Space Nova Season 2 Episode 3</title>
+    <desc>The Nova family races to save Ziggy and reclaim the Stardust Key after a hijack tears their ship apart, sending hope spiraling into the farthest reaches of space.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/01c681a2-0a0b-4adf-acdb-cc61d449fc44?height=270&amp;width=480&amp;version=1" />
   </programme>
   <programme start="20261202070000 +0000" stop="20261202085300 +0000" channel="cinema">
     <title xml:lang="fa">دیگران</title>
@@ -232,6 +442,11 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/qU9TnSJ5g6xn9upRT8z9az2O1Ee.jpg" />
   </programme>
+  <programme start="20261202073000 +0000" stop="20261202080000 +0000" channel="MBC.Persia.ir">
+    <title>Street Football Season 5 Episode 2</title>
+    <desc>After being rejected by the local street football club, an 11-year-old boy starts his own team to follow his dream of competing in the Street Football World Cup.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/e9a56120-06c3-4d2c-abc3-43015fcfbda8?height=270&amp;width=480&amp;version=1" />
+  </programme>
   <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="plus">
     <title xml:lang="fa">فرار از جهنم</title>
     <title xml:lang="en">Anali</title>
@@ -242,6 +457,20 @@
       <value>5.5</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/swU1gHR88apVPthor7RVv8AOa1j.jpg" />
+  </programme>
+  <programme start="20261202080000 +0000" stop="20261202083000 +0000" channel="MBC.Persia.ir">
+    <title>Tales Of The Teenage Mutant Ninja Turtles</title>
+    <desc>Faced with new threats and teaming up with old allies, the Turtles will be challenged like never before as Leo, Raph, Donnie and Mikey each go it alone for the first time.</desc>
+  </programme>
+  <programme start="20261202083000 +0000" stop="20261202093000 +0000" channel="MBC.Persia.ir">
+    <title>Matbakh Al Madeena Season 1 Episode 27</title>
+    <desc>Shuja’ and Abed join forces for a perilous plan. Amjad and Reda honour Maya’s wish. Noura unearths a secret at the amusement park that could change everything.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/94d9d89d-a230-4d12-bc35-06ee951deb22?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261202093000 +0000" stop="20261202100000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 159</title>
+    <desc>With Nalan intent on exhuming Anwar’s body, fear spreads through the Kizilbag family. Halit tries to mend the growing rift between Seniha and Cihan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
   <programme start="20261202093000 +0000" stop="20261202120000 +0000" channel="Podcast">
     <title xml:lang="fa">بازگشت جنسن هوانگ، GTA VI و جنجال برند رودِ هیلی بیبر</title>
@@ -260,6 +489,16 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/6nVjSIUScmDScEEfnc7i0eSBthc.jpg" />
   </programme>
+  <programme start="20261202100000 +0000" stop="20261202103000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 160</title>
+    <desc>Anwar's autopsy reveals that his death was a homicide, sparking a direct clash between Nuzhet and Nur on one side, and Halit and Seniha on the other. Nalan finally confronts her husband with the truth.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261202103000 +0000" stop="20261202113000 +0000" channel="MBC.Persia.ir">
+    <title>Wa Tabqa Layla Season 1 Episode 108</title>
+    <desc>Kailash urges Yuvraj to admit to his crime after he’s taken into custody. Meanwhile, Maya pushes Katha to walk away from Viaan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
   <programme start="20261202103000 +0000" stop="20261202120000 +0000" channel="plus">
     <title xml:lang="fa">کارآگاه چن ۲</title>
     <title xml:lang="en">Detective Chen 2</title>
@@ -270,6 +509,11 @@
       <value>6.2</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/yJjVE6MBMfqy7PE6i9iBqdl4eP2.jpg" />
+  </programme>
+  <programme start="20261202113000 +0000" stop="20261202120000 +0000" channel="MBC.Persia.ir">
+    <title>Fareed Season 1 Episode 37</title>
+    <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
   </programme>
   <programme start="20261202114500 +0000" stop="20261202115500 +0000" channel="cinema">
     <title xml:lang="fa">فصل گمشده بیل را بکش: انتقام یاکی</title>
@@ -282,11 +526,21 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/x14YpgJ9Z77vufopLaPGDFSftcM.jpg" />
   </programme>
+  <programme start="20261202120000 +0000" stop="20261202123000 +0000" channel="MBC.Persia.ir">
+    <title>Fareed Season 1 Episode 38</title>
+    <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
   <programme start="20261202120000 +0000" stop="20261202150000 +0000" channel="Podcast">
     <title xml:lang="fa">خطرات هوش مصنوعی اَبَرهوشمند | رومن یامپولسکی</title>
     <title xml:lang="en">Dangers of Superintelligent AI | Roman Yampolskiy</title>
     <desc xml:lang="fa">https://www.youtube.com/watch?v=NNr6gPelJ3E</desc>
     <category xml:lang="fa">تاک‌شو</category>
+  </programme>
+  <programme start="20261202123000 +0000" stop="20261202133000 +0000" channel="MBC.Persia.ir">
+    <title>Matbakh Al Madeena Season 1 Episode 27</title>
+    <desc>Shuja’ and Abed join forces for a perilous plan. Amjad and Reda honour Maya’s wish. Noura unearths a secret at the amusement park that could change everything.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/94d9d89d-a230-4d12-bc35-06ee951deb22?height=270&amp;width=480&amp;version=1" />
   </programme>
   <programme start="20261202123000 +0000" stop="20261202144100 +0000" channel="cinema">
     <title xml:lang="fa">سامورایی در زمان</title>
@@ -323,6 +577,11 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg" />
   </programme>
+  <programme start="20261202133000 +0000" stop="20261202140000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 159</title>
+    <desc>With Nalan intent on exhuming Anwar’s body, fear spreads through the Kizilbag family. Halit tries to mend the growing rift between Seniha and Cihan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
   <programme start="20261202133000 +0000" stop="20261202135400 +0000" channel="junior">
     <title xml:lang="fa">قصه‌های حماسی کاپیتان زیرشلواری</title>
     <title xml:lang="en">The Epic Tales of Captain Underpants</title>
@@ -335,6 +594,11 @@
       <value>7.6</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/hLaK7YPB4VofyDyBcztee8CbnHH.jpg" />
+  </programme>
+  <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 160</title>
+    <desc>Anwar's autopsy reveals that his death was a homicide, sparking a direct clash between Nuzhet and Nur on one side, and Halit and Seniha on the other. Nalan finally confronts her husband with the truth.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
   <programme start="20261202140000 +0000" stop="20261202142100 +0000" channel="junior">
     <title xml:lang="fa">لاک‌پشت‌های نینجای جهش‌یافته نوجوان</title>
@@ -362,6 +626,11 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/u9CoYXucqSrIVvucjvQq6WsgWOU.jpg" />
   </programme>
+  <programme start="20261202143000 +0000" stop="20261202150000 +0000" channel="MBC.Persia.ir">
+    <title>Death Note Season 1 Episode 35</title>
+    <desc>A high school student receives power over life and death with the stroke of a pen and plans to rid the world of evil, namely the people he believes are evil.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2021/Amr/movies/Thump_Death_Note/original/Thump_Death_Note.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
   <programme start="20261202143000 +0000" stop="20261202145100 +0000" channel="junior">
     <title xml:lang="fa">داک‌تیلز</title>
     <title xml:lang="en">DuckTales</title>
@@ -374,6 +643,11 @@
       <value>7.9</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg" />
+  </programme>
+  <programme start="20261202150000 +0000" stop="20261202153000 +0000" channel="MBC.Persia.ir">
+    <title>Death Note Season 1 Episode 36</title>
+    <desc>A high school student receives power over life and death with the stroke of a pen and plans to rid the world of evil, namely the people he believes are evil.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2021/Amr/movies/Thump_Death_Note/original/Thump_Death_Note.jpg?height=270&amp;width=480&amp;version=1" />
   </programme>
   <programme start="20261202150000 +0000" stop="20261202161500 +0000" channel="Podcast">
     <title xml:lang="fa">پشت پرده گزارش</title>
@@ -395,6 +669,10 @@
       <value>8.2</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/Re9I5tauOspaJxYCIqRqavKT4F.jpg" />
+  </programme>
+  <programme start="20261202153000 +0000" stop="20261202160000 +0000" channel="MBC.Persia.ir">
+    <title>The Football Review</title>
+    <desc>Innovative, bold and provocative, The Football Review illustrates what's influencing results and developments in all European leagues and internationals.</desc>
   </programme>
   <programme start="20261202153000 +0000" stop="20261202181700 +0000" channel="cinema">
     <title xml:lang="fa">عشق ممکن</title>
@@ -425,6 +703,10 @@
     <episode-num system="onscreen">S01E10</episode-num>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68615.20261130-231329.jpg" />
   </programme>
+  <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="MBC.Persia.ir">
+    <title>Making The Movies</title>
+    <desc>Making The Movies tells you all there is to know about how films come to life, from cool technics and engaging themes to all the production trends from Hollywood.</desc>
+  </programme>
   <programme start="20261202160000 +0000" stop="20261202162300 +0000" channel="junior">
     <title xml:lang="fa">نگهبان شیر</title>
     <title xml:lang="en">The Lion Guard</title>
@@ -444,10 +726,20 @@
     <desc xml:lang="fa">https://www.youtube.com/watch?v=1xMCGti2Xq8</desc>
     <category xml:lang="fa">تاک‌شو</category>
   </programme>
+  <programme start="20261202163000 +0000" stop="20261202170000 +0000" channel="MBC.Persia.ir">
+    <title>Fareed Season 1 Episode 39</title>
+    <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
   <programme start="20261202163000 +0000" stop="20261202201700 +0000" channel="fight">
     <title xml:lang="fa">مسابقات جودو PGF</title>
     <desc xml:lang="fa">https://m.youtube.com/watch?v=wSLljLsVTdc&amp;pp=ygUIUGdmIGp1ZG8%3D&amp;ra=m</desc>
     <category xml:lang="fa">مسابقه ورزشی</category>
+  </programme>
+  <programme start="20261202170000 +0000" stop="20261202173000 +0000" channel="MBC.Persia.ir">
+    <title>Fareed Season 1 Episode 40</title>
+    <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
   </programme>
   <programme start="20261202170000 +0000" stop="20261202180600 +0000" channel="plus">
     <title xml:lang="fa">بیگانه: زمین</title>
@@ -462,6 +754,16 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/yueXS3q8BtoWekcHOATFHicLl3e.jpg" />
   </programme>
+  <programme start="20261202173000 +0000" stop="20261202180000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 161</title>
+    <desc>Nuzhet confesses his crime to Nalan, driving her to report him. While Nur tries to save the family, Cihan and Seniha reconcile. Halit uncovers a prison cover-up.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202183000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 162</title>
+    <desc>Nalan drops the charges against Nuzhet. Halit, Seniha, and Cihan plot to trap Nur, who blackmails Turkan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
   <programme start="20261202181500 +0000" stop="20261202190000 +0000" channel="plus">
     <title xml:lang="fa">عقرب</title>
     <title xml:lang="en">Scorpion</title>
@@ -474,6 +776,11 @@
       <value>3.8</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/9KWG2wxaN3kUQVoVhyDlGRuLsZ5.jpg" />
+  </programme>
+  <programme start="20261202183000 +0000" stop="20261202193000 +0000" channel="MBC.Persia.ir">
+    <title>Matbakh Al Madeena Season 1 Episode 28</title>
+    <desc>Yara returns to Damascus, only to find the one door she expected to welcome her… shut. Amjad battles a harsh new reality. Shuja’ carries Abed’s search for Reema forward.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/94d9d89d-a230-4d12-bc35-06ee951deb22?height=270&amp;width=480&amp;version=1" />
   </programme>
   <programme start="20261202183000 +0000" stop="20261202213000 +0000" channel="Podcast">
     <title xml:lang="fa">هوش مصنوعی در پزشکی؛ تحولی در درمان بیماران و کشف داروهای جدید</title>
@@ -513,6 +820,12 @@
       <value>6.2</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/yJjVE6MBMfqy7PE6i9iBqdl4eP2.jpg" />
+  </programme>
+  <programme start="20261202193000 +0000" stop="20261202210500 +0000" channel="MBC.Persia.ir">
+    <title>Palido</title>
+    <desc>A wife and brother murdered. A daughter gone missing. Pushed beyond the unthinkable, an attorney with a military past becomes unstoppable as he hunts the gang that destroyed his family.
+</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2d89c577-b08a-46ec-a2d2-d109fe0636ce?height=270&amp;width=480&amp;version=1" />
   </programme>
   <programme start="20261202193000 +0000" stop="20261202195400 +0000" channel="junior">
     <title xml:lang="fa">قصه‌های حماسی کاپیتان زیرشلواری</title>
@@ -655,6 +968,10 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/Re9I5tauOspaJxYCIqRqavKT4F.jpg" />
   </programme>
+  <programme start="20261202210500 +0000" stop="20261202213000 +0000" channel="MBC.Persia.ir">
+    <title>Celebrity Scoop</title>
+    <desc>Celebrity Scoop offers an insight into the lives of the world’s biggest celebrities, bringing all the juicy gossip straight to your screen.</desc>
+  </programme>
   <programme start="20261202213000 +0000" stop="20261202214300 +0000" channel="China">
     <title xml:lang="fa">تجدید دیدار در گذر زمان</title>
     <title xml:lang="en">Reunion Across Time</title>
@@ -667,6 +984,10 @@
       <value>10</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" />
+  </programme>
+  <programme start="20261202213000 +0000" stop="20261202220000 +0000" channel="MBC.Persia.ir">
+    <title>Making The Movies</title>
+    <desc>Making The Movies tells you all there is to know about how films come to life, from cool technics and engaging themes to all the production trends from Hollywood.</desc>
   </programme>
   <programme start="20261202213000 +0000" stop="20261203000000 +0000" channel="Podcast">
     <title xml:lang="fa">بازگشت جنسن هوانگ، GTA VI و جنجال برند رودِ هیلی بیبر</title>
@@ -746,6 +1067,10 @@
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-52767.20260826-101409.jpg" />
   </programme>
+  <programme start="20261202220000 +0000" stop="20261202223000 +0000" channel="MBC.Persia.ir">
+    <title>The Football Review</title>
+    <desc>Innovative, bold and provocative, The Football Review illustrates what's influencing results and developments in all European leagues and internationals.</desc>
+  </programme>
   <programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="docs">
     <title xml:lang="fa">تشخیص اشتباه من</title>
     <title xml:lang="en">My Misdiagnosis</title>
@@ -820,6 +1145,10 @@
       <value>6.5</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/dnzBSFuqgLjP8pyuWEvnQpF322c.jpg" />
+  </programme>
+  <programme start="20261202223000 +0000" stop="20261203000000 +0000" channel="MBC.Persia.ir">
+    <title>Shark Tale</title>
+    <desc>Oscar, a fast-talking little fish, and Lenny, a great white shark with a sensitive side, become the most unlikely of friends when a great white lie turns Oscar into an improbable hero and the truth about Lenny makes him an outcast.</desc>
   </programme>
   <programme start="20261202223000 +0000" stop="20261202233000 +0000" channel="Voyage">
     <title xml:lang="fa">ماجراجویی در طبیعت با بیر گریلز</title>
@@ -967,5 +1296,165 @@
       <value>8</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" />
+  </programme>
+  <programme start="20261203000000 +0000" stop="20261203013500 +0000" channel="MBC.Persia.ir">
+    <title>Undisputed 2</title>
+    <desc>Former heavy-weight champion George Chambers is wrongly imprisoned in Russia as part of a mob scam to get him to fight the prisons legendary brutal champion.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/fd494ec6-9183-48aa-8750-38d472f3d8d5?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203000000 +0000" stop="20261203020300 +0000" channel="MBC.Persia.ir">
+    <title>Undisputed 2</title>
+    <desc>Former heavy-weight champion George Chambers is wrongly imprisoned in Russia as part of a mob scam to get him to fight the prisons legendary brutal champion.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/fd494ec6-9183-48aa-8750-38d472f3d8d5?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203013500 +0000" stop="20261203030500 +0000" channel="MBC.Persia.ir">
+    <title>Undisputed III: Redemption</title>
+    <desc>Eight prisoners from maximum security prisons around the world are brought together by a powerful underground gambling syndicate for a secret and fierce battle for their freedom.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/4c24cb13-0e32-4d6b-843b-b7cf4fea925d?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203030500 +0000" stop="20261203043000 +0000" channel="MBC.Persia.ir">
+    <title>Mr. Peabody &amp; Sherman</title>
+    <desc>When mischievous boy Sherman and his dog Mr. Peabody take their time machine - the WABAC - out for a joyride to impress his friend, they accidentally rip a hole in the universe, wreaking havoc on the most important events in world history.</desc>
+  </programme>
+  <programme start="20261203043000 +0000" stop="20261203050000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 161</title>
+    <desc>Nuzhet confesses his crime to Nalan, driving her to report him. While Nur tries to save the family, Cihan and Seniha reconcile. Halit uncovers a prison cover-up.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203050000 +0000" stop="20261203053000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 162</title>
+    <desc>Nalan drops the charges against Nuzhet. Halit, Seniha, and Cihan plot to trap Nur, who blackmails Turkan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203053000 +0000" stop="20261203060000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203060000 +0000" stop="20261203063000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203063000 +0000" stop="20261203070000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203070000 +0000" stop="20261203073000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203073000 +0000" stop="20261203080000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203080000 +0000" stop="20261203084500 +0000" channel="MBC.Persia.ir">
+    <title>Wa Tabqa Layla Season 1 Episode 104</title>
+    <desc>Teji's negative remarks about Aarav upset Katha. Maya instructs Teji to keep Ashan from meeting Viaan at any cost. Later, Farah secretly gives Ashan a dose of sleeping pills.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203084500 +0000" stop="20261203093000 +0000" channel="MBC.Persia.ir">
+    <title>Wa Tabqa Layla Season 1 Episode 105</title>
+    <desc>Maya secures CCTV footage of Katha at the hotel. Ashan and Vanya meet up with Katha and Viaan at the Garewal mansion. Reet and her brother are infuriated as Kailash fulfills his promise to Aarav.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203093000 +0000" stop="20261203101500 +0000" channel="MBC.Persia.ir">
+    <title>Wa Tabqa Layla Season 1 Episode 106</title>
+    <desc>In a bid to stay one step ahead of Reet, Maya intends to show the footage to Yuvraj, as the latter finds out from Reet everything that transpired between Katha and Viaan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203101500 +0000" stop="20261203110000 +0000" channel="MBC.Persia.ir">
+    <title>Wa Tabqa Layla Season 1 Episode 107</title>
+    <desc>Ashan confesses his love for Vanya. Reet riles Yuvraj up, leading to an assault at Viaan’s wedding.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203110000 +0000" stop="20261203120000 +0000" channel="MBC.Persia.ir">
+    <title>Wa Tabqa Layla Season 1 Episode 108</title>
+    <desc>Kailash urges Yuvraj to admit to his crime after he’s taken into custody. Meanwhile, Maya pushes Katha to walk away from Viaan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/2024/Amjad/Oct/Thump_Wa_Tabqa_Layla-e/original/Thump_Wa_Tabqa_Layla-e.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203120000 +0000" stop="20261203123000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 153</title>
+    <desc>Suspicion ripples through the household after Aziz’s abduction. From prison, Mediha pleads for Seniha’s sympathy. Cihan uncovers evidence suggesting Mediha’s fall was no accident.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203123000 +0000" stop="20261203130000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 154</title>
+    <desc>Seniha confesses to pushing Mediha, shattering Cihan’s trust and throwing their marriage into turmoil. Nalan’s role in Aziz’s kidnapping is exposed as part of a dangerous plot to prevent the divorce.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203130000 +0000" stop="20261203133000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 155</title>
+    <desc>Unable to overlook his wife’s lies and betrayal, Cihan walks away. As the kidnapping scheme unravels, Fikret’s involvement in it comes to light.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203133000 +0000" stop="20261203140000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 156</title>
+    <desc>Everyone is devastated after Nalan is accused of kidnapping Aziz and threatening Mukerrem with her son. Tensions escalate while Mediha attempts to take her own life.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203140000 +0000" stop="20261203143000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 157</title>
+    <desc>Nalan’s threats against Mukerrem are exposed, while Halit accuses Nuzhet and Nur of murdering Anwar. Doubts begin to eat away at Nalan.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203143000 +0000" stop="20261203150000 +0000" channel="MBC.Persia.ir">
+    <title>Neeran Al Hasad Season 1 Episode 158</title>
+    <desc>Convinced that the truth has been buried for years, Nalan and Turkan move to reopen Anwar’s case by exhuming his body and reinvestigating his death.</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203150000 +0000" stop="20261203153000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203153000 +0000" stop="20261203160000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203160000 +0000" stop="20261203163000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203163000 +0000" stop="20261203170000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203170000 +0000" stop="20261203173000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203173000 +0000" stop="20261203200000 +0000" channel="MBC.Persia.ir">
+    <title>Namaste England</title>
+    <desc>An Indian couple goes to great lengths to move to London.</desc>
+  </programme>
+  <programme start="20261203200000 +0000" stop="20261203213000 +0000" channel="MBC.Persia.ir">
+    <title>You're Killing Me</title>
+    <desc>Eden attends a coveted ‘Heaven and Hell’ party, hoping to get a letter of recommendation to an elite university from her classmate’s wealthy parents. But the night of opportunity quickly turns into a fight for her life…
+</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/b71145d8-26ee-4ab0-840f-6153346d0440?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261203213000 +0000" stop="20261203220000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203220000 +0000" stop="20261203223000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203223000 +0000" stop="20261203230000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203230000 +0000" stop="20261203233000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261203233000 +0000" stop="20261204000000 +0000" channel="MBC.Persia.ir">
+    <title>Shahre Dour</title>
+    <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
+  </programme>
+  <programme start="20261204000000 +0000" stop="20261204015300 +0000" channel="MBC.Persia.ir">
+    <title>Undisputed</title>
+    <desc>When the heavyweight world champion is imprisoned, an ex-mob boss decides to call in favours from outside to organize a showdown with the prison’s undefeated champ. 
+</desc>
+    <icon src="https://shahid.mbc.net/mediaObject/49169609-8370-4486-88f5-375200242d2f?height=270&amp;width=480&amp;version=1" />
   </programme>
 </tv>
