@@ -1,6 +1,7 @@
 import json
 import os
 import sys
+import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
@@ -12,6 +13,67 @@ OUT = Path("epg.xml")
 
 def xmltv_time(value):
     return datetime.fromtimestamp(int(value), tz=timezone.utc).strftime("%Y%m%d%H%M%S +0000")
+
+
+def parse_xmltv_timestamp(value):
+    match = re.fullmatch(r"(\\d{14})(?:\\s*([+-]\\d{4}))?", str(value or "").strip())
+    if not match:
+        raise ValueError(f"Invalid XMLTV timestamp: {value!r}")
+    stamp, offset = match.groups()
+    if offset:
+        parsed = datetime.strptime(f"{stamp} {offset}", "%Y%m%d%H%M%S %z")
+    else:
+        parsed = datetime.strptime(stamp, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+    return int(parsed.astimezone(timezone.utc).timestamp())
+
+
+def normalize_rows(rows):
+    ordered = sorted(rows, key=lambda row: (row[0], row[1]))
+    clean, seen = [], set()
+    for start_ts, end_ts, node in ordered:
+        if end_ts <= start_ts:
+            continue
+        title = (node.findtext("title") or "").strip()
+        signature = (start_ts, end_ts, title)
+        if signature in seen:
+            continue
+        seen.add(signature)
+        if clean and start_ts == clean[-1][0]:
+            if end_ts > clean[-1][1]:
+                clean.pop()
+            else:
+                continue
+        elif clean and start_ts < clean[-1][1]:
+            prev_start, _, prev_node = clean[-1]
+            if start_ts <= prev_start:
+                continue
+            prev_node.set("stop", xmltv_time(start_ts))
+            clean[-1] = (prev_start, start_ts, prev_node)
+        node.set("start", xmltv_time(start_ts))
+        node.set("stop", xmltv_time(end_ts))
+        clean.append((start_ts, end_ts, node))
+    return clean
+
+
+def load_previous_channel_rows(channel_id):
+    if not OUT.exists():
+        return []
+    try:
+        previous = ET.parse(OUT).getroot()
+    except (ET.ParseError, OSError):
+        return []
+    rows = []
+    for node in previous.findall("programme"):
+        if node.get("channel") != channel_id:
+            continue
+        try:
+            start_ts = parse_xmltv_timestamp(node.get("start"))
+            end_ts = parse_xmltv_timestamp(node.get("stop"))
+        except ValueError:
+            continue
+        rows.append((start_ts, end_ts, ET.fromstring(ET.tostring(node, encoding="utf-8"))))
+    return normalize_rows(rows)
+
 
 def add_text(parent, tag, value, lang="fa"):
     if value is None:
@@ -35,20 +97,17 @@ def import_xmltv_schedule(url, source_channel_id, target_channel_id, minimum=1):
             continue
         node = ET.fromstring(ET.tostring(source_programme, encoding="utf-8"))
         node.set("channel", target_channel_id)
-        start_text = node.get("start", "")[:14]
-        end_text = node.get("stop", "")[:14]
         try:
-            start_dt = datetime.strptime(start_text, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
-            end_dt = datetime.strptime(end_text, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+            start_ts = parse_xmltv_timestamp(node.get("start"))
+            end_ts = parse_xmltv_timestamp(node.get("stop"))
         except ValueError:
             continue
-        start_ts, end_ts = int(start_dt.timestamp()), int(end_dt.timestamp())
         if end_ts <= start_ts:
             continue
         rows.append((start_ts, end_ts, node))
+    rows = normalize_rows(rows)
     if len(rows) < minimum:
         raise RuntimeError(f"Only {len(rows)} programmes found for {target_channel_id}; minimum is {minimum}")
-    rows.sort(key=lambda row: (row[0], row[1]))
     return rows
 
 def main():
@@ -68,8 +127,11 @@ def main():
     channels = data.get("channels") or []
     epg = data["epg"]
     total = sum(len(items) for items in epg.values() if isinstance(items, list))
-    if total < 1:
-        raise RuntimeError("No programme entries found; refusing to overwrite EPG")
+    if total < 30 or len(channels) < 15:
+        raise RuntimeError(
+            f"Persiana API response looks incomplete ({total} programmes, {len(channels)} channels); "
+            "refusing to overwrite the previous EPG"
+        )
 
     tv = ET.Element("tv", {
         "generator-info-name": "Persiana EPG automatic generator",
@@ -116,7 +178,7 @@ def main():
     # Iran International: import its maintained XMLTV schedule.
     iranintl_url = "https://raw.githubusercontent.com/SandObserver/live-tv-guide/main/output/iranintl.xml"
     try:
-        rows = import_xmltv_schedule(iranintl_url, "iranintl.iitv", "iranintl.iitv", minimum=10)
+        rows = import_xmltv_schedule(iranintl_url, "iranintl.iitv", "iranintl.iitv", minimum=100)
         programmes_by_channel["iranintl.iitv"] = rows
         populated_channels.add("iranintl.iitv")
         for start_ts, end_ts, node in rows:
@@ -126,12 +188,20 @@ def main():
             emitted += 1
         print(f"Imported {len(rows)} Iran International programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        print(f"WARNING: Could not import Iran International schedule: {exc}")
+        rows = load_previous_channel_rows("iranintl.iitv")
+        if not rows:
+            raise RuntimeError(f"Iran International schedule failed and no valid previous data exists: {exc}") from exc
+        programmes_by_channel["iranintl.iitv"] = rows
+        populated_channels.add("iranintl.iitv")
+        for start_ts, end_ts, node in rows:
+            tv.append(node)
+            emitted += 1
+        print(f"WARNING: Keeping {len(rows)} previous Iran International programmes: {exc}")
 
     # MBC Persia: remap the upstream Shahid channel ID to our playlist tvg-id.
     mbc_url = "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/persiana.xml"
     try:
-        rows = import_xmltv_schedule(mbc_url, "shahid-418308", "MBC.Persia.ir", minimum=1)
+        rows = import_xmltv_schedule(mbc_url, "shahid-418308", "MBC.Persia.ir", minimum=20)
         programmes_by_channel["MBC.Persia.ir"] = rows
         populated_channels.add("MBC.Persia.ir")
         for start_ts, end_ts, node in rows:
@@ -141,7 +211,15 @@ def main():
             emitted += 1
         print(f"Imported {len(rows)} MBC Persia programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        print(f"WARNING: Could not import MBC Persia schedule: {exc}")
+        rows = load_previous_channel_rows("MBC.Persia.ir")
+        if not rows:
+            raise RuntimeError(f"MBC Persia schedule failed and no valid previous data exists: {exc}") from exc
+        programmes_by_channel["MBC.Persia.ir"] = rows
+        populated_channels.add("MBC.Persia.ir")
+        for start_ts, end_ts, node in rows:
+            tv.append(node)
+            emitted += 1
+        print(f"WARNING: Keeping {len(rows)} previous MBC Persia programmes: {exc}")
     for channel_id, items in epg.items():
         if "voa" in str(channel_id).casefold():
             continue
@@ -160,7 +238,7 @@ def main():
                     continue
                 title_fa = item.get("fa") or item.get("en") or "برنامه"
                 title_en = item.get("en")
-                programme = ET.SubElement(tv, "programme", {
+                programme = ET.Element("programme", {
                     "start": xmltv_time(start),
                     "stop": xmltv_time(end),
                     "channel": str(channel_id),
@@ -185,15 +263,36 @@ def main():
                 populated_channels.add(str(channel_id))
                 all_starts.append(start)
                 all_ends.append(end)
-                emitted += 1
             except (TypeError, ValueError, OverflowError):
                 continue
 
-        channel_programmes.sort(key=lambda row: (row[0], row[1]))
+        channel_programmes = normalize_rows(channel_programmes)
+        for start_ts, end_ts, programme in channel_programmes:
+            tv.append(programme)
+            all_starts.append(start_ts)
+            all_ends.append(end_ts)
+            emitted += 1
         programmes_by_channel[str(channel_id)] = channel_programmes
 
     if emitted < 1:
         raise RuntimeError("No valid programmes could be converted")
+
+    channel_ids = {node.get("id") for node in tv.findall("channel")}
+    by_channel = {}
+    for node in tv.findall("programme"):
+        channel_id = node.get("channel")
+        if channel_id not in channel_ids:
+            raise RuntimeError(f"Programme references unknown channel: {channel_id}")
+        start_ts = parse_xmltv_timestamp(node.get("start"))
+        end_ts = parse_xmltv_timestamp(node.get("stop"))
+        if end_ts <= start_ts:
+            raise RuntimeError(f"Invalid programme interval for {channel_id}")
+        by_channel.setdefault(channel_id, []).append((start_ts, end_ts))
+    for channel_id, intervals in by_channel.items():
+        intervals.sort()
+        for previous, current in zip(intervals, intervals[1:]):
+            if current[0] < previous[1]:
+                raise RuntimeError(f"Overlapping programmes remain for {channel_id}")
 
     # Keep programme entries chronologically ordered for XMLTV clients.
     programme_nodes = [node for node in list(tv) if node.tag == "programme"]
