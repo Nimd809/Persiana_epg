@@ -68,6 +68,7 @@ def main():
     populated_channels = set()
     all_starts = []
     all_ends = []
+    programmes_by_channel = {}
     for channel_id, items in epg.items():
         if not isinstance(items, list):
             continue
@@ -113,24 +114,8 @@ def main():
             except (TypeError, ValueError, OverflowError):
                 continue
 
-        # Add invisible entries only between programmes supplied by the source.
-        # Do not invent schedule coverage before the first or after the last item.
         channel_programmes.sort(key=lambda row: (row[0], row[1]))
-        for previous, following in zip(channel_programmes, channel_programmes[1:]):
-            gap_start = previous[1]
-            gap_end = following[0]
-            if gap_end <= gap_start:
-                continue
-            filler = ET.Element("programme", {
-                "start": xmltv_time(gap_start),
-                "stop": xmltv_time(gap_end),
-                "channel": str(channel_id),
-            })
-            title = ET.SubElement(filler, "title")
-            title.set("{http://www.w3.org/XML/1998/namespace}lang", "fa")
-            title.text = PLACEHOLDER_TITLE
-            tv.insert(list(tv).index(following[2]), filler)
-            placeholders += 1
+        programmes_by_channel[str(channel_id)] = channel_programmes
 
     if emitted < 1:
         raise RuntimeError("No valid programmes could be converted")
