@@ -41,7 +41,7 @@ class PersianaTimeTests(unittest.TestCase):
         node = ET.Element("programme")
         ET.SubElement(node, "title").text = "Midnight"
         rows = normalize_rows([(instant, instant + 3600, node)])
-        self.assertEqual(rows[0][2].get("start"), "20261203000000 +0330")
+        self.assertEqual(rows[0][2].get("start"), "20261203033000 +0330")
         self.assertEqual(rows[0][2].get("stop"), "20261203043000 +0330")
 
     def test_overlap_truncates_previous_entry_without_reopening_it(self):
