@@ -16,7 +16,7 @@ def xmltv_time(value):
 
 
 def parse_xmltv_timestamp(value):
-    match = re.fullmatch(r"(\\d{14})(?:\\s*([+-]\\d{4}))?", str(value or "").strip())
+    match = re.fullmatch(r"(\d{14})(?:\s*([+-]\d{4}))?", str(value or "").strip())
     if not match:
         raise ValueError(f"Invalid XMLTV timestamp: {value!r}")
     stamp, offset = match.groups()
