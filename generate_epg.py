@@ -199,8 +199,6 @@ def main():
         populated_channels.add("MBC.Persia.ir")
         for start_ts, end_ts, node in rows:
             tv.append(node)
-            all_starts.append(start_ts)
-            all_ends.append(end_ts)
             emitted += 1
         print(f"Imported {len(rows)} MBC Persia programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
@@ -256,8 +254,6 @@ def main():
         channel_programmes = normalize_rows(channel_programmes)
         for start_ts, end_ts, programme in channel_programmes:
             tv.append(programme)
-            all_starts.append(start_ts)
-            all_ends.append(end_ts)
             emitted += 1
 
     if accepted_api_items == 0 and total > 0:
