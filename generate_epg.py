@@ -1,14 +1,11 @@
 import json
 import os
 import sys
-import re
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone, timedelta
-from zoneinfo import ZoneInfo
+from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
-from bs4 import BeautifulSoup
 
 API_URL = "https://persianagroup.com/api/v1/home"
 OUT = Path("epg.xml")
@@ -29,83 +26,31 @@ def add_text(parent, tag, value, lang="fa"):
     node.text = value
 
 
-def normalize_digits(value):
-    table = str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789")
-    return str(value).translate(table)
-
-def nearest_schedule_container(node, time_pattern, duration_required=False):
-    for parent in [node, *list(node.parents)[:8]]:
-        text = parent.get_text(" ", strip=True)
-        if len(re.findall(time_pattern, normalize_digits(text))) != 1:
-            continue
-        if duration_required and not re.search(r"\b\d{2}:\d{2}:\d{2}\b", text):
-            continue
-        return parent
-    return None
-
-def append_external_programme(tv, channel_id, start_dt, end_dt, title, description=""):
-    if end_dt <= start_dt or not title:
-        return None
-    node = ET.SubElement(tv, "programme", {
-        "start": start_dt.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000"),
-        "stop": end_dt.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000"),
-        "channel": channel_id,
-    })
-    language = "fa" if re.search(r"[\u0600-\u06FF]", title) else "en"
-    add_text(node, "title", title, language)
-    add_text(node, "desc", description, language)
-    return node
-
-def import_voa_schedule(tv, channel_id):
-    url = "https://ir.voanews.com/schedule/tv/86"
-    response = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PersianaEPG/1.0)"}, timeout=45)
+def import_xmltv_schedule(url, source_channel_id, target_channel_id, minimum=1):
+    response = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=45)
     response.raise_for_status()
-    soup = BeautifulSoup(response.content, "html.parser")
-    tehran = ZoneInfo("Asia/Tehran")
-    schedule_date = datetime.now(tehran).date()
-    time_pattern = r"(\d{1,2}:\d{2})\s*[-–]\s*(\d{1,2}:\d{2})"
+    root = ET.fromstring(response.content)
     rows = []
-    seen = set()
-    for heading in soup.find_all(["h2", "h3", "h4", "h5"]):
-        title = heading.get_text(" ", strip=True)
-        if not title or title in {"مشترک شوید", "عضویت"}:
+    for source_programme in root.findall("programme"):
+        if source_programme.get("channel") != source_channel_id:
             continue
-        container = nearest_schedule_container(heading, time_pattern)
-        if container is None:
+        node = ET.fromstring(ET.tostring(source_programme, encoding="utf-8"))
+        node.set("channel", target_channel_id)
+        start_text = node.get("start", "")[:14]
+        end_text = node.get("stop", "")[:14]
+        try:
+            start_dt = datetime.strptime(start_text, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+            end_dt = datetime.strptime(end_text, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+        except ValueError:
             continue
-        text = normalize_digits(container.get_text(" ", strip=True))
-        match = re.search(time_pattern, text)
-        if not match:
+        start_ts, end_ts = int(start_dt.timestamp()), int(end_dt.timestamp())
+        if end_ts <= start_ts:
             continue
-        key = (match.group(1), match.group(2), title)
-        if key in seen:
-            continue
-        seen.add(key)
-        sh, sm = map(int, match.group(1).split(":"))
-        eh, em = map(int, match.group(2).split(":"))
-        start = datetime.combine(schedule_date, datetime.min.time(), tzinfo=tehran).replace(hour=sh, minute=sm)
-        end = datetime.combine(schedule_date, datetime.min.time(), tzinfo=tehran).replace(hour=eh, minute=em)
-        if end <= start:
-            end += timedelta(days=1)
-        description = ""
-        for paragraph in container.find_all("p"):
-            candidate = paragraph.get_text(" ", strip=True)
-            if candidate and candidate != title and not re.search(time_pattern, normalize_digits(candidate)):
-                description = candidate
-                break
-        node = append_external_programme(tv, channel_id, start, end, title, description)
-        if node is not None:
-            rows.append((int(start.timestamp()), int(end.timestamp()), node))
-    if len(rows) < 4:
-        raise RuntimeError(f"Only {len(rows)} VOA schedule entries parsed; refusing incomplete import")
+        rows.append((start_ts, end_ts, node))
+    if len(rows) < minimum:
+        raise RuntimeError(f"Only {len(rows)} programmes found for {target_channel_id}; minimum is {minimum}")
     rows.sort(key=lambda row: (row[0], row[1]))
-    print(f"Imported {len(rows)} VOA Persian programmes from {url}")
     return rows
-
-
-
-
-
 
 def main():
     response = requests.get(API_URL, headers={
@@ -146,34 +91,17 @@ def main():
         if logo and str(logo).startswith("http"):
             ET.SubElement(node, "icon", {"src": str(logo)})
 
-    # Iran International uses the same tvg-id in our playlist and the upstream XMLTV feed.
-    iranintl_id = "iranintl.iitv"
-    if iranintl_id not in known:
-        iranintl = ET.SubElement(tv, "channel", {"id": iranintl_id})
-        add_text(iranintl, "display-name", "Iran International", "en")
-        add_text(iranintl, "display-name", "ایران اینترنشنال", "fa")
-        ET.SubElement(iranintl, "icon", {"src": "https://www.iranintl.com/images/ii/ii-logo-en.svg"})
-        ET.SubElement(iranintl, "url").text = "https://www.iranintl.com/live"
-        known.add(iranintl_id)
-
-    # MBC Persia is present in the playlist, but the upstream XML feed has no real schedule for it.
-    # Add its channel identity so IPTV clients can match the playlist entry; it will receive
-    # the standard invisible placeholder because no programme data is available.
-    mbc_id = "MBC.Persia.ir"
-    if mbc_id not in known:
-        mbc = ET.SubElement(tv, "channel", {"id": mbc_id})
-        add_text(mbc, "display-name", "MBC Persia", "en")
-        add_text(mbc, "display-name", "ام‌بی‌سی پرشیا", "fa")
-        known.add(mbc_id)
-
-
-    # Match the VOA playlist ID exactly.
-    channel_id = "VOAFarsi.us"
-    if channel_id not in known:
-        channel_node = ET.SubElement(tv, "channel", {"id": channel_id})
-        add_text(channel_node, "display-name", "VOA Persian", "en")
-        add_text(channel_node, "display-name", "صدای آمریکا فارسی", "fa")
-        known.add(channel_id)
+    # Additional XMLTV channels: Iran International and MBC Persia.
+    extra_channels = [
+        ("iranintl.iitv", "Iran International", "ایران اینترنشنال"),
+        ("MBC.Persia.ir", "MBC Persia", "ام‌بی‌سی پرشیا"),
+    ]
+    for cid, name_en, name_fa in extra_channels:
+        if cid not in known:
+            node = ET.SubElement(tv, "channel", {"id": cid})
+            add_text(node, "display-name", name_en, "en")
+            add_text(node, "display-name", name_fa, "fa")
+            known.add(cid)
 
     emitted = 0
     placeholders = 0
@@ -182,88 +110,35 @@ def main():
     all_ends = []
     programmes_by_channel = {}
 
-    # Import the official Iran International schedule from its automatically refreshed XMLTV feed.
-    iranintl_source_url = "https://raw.githubusercontent.com/SandObserver/live-tv-guide/main/output/iranintl.xml"
+    # Iran International: import its maintained XMLTV schedule.
+    iranintl_url = "https://raw.githubusercontent.com/SandObserver/live-tv-guide/main/output/iranintl.xml"
     try:
-        iranintl_response = requests.get(iranintl_source_url, headers={"User-Agent": "Mozilla/5.0"}, timeout=45)
-        iranintl_response.raise_for_status()
-        iranintl_root = ET.fromstring(iranintl_response.content)
-        iranintl_rows = []
-        for source_programme in iranintl_root.findall("programme"):
-            if source_programme.get("channel") != iranintl_id:
-                continue
-            cloned = ET.fromstring(ET.tostring(source_programme, encoding="utf-8"))
-            cloned.set("channel", iranintl_id)
-            start_text = cloned.get("start", "")[:14]
-            end_text = cloned.get("stop", "")[:14]
-            start_dt = datetime.strptime(start_text, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
-            end_dt = datetime.strptime(end_text, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
-            start_ts, end_ts = int(start_dt.timestamp()), int(end_dt.timestamp())
-            if end_ts <= start_ts:
-                continue
-            tv.append(cloned)
-            iranintl_rows.append((start_ts, end_ts, cloned))
+        rows = import_xmltv_schedule(iranintl_url, "iranintl.iitv", "iranintl.iitv", minimum=10)
+        programmes_by_channel["iranintl.iitv"] = rows
+        populated_channels.add("iranintl.iitv")
+        for start_ts, end_ts, node in rows:
+            tv.append(node)
             all_starts.append(start_ts)
             all_ends.append(end_ts)
             emitted += 1
-        if len(iranintl_rows) < 10:
-            raise RuntimeError(f"Only {len(iranintl_rows)} Iran International programmes found; refusing incomplete import")
-        iranintl_rows.sort(key=lambda row: (row[0], row[1]))
-        programmes_by_channel[iranintl_id] = iranintl_rows
-        populated_channels.add(iranintl_id)
-        print(f"Imported {len(iranintl_rows)} Iran International programmes from {iranintl_source_url}")
+        print(f"Imported {len(rows)} Iran International programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
         print(f"WARNING: Could not import Iran International schedule: {exc}")
 
-    # Import the real MBC Persia schedule from the Shahid/Persiana XMLTV source.
-    # The source identifies this channel as shahid-418308; remap it to the
-    # playlist ID MBC.Persia.ir so the playlist and EPG match.
-    mbc_source_url = "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/persiana.xml"
+    # MBC Persia: remap the upstream Shahid channel ID to our playlist tvg-id.
+    mbc_url = "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/persiana.xml"
     try:
-        mbc_response = requests.get(mbc_source_url, headers={"User-Agent": "Mozilla/5.0"}, timeout=45)
-        mbc_response.raise_for_status()
-        mbc_root = ET.fromstring(mbc_response.content)
-        mbc_source_id = "shahid-418308"
-        mbc_target_id = "MBC.Persia.ir"
-        mbc_rows = []
-        for source_programme in mbc_root.findall("programme"):
-            if source_programme.get("channel") != mbc_source_id:
-                continue
-            cloned = ET.fromstring(ET.tostring(source_programme, encoding="utf-8"))
-            cloned.set("channel", mbc_target_id)
-            start_text = cloned.get("start", "")[:14]
-            end_text = cloned.get("stop", "")[:14]
-            start_dt = datetime.strptime(start_text, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
-            end_dt = datetime.strptime(end_text, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
-            start_ts, end_ts = int(start_dt.timestamp()), int(end_dt.timestamp())
-            if end_ts <= start_ts:
-                continue
-            tv.append(cloned)
-            mbc_rows.append((start_ts, end_ts, cloned))
+        rows = import_xmltv_schedule(mbc_url, "shahid-418308", "MBC.Persia.ir", minimum=1)
+        programmes_by_channel["MBC.Persia.ir"] = rows
+        populated_channels.add("MBC.Persia.ir")
+        for start_ts, end_ts, node in rows:
+            tv.append(node)
             all_starts.append(start_ts)
             all_ends.append(end_ts)
             emitted += 1
-        mbc_rows.sort(key=lambda row: (row[0], row[1]))
-        programmes_by_channel[mbc_target_id] = mbc_rows
-        if mbc_rows:
-            populated_channels.add(mbc_target_id)
-        print(f"Imported {len(mbc_rows)} MBC Persia programmes from {mbc_source_url}")
-    except (requests.RequestException, ET.ParseError, TypeError, ValueError) as exc:
-        print(f"WARNING: Could not import MBC Persia schedule: {exc}")
-
-
-    # Import VOA Persian's official daily schedule (times published in Tehran time).
-    try:
-        voa_rows = import_voa_schedule(tv, "VOAFarsi.us")
-        programmes_by_channel["VOAFarsi.us"] = voa_rows
-        populated_channels.add("VOAFarsi.us")
-        all_starts.extend(row[0] for row in voa_rows)
-        all_ends.extend(row[1] for row in voa_rows)
-        emitted += len(voa_rows)
+        print(f"Imported {len(rows)} MBC Persia programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        print(f"WARNING: Could not import VOA Persian schedule: {exc}")
-
-
+        print(f"WARNING: Could not import MBC Persia schedule: {exc}")
     for channel_id, items in epg.items():
         if not isinstance(items, list):
             continue
