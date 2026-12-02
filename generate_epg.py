@@ -12,12 +12,10 @@ API_URL = "https://persianagroup.com/api/v1/home"
 OUT = Path("epg.xml")
 IRAN_TZ = timezone(timedelta(hours=3, minutes=30))
 
-EPG_SHIFT_SECONDS = 0
-
 
 def xmltv_time(value):
-    """Render the original programme instant in Iran time without shifting it."""
-    return datetime.fromtimestamp(int(value), tz=IRAN_TZ).strftime("%Y%m%d%H%M%S +0330")
+    """Encode Iran wall-clock digits as UTC so London-configured PVR Live displays Iran time."""
+    return datetime.fromtimestamp(int(value), tz=IRAN_TZ).strftime("%Y%m%d%H%M%S +0000")
 
 
 def parse_xmltv_timestamp(value):
@@ -77,10 +75,10 @@ def parse_persiana_api_timestamps(item):
         raise ValueError("API timestamps must be Unix seconds, not milliseconds")
     return start_ts, end_ts
 
+
 def add_text(parent, tag, value, lang="fa"):
     if value is None:
         return
-    # Remove the invisible zero-width placeholder character from all EPG text.
     value = str(value).replace("\u200b", "").strip()
     if not value:
         return
@@ -114,6 +112,7 @@ def import_xmltv_schedule(url, source_channel_id, target_channel_id, minimum=1, 
         raise RuntimeError(f"Only {len(rows)} programmes found for {target_channel_id}; minimum is {minimum}")
     return rows
 
+
 def main():
     response = requests.get(API_URL, headers={
         "User-Agent": "Mozilla/5.0 (compatible; PersianaEPG/1.0)",
@@ -129,7 +128,6 @@ def main():
     if data.get("stale") is True:
         raise RuntimeError("Persiana API marks this schedule as stale; keeping previous epg.xml")
     schedule_date = data.get("date")
-    # Source date is informational; Unix timestamps determine every instant.
     if schedule_date is not None:
         datetime.strptime(str(schedule_date), "%Y-%m-%d")
 
@@ -152,7 +150,6 @@ def main():
         cid = str(channel.get("id") or "").replace("\u200b", "").strip()
         channel_name = str(channel.get("name") or "")
         channel_name_fa = str(channel.get("nameFa") or "")
-        # VOA is intentionally excluded from this EPG.
         if "voa" in (cid + " " + channel_name + " " + channel_name_fa).casefold():
             continue
         if not cid or cid in known:
@@ -166,7 +163,6 @@ def main():
         if logo and str(logo).startswith("http"):
             ET.SubElement(node, "icon", {"src": str(logo)})
 
-    # Additional XMLTV channels: Iran International and MBC Persia.
     extra_channels = [
         ("iranintl.iitv", "Iran International", "ایران اینترنشنال"),
         ("MBC.Persia.ir", "MBC Persia", "ام‌بی‌سی پرشیا"),
@@ -182,7 +178,6 @@ def main():
     rejected_api_items = 0
     accepted_api_items = 0
     populated_channels = set()
-    # Iran International: import its maintained XMLTV schedule.
     iranintl_url = "https://raw.githubusercontent.com/SandObserver/live-tv-guide/main/output/iranintl.xml"
     try:
         rows = import_xmltv_schedule(iranintl_url, "iranintl.iitv", "iranintl.iitv", minimum=100, now_ts=now_ts)
@@ -192,10 +187,8 @@ def main():
             emitted += 1
         print(f"Imported {len(rows)} Iran International programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        # Never replay yesterday's last-known schedule when the live feed fails.
         print(f"WARNING: Iran International left empty; live schedule unavailable: {exc}")
 
-    # MBC Persia: remap the upstream Shahid channel ID to our playlist tvg-id.
     mbc_url = "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/persiana.xml"
     try:
         rows = import_xmltv_schedule(mbc_url, "shahid-418308", "MBC.Persia.ir", minimum=20, now_ts=now_ts)
@@ -205,8 +198,8 @@ def main():
             emitted += 1
         print(f"Imported {len(rows)} MBC Persia programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        # An empty guide is safer than showing stale programmes from a previous date.
         print(f"WARNING: MBC Persia left empty; live schedule unavailable: {exc}")
+
     for channel_id, items in epg.items():
         if "voa" in str(channel_id).casefold():
             continue
@@ -219,10 +212,8 @@ def main():
         channel_programmes = []
         for item in items:
             try:
-                # API Unix seconds are canonical; output conversion is centralized.
                 start, end = parse_persiana_api_timestamps(item)
                 accepted_api_items += 1
-                # Discard only programmes whose complete end instant has passed.
                 if end <= now_ts:
                     continue
                 title_fa = item.get("fa") or item.get("en") or "برنامه"
@@ -276,11 +267,10 @@ def main():
         end_ts = parse_xmltv_timestamp(node.get("stop"))
         if end_ts <= start_ts:
             raise RuntimeError(f"Invalid programme interval for {channel_id}")
-        # Enforce one timezone representation across every imported and native feed.
-        if not re.fullmatch(r"\d{14} \+0330", node.get("start", "")):
-            raise RuntimeError(f"Programme start is not expressed in Iran time for {channel_id}")
-        if not re.fullmatch(r"\d{14} \+0330", node.get("stop", "")):
-            raise RuntimeError(f"Programme stop is not expressed in Iran time for {channel_id}")
+        if not re.fullmatch(r"\d{14} \+0000", node.get("start", "")):
+            raise RuntimeError(f"Programme start is not encoded for London-configured PVR Live: {channel_id}")
+        if not re.fullmatch(r"\d{14} \+0000", node.get("stop", "")):
+            raise RuntimeError(f"Programme stop is not encoded for London-configured PVR Live: {channel_id}")
         by_channel.setdefault(channel_id, []).append((start_ts, end_ts))
     for channel_id, intervals in by_channel.items():
         intervals.sort()
@@ -288,7 +278,6 @@ def main():
             if current[0] < previous[1]:
                 raise RuntimeError(f"Overlapping programmes remain for {channel_id}")
 
-    # Keep programme entries chronologically ordered for XMLTV clients.
     programme_nodes = [node for node in list(tv) if node.tag == "programme"]
     for node in programme_nodes:
         tv.remove(node)
@@ -297,6 +286,7 @@ def main():
     ET.indent(tv, space="  ")
     ET.ElementTree(tv).write(OUT, encoding="utf-8", xml_declaration=True)
     print(f"Generated {OUT}: {len(known)} channels, {emitted} programmes; API date={schedule_date}, accepted API items={accepted_api_items}, rejected={rejected_api_items}, builtAt={data.get('builtAt')}")
+
 
 if __name__ == "__main__":
     main()
