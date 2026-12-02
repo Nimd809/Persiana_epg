@@ -1099,4 +1099,25 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/o1FRgsUSD0mqrmwZtCDtGmZbCh3.jpg" />
   </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="Rap">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="folk">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="iranian">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="music">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="nostalgia">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="setmix">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="travel">
+    <title xml:lang="fa">​</title>
+  </programme>
 </tv>
