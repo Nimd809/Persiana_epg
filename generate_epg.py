@@ -102,75 +102,6 @@ def import_voa_schedule(tv, channel_id):
     print(f"Imported {len(rows)} VOA Persian programmes from {url}")
     return rows
 
-def import_bbc_persian_schedule(tv, channel_id):
-    rows = []
-    api_url = "https://programmes.api.bbc.com/schedules"
-    for offset in range(7):
-        schedule_date = datetime.now(timezone.utc).date() + timedelta(days=offset)
-        params = {
-            "sid": "bbc_persian_tv",
-            "schedule_day": schedule_date.isoformat(),
-            "sort": "scheduled_start",
-            "sort_direction": "asc",
-            "page_size": 100,
-            "mixin": "titles",
-        }
-        response = requests.get(api_url, params=params, headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
-            "Accept": "application/json",
-            "Referer": "https://www.bbc.com/",
-        }, timeout=20)
-        response.raise_for_status()
-        payload = response.json()
-        broadcasts = []
-
-        def collect(value):
-            if isinstance(value, dict):
-                start_value = value.get("scheduled_start") or value.get("start")
-                end_value = value.get("scheduled_end") or value.get("end")
-                if start_value and end_value:
-                    item = value.get("item") or value.get("programme") or value.get("broadcast") or {}
-                    if not isinstance(item, dict):
-                        item = {}
-                    title = item.get("title") or value.get("title")
-                    if isinstance(title, dict):
-                        title = title.get("text") or title.get("title")
-                    if not title and isinstance(value.get("titles"), dict):
-                        title = value["titles"].get("primary_title") or value["titles"].get("title")
-                    description = item.get("short_synopsis") or item.get("synopsis") or item.get("description") or value.get("description") or ""
-                    try:
-                        start_dt = datetime.fromisoformat(str(start_value).replace("Z", "+00:00"))
-                        end_dt = datetime.fromisoformat(str(end_value).replace("Z", "+00:00"))
-                        if start_dt.tzinfo is None:
-                            start_dt = start_dt.replace(tzinfo=timezone.utc)
-                        if end_dt.tzinfo is None:
-                            end_dt = end_dt.replace(tzinfo=timezone.utc)
-                        if title:
-                            broadcasts.append((start_dt, end_dt, str(title), str(description)))
-                    except (TypeError, ValueError):
-                        pass
-                for child in value.values():
-                    collect(child)
-            elif isinstance(value, list):
-                for child in value:
-                    collect(child)
-
-        collect(payload)
-        seen = set()
-        for start_dt, end_dt, title, description in broadcasts:
-            key = (start_dt.isoformat(), end_dt.isoformat(), title)
-            if key in seen:
-                continue
-            seen.add(key)
-            node = append_external_programme(tv, channel_id, start_dt, end_dt, title, description)
-            if node is not None:
-                rows.append((int(start_dt.timestamp()), int(end_dt.timestamp()), node))
-
-    if len(rows) < 20:
-        raise RuntimeError(f"BBC schedule API returned only {len(rows)} usable broadcasts for 7 days")
-    rows.sort(key=lambda row: (row[0], row[1]))
-    print(f"Imported {len(rows)} BBC Persian programmes from BBC Nitro schedule API")
-    return rows
 
 
 def main():
@@ -332,16 +263,9 @@ def main():
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
         print(f"WARNING: Could not import VOA Persian schedule: {exc}")
 
-    # Import BBC Persian TV schedule. BBC Partners publishes these slots in GMT/UTC.
-    try:
-        bbc_rows = import_bbc_persian_schedule(tv, "BBCPersian.uk")
-        programmes_by_channel["BBCPersian.uk"] = bbc_rows
-        populated_channels.add("BBCPersian.uk")
-        all_starts.extend(row[0] for row in bbc_rows)
-        all_ends.extend(row[1] for row in bbc_rows)
-        emitted += len(bbc_rows)
-    except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        print(f"WARNING: Could not import BBC Persian schedule: {exc}")
+    # BBC Persian channel identity is retained; the broadcaster's schedule endpoint
+    # currently returns no machine-readable schedule to GitHub Actions, so the
+    # standard invisible placeholder is used instead of inventing programme data.
 
     for channel_id, items in epg.items():
         if not isinstance(items, list):
