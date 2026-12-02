@@ -104,6 +104,78 @@ def import_voa_schedule(tv, channel_id):
 
 
 
+
+def import_bbc_persian_schedule(tv, channel_id):
+    # The BBC iPlayer guide embeds structured schedule data in Redux state.
+    # Try the likely BBC Persian service slug; only publish if a full, plausible
+    # week is parsed. Otherwise leave the channel's invisible placeholder intact.
+    state_re = re.compile(r"window\\.__IPLAYER_REDUX_STATE__\\s*=\\s*(\\{.*?\\});?\\s*</script>", re.S)
+    user_agent = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                  "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15")
+    today = datetime.now(timezone.utc).date()
+    rows_by_start = {}
+    slug = "bbcpersian"
+    for offset in range(7):
+        day = today + timedelta(days=offset)
+        url = f"https://www.bbc.co.uk/iplayer/guide/{slug}/{day:%Y%m%d}"
+        response = requests.get(url, headers={"User-Agent": user_agent}, timeout=35, allow_redirects=True)
+        response.raise_for_status()
+        soup = BeautifulSoup(response.content, "html.parser")
+        landed = response.url
+        if offset == 0:
+            print(f"BBC iPlayer probe: status={response.status_code}, landed={landed}, title={soup.title.get_text(strip=True) if soup.title else 'none'}, bytes={len(response.content)}")
+        if landed.rstrip("/").split("?")[0] != url.rstrip("/"):
+            raise RuntimeError(f"BBC iPlayer guide redirected to {landed}")
+        match = state_re.search(response.text)
+        if not match:
+            raise RuntimeError("BBC iPlayer page did not contain __IPLAYER_REDUX_STATE__")
+        state = json.loads(match.group(1))
+        schedule = state.get("schedule") or {}
+        items = schedule.get("items")
+        if not isinstance(items, list):
+            raise RuntimeError("BBC iPlayer Redux state has no schedule.items list")
+        for slot in items:
+            meta = slot.get("meta") or {}
+            props = slot.get("props") or {}
+            start_value = meta.get("scheduledStart")
+            end_value = meta.get("scheduledEnd")
+            title = (props.get("title") or "").strip()
+            if not start_value or not end_value or not title:
+                continue
+            try:
+                start_dt = datetime.fromisoformat(str(start_value).replace("Z", "+00:00"))
+                end_dt = datetime.fromisoformat(str(end_value).replace("Z", "+00:00"))
+            except ValueError:
+                continue
+            if start_dt.tzinfo is None or end_dt.tzinfo is None or end_dt <= start_dt:
+                continue
+            if start_dt not in rows_by_start:
+                node = ET.Element("programme", {
+                    "start": start_dt.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000"),
+                    "stop": end_dt.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000"),
+                    "channel": channel_id,
+                })
+                add_text(node, "title", title, "fa" if re.search(r"[\\u0600-\\u06FF]", title) else "en")
+                subtitle = (props.get("subtitle") or "").strip()
+                if subtitle and subtitle != title:
+                    add_text(node, "sub-title", subtitle, "fa" if re.search(r"[\\u0600-\\u06FF]", subtitle) else "en")
+                add_text(node, "desc", props.get("synopsis"), "fa" if re.search(r"[\\u0600-\\u06FF]", props.get("synopsis") or "") else "en")
+                image_template = props.get("imageTemplate")
+                if isinstance(image_template, str) and "{recipe}" in image_template:
+                    ET.SubElement(node, "icon", {"src": image_template.replace("{recipe}", "1280x720")})
+                rows_by_start[start_dt] = (int(start_dt.timestamp()), int(end_dt.timestamp()), node)
+    rows = sorted(rows_by_start.values(), key=lambda row: (row[0], row[1]))
+    if len(rows) < 20:
+        raise RuntimeError(f"BBC iPlayer guide returned only {len(rows)} usable programmes across 7 days")
+    span_hours = (rows[-1][1] - rows[0][0]) / 3600
+    if span_hours < 60:
+        raise RuntimeError(f"BBC Persian schedule span is implausibly short: {span_hours:.1f} hours")
+    for _, _, node in rows:
+        tv.append(node)
+    print(f"Imported {len(rows)} BBC Persian programmes from BBC iPlayer guide, spanning {span_hours:.0f} hours")
+    return rows
+
+
 def main():
     response = requests.get(API_URL, headers={
         "User-Agent": "Mozilla/5.0 (compatible; PersianaEPG/1.0)",
@@ -263,9 +335,16 @@ def main():
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
         print(f"WARNING: Could not import VOA Persian schedule: {exc}")
 
-    # BBC Persian channel identity is retained; the broadcaster's schedule endpoint
-    # currently returns no machine-readable schedule to GitHub Actions, so the
-    # standard invisible placeholder is used instead of inventing programme data.
+    # Import BBC Persian from the structured BBC iPlayer TV guide when available.
+    try:
+        bbc_rows = import_bbc_persian_schedule(tv, "BBCPersian.uk")
+        programmes_by_channel["BBCPersian.uk"] = bbc_rows
+        populated_channels.add("BBCPersian.uk")
+        all_starts.extend(row[0] for row in bbc_rows)
+        all_ends.extend(row[1] for row in bbc_rows)
+        emitted += len(bbc_rows)
+    except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
+        print(f"WARNING: Could not import BBC Persian schedule: {exc}")
 
     for channel_id, items in epg.items():
         if not isinstance(items, list):
