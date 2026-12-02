@@ -88,16 +88,7 @@
     <display-name xml:lang="en">Voyage</display-name>
     <display-name xml:lang="fa">Voyage</display-name>
   </channel>
-  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="China">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202001500 +0000" channel="Podcast">
-    <title xml:lang="fa">​</title>
-  </programme>
   <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="Rap">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202223000 +0000" channel="Voyage">
     <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202000000 +0000" stop="20261202012100 +0000" channel="cinema">
@@ -111,31 +102,10 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/ruUtAsLOTVruXpUeMIJ45Yi5Iny.jpg" />
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202223000 +0000" channel="comedy">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="docs">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202214500 +0000" channel="family">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202163000 +0000" channel="fight">
-    <title xml:lang="fa">​</title>
-  </programme>
   <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="folk">
     <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="iranian">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202130000 +0000" channel="junior">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="korea">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="medical">
     <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="music">
@@ -144,22 +114,10 @@
   <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="nostalgia">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202021500 +0000" channel="plus">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="reality">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202214500 +0000" channel="series">
-    <title xml:lang="fa">​</title>
-  </programme>
   <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="setmix">
     <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="travel">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="turkey">
     <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202001500 +0000" stop="20261202011500 +0000" channel="Podcast">
@@ -676,9 +634,6 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg" />
   </programme>
-  <programme start="20261202201700 +0000" stop="20261203011500 +0000" channel="fight">
-    <title xml:lang="fa">​</title>
-  </programme>
   <programme start="20261202202100 +0000" stop="20261202203000 +0000" channel="junior">
     <title xml:lang="fa">​</title>
   </programme>
@@ -972,9 +927,6 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" />
   </programme>
-  <programme start="20261202222300 +0000" stop="20261203011500 +0000" channel="junior">
-    <title xml:lang="fa">​</title>
-  </programme>
   <programme start="20261202222800 +0000" stop="20261202230000 +0000" channel="medical">
     <title xml:lang="fa">​</title>
   </programme>
@@ -1012,9 +964,6 @@
     <date xml:lang="en">2016</date>
     <episode-num system="onscreen">S01E22</episode-num>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" />
-  </programme>
-  <programme start="20261202223000 +0000" stop="20261203011500 +0000" channel="plus">
-    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202223000 +0000" stop="20261202230000 +0000" channel="series">
     <title xml:lang="fa">​</title>
@@ -1141,12 +1090,6 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/o1FRgsUSD0mqrmwZtCDtGmZbCh3.jpg" />
   </programme>
-  <programme start="20261202234300 +0000" stop="20261203011500 +0000" channel="medical">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202234300 +0000" stop="20261203011500 +0000" channel="series">
-    <title xml:lang="fa">​</title>
-  </programme>
   <programme start="20261202234500 +0000" stop="20261203011500 +0000" channel="Voyage">
     <title xml:lang="fa">فیلیپینِ ناشناخته</title>
     <title xml:lang="en">UNSEEN PHILIPPINES</title>
@@ -1176,32 +1119,5 @@
       <value>8</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" />
-  </programme>
-  <programme start="20261202235500 +0000" stop="20261203011500 +0000" channel="cinema">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261203000000 +0000" stop="20261203011500 +0000" channel="Podcast">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261203000000 +0000" stop="20261203011500 +0000" channel="family">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261203000400 +0000" stop="20261203011500 +0000" channel="comedy">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261203000900 +0000" stop="20261203011500 +0000" channel="China">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261203001500 +0000" stop="20261203011500 +0000" channel="turkey">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261203003000 +0000" stop="20261203011500 +0000" channel="docs">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261203003400 +0000" stop="20261203011500 +0000" channel="korea">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261203004000 +0000" stop="20261203011500 +0000" channel="reality">
-    <title xml:lang="fa">​</title>
   </programme>
 </tv>
