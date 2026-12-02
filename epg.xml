@@ -550,7 +550,7 @@
     <title>Batti Gul Meter Chalu</title>
     <desc>The lives of childhood friends SK, Lalita, and Sundar take a shocking turn after Sundar's printing press receives a hugely inflated electricity bill.</desc>
   </programme>
-  <programme start="20261202033000 +0000" stop="20261202045100 +0000" channel="cinema">
+  <programme start="20261202000000 +0000" stop="20261202012100 +0000" channel="cinema">
     <title xml:lang="fa">سقوط آزاد</title>
     <title xml:lang="en">Free Fall</title>
     <desc xml:lang="fa">ماکس، تعمیرکاری که در طوفانی ویرانگر از گروهش جدا شده، در فضای بی‌کران سرگردان می‌شود و برای زنده ماندن باید به آنا، اپراتور دلتا، اعتماد کند تا او را به خانه برگرداند؛ اما این بار بقا از همیشه نامطمئن‌تر است.</desc>
@@ -561,7 +561,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/ruUtAsLOTVruXpUeMIJ45Yi5Iny.jpg" />
   </programme>
-  <programme start="20261202034500 +0000" stop="20261202044500 +0000" channel="Podcast">
+  <programme start="20261202001500 +0000" stop="20261202011500 +0000" channel="Podcast">
     <title xml:lang="fa">با زندگی در لحظه، عمیق‌تر زندگی کنید | اکهارت تله</title>
     <title xml:lang="en">Access the Power of Now to Experience Life More Fully | Eckhart Tolle</title>
     <desc xml:lang="fa">https://www.youtube.com/watch?v=brzkTni-nTQ</desc>
@@ -598,7 +598,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261202054500 +0000" stop="20261202073000 +0000" channel="cinema">
+  <programme start="20261202021500 +0000" stop="20261202040000 +0000" channel="cinema">
     <title xml:lang="fa">شماره یک</title>
     <title xml:lang="en">Number One</title>
     <desc xml:lang="fa">ها-مینِ ۱۸ ساله هر بار که غذای خانگی مادرش را می‌خورد، عدد ۳۶۵ را می‌بیند و با هر لقمه این عدد کمتر می‌شود. او آن را شمارش معکوس مرگ مادرش می‌پندارد و از او و غذاهایش فاصله می‌گیرد. سال‌ها بعد، هنوز گرفتار این ترس است تا اینکه حقیقتی غیرمنتظره همه‌چیز را زیرورو می‌کند.</desc>
@@ -609,7 +609,7 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/mF4kH35jFW3Mxrm35DcK3uM8lOD.jpg" />
   </programme>
-  <programme start="20261202054500 +0000" stop="20261202065000 +0000" channel="plus">
+  <programme start="20261202021500 +0000" stop="20261202032000 +0000" channel="plus">
     <title xml:lang="fa">عشق در منو</title>
     <title xml:lang="en">Love on the Menu</title>
     <sub-title xml:lang="fa">دیگر هیچ فداکاری‌ای</sub-title>
@@ -633,7 +633,7 @@
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261202063000 +0000" stop="20261202080000 +0000" channel="Podcast">
+  <programme start="20261202030000 +0000" stop="20261202043000 +0000" channel="Podcast">
     <title xml:lang="fa">اسلاید</title>
     <desc xml:lang="fa">هر قاب عکس قصه ای دارد ...</desc>
     <category xml:lang="fa">برنامه تلویزیونی</category>
@@ -651,7 +651,7 @@
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261202071500 +0000" stop="20261202081500 +0000" channel="plus">
+  <programme start="20261202034500 +0000" stop="20261202044500 +0000" channel="plus">
     <title xml:lang="fa">منهای سی</title>
     <desc xml:lang="fa">سفری به دنیای سینمای کوتاه</desc>
     <category xml:lang="fa">برنامه تلویزیونی</category>
@@ -675,13 +675,13 @@
     <desc>With Nalan intent on exhuming Anwar’s body, fear spreads through the Kizilbag family. Halit tries to mend the growing rift between Seniha and Cihan.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261202080000 +0000" stop="20261202090000 +0000" channel="Podcast">
+  <programme start="20261202043000 +0000" stop="20261202053000 +0000" channel="Podcast">
     <title xml:lang="fa">چگونه به فردی قابل‌اعتماد تبدیل شویم؟</title>
     <title xml:lang="en">How To Become Someone People Rely On</title>
     <desc xml:lang="fa">https://www.youtube.com/watch?v=Qj6_pvGvSFs</desc>
     <category xml:lang="fa">تاک‌شو</category>
   </programme>
-  <programme start="20261202080000 +0000" stop="20261202094500 +0000" channel="cinema">
+  <programme start="20261202043000 +0000" stop="20261202061500 +0000" channel="cinema">
     <title xml:lang="fa">حصیر</title>
     <title xml:lang="en">Wicker</title>
     <desc xml:lang="fa">در حاشیهٔ روستایی کنار دریا، زنی ماهیگیرِ تنها و تحقیرشده از تمسخر همسایه‌های متعصبش به ستوه می‌آید و برای خودش شوهری از ترکه و نی می‌سازد. این عشق نامتعارف در شهرک محافظه‌کار، حسادت، خشم و آشوب به پا می‌کند.</desc>
@@ -705,7 +705,7 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261202083000 +0000" stop="20261202093000 +0000" channel="plus">
+  <programme start="20261202050000 +0000" stop="20261202060000 +0000" channel="plus">
     <title xml:lang="fa">بیگانه: زمین</title>
     <title xml:lang="en">Alien: Earth</title>
     <sub-title xml:lang="fa">مشاهده</sub-title>
@@ -746,7 +746,7 @@
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261202094500 +0000" stop="20261202103000 +0000" channel="plus">
+  <programme start="20261202061500 +0000" stop="20261202070000 +0000" channel="plus">
     <title xml:lang="fa">عقرب</title>
     <title xml:lang="en">Scorpion</title>
     <sub-title xml:lang="fa">قسمت ۲۶</sub-title>
@@ -764,7 +764,7 @@
     <desc>The Honey Festival</desc>
     <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/Thump_Edmond_and_Lucy/original/Thump_Edmond_and_Lucy.jpg?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261202100000 +0000" stop="20261202110000 +0000" channel="Podcast">
+  <programme start="20261202063000 +0000" stop="20261202073000 +0000" channel="Podcast">
     <title xml:lang="fa">چگونه کسب‌وکار آنلاین خود را راه‌اندازی و توسعه دهیم؟</title>
     <title xml:lang="en">How To Build and Scale Your Online Business</title>
     <desc xml:lang="fa">https://www.youtube.com/watch?v=2eGds8kLszE</desc>
@@ -785,7 +785,7 @@
     <desc>The Nova family races to save Ziggy and reclaim the Stardust Key after a hijack tears their ship apart, sending hope spiraling into the farthest reaches of space.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/01c681a2-0a0b-4adf-acdb-cc61d449fc44?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261202103000 +0000" stop="20261202122300 +0000" channel="cinema">
+  <programme start="20261202070000 +0000" stop="20261202085300 +0000" channel="cinema">
     <title xml:lang="fa">دیگران</title>
     <title xml:lang="en">The Other People</title>
     <desc xml:lang="fa">در شهری گرفتار مرگ‌های ناگهانی و ناپدیدشدن‌ها، دختربچه‌ای هشت‌ساله با پسری که در سایه‌ها زندگی می‌کند دوست می‌شود و نامادری تازه‌اش می‌فهمد چرا موجودات تاریکی نمی‌خواهند دیده شوند.</desc>
@@ -811,7 +811,7 @@
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
-  <programme start="20261202110000 +0000" stop="20261202130000 +0000" channel="plus">
+  <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="plus">
     <title xml:lang="fa">فرار از جهنم</title>
     <title xml:lang="en">Anali</title>
     <desc xml:lang="fa">داستان در یک شب می‌گذرد؛ جَنسی و کودک ۸ ساله‌اش میان تنش‌های جنگ جهانی سوم و مردان خطرناکی مثل لال چتا، خان‌بهی و رانگا ردی گیر می‌افتند. جَنسی با هوش خود برای نجاتشان می‌جنگد و از این کابوس جان سالم به در می‌برد.</desc>
@@ -854,6 +854,23 @@
     <desc>With Nalan intent on exhuming Anwar’s body, fear spreads through the Kizilbag family. Halit tries to mend the growing rift between Seniha and Cihan.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/948568ee-c6ac-488b-b8ce-cce0c2e9799e?height=270&amp;width=480&amp;version=1" />
   </programme>
+  <programme start="20261202093000 +0000" stop="20261202120000 +0000" channel="Podcast">
+    <title xml:lang="fa">بازگشت جنسن هوانگ، GTA VI و جنجال برند رودِ هیلی بیبر</title>
+    <title xml:lang="en">Jensen Huang Returns, GTA VI &amp; Hailey Bieber’s Rhode Rage</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=1rponSUD1L8</desc>
+    <category xml:lang="fa">تاک‌شو</category>
+  </programme>
+  <programme start="20261202093000 +0000" stop="20261202110800 +0000" channel="cinema">
+    <title xml:lang="fa">مرغ دریایی</title>
+    <title xml:lang="en">The Seagull</title>
+    <desc xml:lang="fa">در عمارتی کنار دریاچه، مثلث عشقی میان ایرینا، دیوای افسانه‌ای، معشوقش بوریس و نینا، دختر جوان و معصوم، شکل می‌گیرد.</desc>
+    <category xml:lang="fa">فیلم سینمایی</category>
+    <date xml:lang="en">2018</date>
+    <rating>
+      <value>5.8</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/6nVjSIUScmDScEEfnc7i0eSBthc.jpg" />
+  </programme>
   <programme start="20261202093000 +0000" stop="20261202101500 +0000" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
@@ -879,6 +896,17 @@
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
+  <programme start="20261202103000 +0000" stop="20261202120000 +0000" channel="plus">
+    <title xml:lang="fa">کارآگاه چن ۲</title>
+    <title xml:lang="en">Detective Chen 2</title>
+    <desc xml:lang="fa">در شانگهای دهه ۱۹۳۰، قهرمانی که به‌اشتباه محکوم شده از مرگ می‌گریزد و توطئه‌ای مرگبار را فاش می‌کند؛ او با دشمنان می‌جنگد و نقشه‌ای خارجی را برملا می‌سازد که کشورش را تهدید می‌کند.</desc>
+    <category xml:lang="fa">فیلم سینمایی</category>
+    <date xml:lang="en">2026</date>
+    <rating>
+      <value>6.2</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/yJjVE6MBMfqy7PE6i9iBqdl4eP2.jpg" />
+  </programme>
   <programme start="20261202111500 +0000" stop="20261202113000 +0000" channel="iranintl.iitv">
     <title lang="fa">خبر ورزشی</title>
     <category lang="en">News</category>
@@ -894,10 +922,27 @@
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
   </programme>
+  <programme start="20261202114500 +0000" stop="20261202115500 +0000" channel="cinema">
+    <title xml:lang="fa">فصل گمشده بیل را بکش: انتقام یاکی</title>
+    <title xml:lang="en">Kil Bill The Lost Chapter: Yuki's Revenge</title>
+    <desc xml:lang="fa">کوئنتین تارانتینو سال‌ها پیش رؤیای فصلی از Kill Bill به نام «انتقام یوکی» را داشت که هرگز روی پرده نرفت؛ حالا پس از بیش از بیست سال، او و اپیک این داستان را در فورتنایت زنده کرده‌اند.</desc>
+    <category xml:lang="fa">فیلم کوتاه</category>
+    <date xml:lang="en">2025</date>
+    <rating>
+      <value>6.1</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/x14YpgJ9Z77vufopLaPGDFSftcM.jpg" />
+  </programme>
   <programme start="20261202120000 +0000" stop="20261202123000 +0000" channel="MBC.Persia.ir">
     <title>Fareed Season 1 Episode 38</title>
     <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
+  </programme>
+  <programme start="20261202120000 +0000" stop="20261202150000 +0000" channel="Podcast">
+    <title xml:lang="fa">خطرات هوش مصنوعی اَبَرهوشمند | رومن یامپولسکی</title>
+    <title xml:lang="en">Dangers of Superintelligent AI | Roman Yampolskiy</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=NNr6gPelJ3E</desc>
+    <category xml:lang="fa">تاک‌شو</category>
   </programme>
   <programme start="20261202120000 +0000" stop="20261202123000 +0000" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
@@ -907,26 +952,10 @@
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
   </programme>
-  <programme start="20261202123000 +0000" stop="20261202131500 +0000" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
   <programme start="20261202123000 +0000" stop="20261202133000 +0000" channel="MBC.Persia.ir">
     <title>Matbakh Al Madeena Season 1 Episode 27</title>
     <desc>Shuja’ and Abed join forces for a perilous plan. Amjad and Reda honour Maya’s wish. Noura unearths a secret at the amusement park that could change everything.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/94d9d89d-a230-4d12-bc35-06ee951deb22?height=270&amp;width=480&amp;version=1" />
-  </programme>
-  <programme start="20261202131500 +0000" stop="20261202133000 +0000" channel="iranintl.iitv">
-    <title lang="fa">پوشش ویژه خبری</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261202120000 +0000" stop="20261202150000 +0000" channel="Podcast">
-    <title xml:lang="fa">خطرات هوش مصنوعی اَبَرهوشمند | رومن یامپولسکی</title>
-    <title xml:lang="en">Dangers of Superintelligent AI | Roman Yampolskiy</title>
-    <desc xml:lang="fa">https://www.youtube.com/watch?v=NNr6gPelJ3E</desc>
-    <category xml:lang="fa">تاک‌شو</category>
   </programme>
   <programme start="20261202123000 +0000" stop="20261202144100 +0000" channel="cinema">
     <title xml:lang="fa">سامورایی در زمان</title>
@@ -938,6 +967,22 @@
       <value>7.2</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/oQbxGmLOqZrFLxLrfeIU4TGaOiU.jpg" />
+  </programme>
+  <programme start="20261202123000 +0000" stop="20261202131500 +0000" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202132500 +0000" channel="junior">
+    <title xml:lang="fa">کماندار نوجوان</title>
+    <title xml:lang="en">Robin Hood's Big Adventure</title>
+    <desc xml:lang="fa">ماجراجویی بزرگ رابین‌هود، اقتباسی انیمه‌ای از داستان کلاسیک رابین‌هود در ۵۲ قسمت است که در آن رابین و یارانش بیشتر نوجوان‌اند.</desc>
+    <category xml:lang="fa">انیمه</category>
+    <date xml:lang="en">1990</date>
+    <rating>
+      <value>7.6</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/cHDNtXswW5uKdHMrjMeLVjB561z.jpg" />
   </programme>
   <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="plus">
     <title xml:lang="fa">ژاکت زردها</title>
@@ -951,6 +996,11 @@
       <value>7.4</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg" />
+  </programme>
+  <programme start="20261202131500 +0000" stop="20261202133000 +0000" channel="iranintl.iitv">
+    <title lang="fa">پوشش ویژه خبری</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
   </programme>
   <programme start="20261202133000 +0000" stop="20261202140000 +0000" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 159</title>
@@ -1390,6 +1440,19 @@
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-317062.20261125-073441.jpg" />
   </programme>
+  <programme start="20261202203000 +0000" stop="20261202211500 +0000" channel="medical">
+    <title xml:lang="fa">۹۹۹: تماس اضطراری</title>
+    <title xml:lang="en">999: Emergency Call Out</title>
+    <sub-title xml:lang="fa">قسمت ۸</sub-title>
+    <desc xml:lang="fa">مستندی درباره تیم‌های مشترک پلیس و اورژانس است که با یک خودروی پرسرعت کنار هم به حوادث می‌رسند و در لحظه‌های بحرانی برای نجات جان‌ها می‌جنگند.</desc>
+    <category xml:lang="fa">مجموعه مستند</category>
+    <date xml:lang="en">2023</date>
+    <episode-num system="onscreen">S02E08</episode-num>
+    <rating>
+      <value>3</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/ckHTTYFoEtyggk1Pn8N1crxuriz.jpg" />
+  </programme>
   <programme start="20261202203000 +0000" stop="20261202212800 +0000" channel="reality">
     <title xml:lang="fa">نقشه شیطان</title>
     <title xml:lang="en">The Devil's Plan</title>
@@ -1523,6 +1586,19 @@
       <value>7.2</value>
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68345.20261120-001842.jpg" />
+  </programme>
+  <programme start="20261202214500 +0000" stop="20261202222800 +0000" channel="medical">
+    <title xml:lang="fa">تیم پزشکی شیکاگو</title>
+    <title xml:lang="en">Chicago Med</title>
+    <sub-title xml:lang="fa">داستان‌هایی که برای خودمان می‌گوییم</sub-title>
+    <desc xml:lang="fa">سفری پرتنش و احساسی در دل هرج‌ومرج یک بیمارستان شلوغ شهری و تیمی از پزشکان شجاع که آن را سرپا نگه می‌دارند؛ آن‌ها با پرونده‌های تازه و الهام‌گرفته از رویدادهای روز روبه‌رو می‌شوند و میان آشوب اورژانس، رابطه‌هایی پرشور می‌سازند.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2024</date>
+    <episode-num system="onscreen">S10E19</episode-num>
+    <rating>
+      <value>8.3</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" />
   </programme>
   <programme start="20261202214500 +0000" stop="20261202223000 +0000" channel="series">
     <title xml:lang="fa">۹۱۱</title>
@@ -1670,6 +1746,19 @@
       <value>8.5</value>
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-69985.20261130-132103.jpg" />
+  </programme>
+  <programme start="20261202230000 +0000" stop="20261202234300 +0000" channel="medical">
+    <title xml:lang="fa">نیو آمستردام</title>
+    <title xml:lang="en">New Amsterdam</title>
+    <sub-title xml:lang="fa">کار ناتمام</sub-title>
+    <desc xml:lang="fa">مدیر پزشکی تازه با شکستن قوانین می‌خواهد قدیمی‌ترین بیمارستان دولتی آمریکا را از بحران نجات دهد. مکس گودوین با شعار «چطور می‌توانم کمک کنم؟» می‌کوشد بوروکراسی را کنار بزند، مراقبت عالی بدهد و به این بیمارستان فراموش‌شده جان تازه‌ای ببخشد.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2021</date>
+    <episode-num system="onscreen">S04E17</episode-num>
+    <rating>
+      <value>8.3</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/jsH4AeGZn5Q6h314A3OTUHKxHhR.jpg" />
   </programme>
   <programme start="20261202230000 +0000" stop="20261203004000 +0000" channel="reality">
     <title xml:lang="fa">اجرای زنده کینگ گنو در توکیو دوم</title>
