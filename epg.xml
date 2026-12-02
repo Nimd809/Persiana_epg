@@ -745,9 +745,6 @@
   <programme start="20261202050000 +0000" stop="20261202053000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
   </programme>
-  <programme start="20261202050000 +0000" stop="20261202053000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
   <programme start="20261202050000 +0000" stop="20261202053000 +0000" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
@@ -898,9 +895,6 @@
   <programme start="20261202090000 +0000" stop="20261202093000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
   </programme>
-  <programme start="20261202090000 +0000" stop="20261202093000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
   <programme start="20261202091500 +0000" stop="20261202093000 +0000" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
@@ -942,9 +936,6 @@
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261202103000 +0000" stop="20261202110000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
   </programme>
   <programme start="20261202103000 +0000" stop="20261202110000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
@@ -1099,9 +1090,6 @@
   <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">کلیک</title>
   </programme>
-  <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">کلیک</title>
-  </programme>
   <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 160</title>
     <desc>Anwar's autopsy reveals that his death was a homicide, sparking a direct clash between Nuzhet and Nur on one side, and Halit and Seniha on the other. Nalan finally confronts her husband with the truth.</desc>
@@ -1245,10 +1233,7 @@
     <episode-num system="onscreen">S01E10</episode-num>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68615.20261130-231329.jpg" />
   </programme>
-  <programme start="20261202160000 +0000" stop="20261202200500 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">۳۷ درجه</title>
-  </programme>
-  <programme start="20261202160000 +0000" stop="20261202200500 +0000" channel="BBCPersian.uk">
+  <programme start="20261202160000 +0000" stop="20261202170000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">۳۷ درجه</title>
   </programme>
   <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="MBC.Persia.ir">
@@ -1308,9 +1293,6 @@
     <language lang="fa">فارسی</language>
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/387d51d0e97d66cbf1277758ce3fd8b0ef55fa30-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/titre-aval</url>
-  </programme>
-  <programme start="20261202170000 +0000" stop="20261202173000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
   </programme>
   <programme start="20261202170000 +0000" stop="20261202173000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
@@ -1483,9 +1465,6 @@
   <programme start="20261202200000 +0000" stop="20261202210000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">آپارات</title>
   </programme>
-  <programme start="20261202200000 +0000" stop="20261202210000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">آپارات</title>
-  </programme>
   <programme start="20261202200000 +0000" stop="20261202202100 +0000" channel="junior">
     <title xml:lang="fa">لاک‌پشت‌های نینجای جهش‌یافته نوجوان</title>
     <title xml:lang="en">Teenage Mutant Ninja Turtles</title>
@@ -1498,6 +1477,9 @@
       <value>7.9</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg" />
+  </programme>
+  <programme start="20261202200500 +0000" stop="20261202210500 +0000" channel="BBCPersian.uk">
+    <title xml:lang="fa">۳۷ درجه</title>
   </programme>
   <programme start="20261202203000 +0000" stop="20261202211700 +0000" channel="China">
     <title xml:lang="fa">نظارت طولانی</title>
@@ -2002,9 +1984,6 @@
   <programme start="20261203010000 +0000" stop="20261203013000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
   </programme>
-  <programme start="20261203010000 +0000" stop="20261203013000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
-  </programme>
   <programme start="20261203011500 +0000" stop="20261203013000 +0000" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
@@ -2072,9 +2051,6 @@
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261203050000 +0000" stop="20261203060000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">۳۷ درجه</title>
   </programme>
   <programme start="20261203050000 +0000" stop="20261203060000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">۳۷ درجه</title>
@@ -2219,9 +2195,6 @@
   <programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">۳۷ درجه</title>
   </programme>
-  <programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">۳۷ درجه</title>
-  </programme>
   <programme start="20261203120000 +0000" stop="20261203123000 +0000" channel="MBC.Persia.ir">
     <title>Neeran Al Hasad Season 1 Episode 153</title>
     <desc>Suspicion ripples through the household after Aziz’s abduction. From prison, Mediha pleads for Seniha’s sympathy. Cihan uncovers evidence suggesting Mediha’s fall was no accident.</desc>
@@ -2306,9 +2279,6 @@
   <programme start="20261203160000 +0000" stop="20261203170000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">۳۷ درجه</title>
   </programme>
-  <programme start="20261203160000 +0000" stop="20261203170000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">۳۷ درجه</title>
-  </programme>
   <programme start="20261203160000 +0000" stop="20261203163000 +0000" channel="MBC.Persia.ir">
     <title>Shahre Dour</title>
     <desc>Alya’s clash with the Alboras sharpens as new lies, betrayals, and buried truths unravel. With her son stuck in the middle, the powerful family’s grip grows more dangerous than ever.</desc>
@@ -2331,9 +2301,6 @@
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261203170000 +0000" stop="20261203173000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
   </programme>
   <programme start="20261203170000 +0000" stop="20261203173000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
@@ -2396,9 +2363,6 @@
   <programme start="20261203200000 +0000" stop="20261203203000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
   </programme>
-  <programme start="20261203200000 +0000" stop="20261203203000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
   <programme start="20261203200000 +0000" stop="20261203213000 +0000" channel="MBC.Persia.ir">
     <title>You're Killing Me</title>
     <desc>Eden attends a coveted ‘Heaven and Hell’ party, hoping to get a letter of recommendation to an elite university from her classmate’s wealthy parents. But the night of opportunity quickly turns into a fight for her life…
@@ -2417,9 +2381,6 @@
     <language lang="fa">فارسی</language>
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/af5399906d8763b7cc0349129dfa7c37fb6a6551-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/fereydoun</url>
-  </programme>
-  <programme start="20261203213000 +0000" stop="20261203223000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">آپارات</title>
   </programme>
   <programme start="20261203213000 +0000" stop="20261203223000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">آپارات</title>
@@ -2570,9 +2531,6 @@
   <programme start="20261204070000 +0000" stop="20261204073000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
   </programme>
-  <programme start="20261204070000 +0000" stop="20261204073000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
   <programme start="20261204071500 +0000" stop="20261204073000 +0000" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
@@ -2612,9 +2570,6 @@
   <programme start="20261204093000 +0000" stop="20261204103000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">آپارات</title>
   </programme>
-  <programme start="20261204093000 +0000" stop="20261204103000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">آپارات</title>
-  </programme>
   <programme start="20261204093000 +0000" stop="20261204101500 +0000" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
@@ -2624,9 +2579,6 @@
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261204103000 +0000" stop="20261204113000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">۳۷ درجه</title>
   </programme>
   <programme start="20261204103000 +0000" stop="20261204113000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">۳۷ درجه</title>
@@ -2669,9 +2621,6 @@
   <programme start="20261204140000 +0000" stop="20261204143000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
   </programme>
-  <programme start="20261204140000 +0000" stop="20261204143000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
-  </programme>
   <programme start="20261204141500 +0000" stop="20261204143000 +0000" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
@@ -2708,16 +2657,10 @@
   <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">کلیک</title>
   </programme>
-  <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">کلیک</title>
-  </programme>
   <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="iranintl.iitv">
     <title lang="fa">گفت‌وگوی ویژه</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261204173000 +0000" stop="20261204183000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">آپارات</title>
   </programme>
   <programme start="20261204173000 +0000" stop="20261204183000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">آپارات</title>
@@ -2746,9 +2689,6 @@
   <programme start="20261204183500 +0000" stop="20261204193500 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">۳۷ درجه</title>
   </programme>
-  <programme start="20261204183500 +0000" stop="20261204193500 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">۳۷ درجه</title>
-  </programme>
   <programme start="20261204191500 +0000" stop="20261204193000 +0000" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
@@ -2761,9 +2701,6 @@
     <language lang="fa">فارسی</language>
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/132eedb8f7fbef53c1416a2682cf968af33f190c-450x253.png" />
     <url>https://www.iranintl.com/fa/program/hattrick</url>
-  </programme>
-  <programme start="20261204200000 +0000" stop="20261204203000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
   </programme>
   <programme start="20261204200000 +0000" stop="20261204203000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
@@ -2858,9 +2795,6 @@
   <programme start="20261205023000 +0000" stop="20261205030000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
   </programme>
-  <programme start="20261205023000 +0000" stop="20261205030000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
   <programme start="20261205023000 +0000" stop="20261205031500 +0000" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
@@ -2932,16 +2866,10 @@
   <programme start="20261205083000 +0000" stop="20261205093000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">آپارات</title>
   </programme>
-  <programme start="20261205083000 +0000" stop="20261205093000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">آپارات</title>
-  </programme>
   <programme start="20261205083000 +0000" stop="20261205091500 +0000" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261205090000 +0000" stop="20261205100000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">۳۷ درجه</title>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205100000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">۳۷ درجه</title>
@@ -2960,9 +2888,6 @@
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261205103000 +0000" stop="20261205110000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
   </programme>
   <programme start="20261205103000 +0000" stop="20261205110000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
@@ -3114,9 +3039,6 @@
   <programme start="20261205210000 +0000" stop="20261205213000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
   </programme>
-  <programme start="20261205210000 +0000" stop="20261205213000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
   <programme start="20261205210000 +0000" stop="20261205213000 +0000" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
@@ -3160,9 +3082,6 @@
     <language lang="fa">فارسی</language>
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/387d51d0e97d66cbf1277758ce3fd8b0ef55fa30-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/titre-aval</url>
-  </programme>
-  <programme start="20261206000000 +0000" stop="20261206003000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206003000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
@@ -3260,9 +3179,6 @@
   <programme start="20261206070000 +0000" stop="20261206073000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
   </programme>
-  <programme start="20261206070000 +0000" stop="20261206073000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
-  </programme>
   <programme start="20261206071500 +0000" stop="20261206073000 +0000" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
@@ -3300,9 +3216,6 @@
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261206103000 +0000" stop="20261206113000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">۳۷ درجه</title>
   </programme>
   <programme start="20261206103000 +0000" stop="20261206113000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">۳۷ درجه</title>
@@ -3376,9 +3289,6 @@
   <programme start="20261206160000 +0000" stop="20261206163000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
   </programme>
-  <programme start="20261206160000 +0000" stop="20261206163000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
-  </programme>
   <programme start="20261206160000 +0000" stop="20261206161500 +0000" channel="iranintl.iitv">
     <title lang="fa">گزارش روز با مجتبا پورمحسن</title>
     <desc lang="fa">مجتبا پورمحسن در گزارش روز خود مهم ترین تحول و اتفاق رخ داده در هر روز را با تکیه بر روزنامه نگاری تحقیقی و اطلاعات اختصاصی ایران اینترنشنال بررسی و گزارش می کند.</desc>
@@ -3399,9 +3309,6 @@
     <language lang="fa">فارسی</language>
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/387d51d0e97d66cbf1277758ce3fd8b0ef55fa30-1920x1080.png" />
     <url>https://www.iranintl.com/fa/program/titre-aval</url>
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
@@ -3444,9 +3351,6 @@
     <language lang="fa">فارسی</language>
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/132eedb8f7fbef53c1416a2682cf968af33f190c-450x253.png" />
     <url>https://www.iranintl.com/fa/program/hattrick</url>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">آپارات</title>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">آپارات</title>
@@ -3503,9 +3407,6 @@
   <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
   </programme>
-  <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
   <programme start="20261206233000 +0000" stop="20261206234500 +0000" channel="iranintl.iitv">
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
@@ -3558,9 +3459,6 @@
   <programme start="20261207030000 +0000" stop="20261207033000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
   </programme>
-  <programme start="20261207030000 +0000" stop="20261207033000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
   <programme start="20261207031500 +0000" stop="20261207033000 +0000" channel="iranintl.iitv">
     <title lang="fa">پوشش ویژه خبری</title>
     <category lang="en">News</category>
@@ -3583,9 +3481,6 @@
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261207050000 +0000" stop="20261207053000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
   </programme>
   <programme start="20261207050000 +0000" stop="20261207053000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
@@ -3620,9 +3515,6 @@
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261207070000 +0000" stop="20261207080000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">۳۷ درجه</title>
   </programme>
   <programme start="20261207070000 +0000" stop="20261207080000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">۳۷ درجه</title>
@@ -3686,9 +3578,6 @@
   <programme start="20261207120000 +0000" stop="20261207123000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
   </programme>
-  <programme start="20261207120000 +0000" stop="20261207123000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
-  </programme>
   <programme start="20261207120000 +0000" stop="20261207123000 +0000" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
@@ -3711,9 +3600,6 @@
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
@@ -3745,9 +3631,6 @@
     <title lang="fa">خبر</title>
     <category lang="en">News</category>
     <language lang="fa">فارسی</language>
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">کلیک</title>
   </programme>
   <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">کلیک</title>
@@ -3873,17 +3756,8 @@
   <programme start="20261208000000 +0000" stop="20261208003000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
   </programme>
-  <programme start="20261208000000 +0000" stop="20261208003000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
-  </programme>
   <programme start="20261208010000 +0000" stop="20261208013000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
-  </programme>
-  <programme start="20261208010000 +0000" stop="20261208013000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
-  <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">۳۷ درجه</title>
   </programme>
   <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">۳۷ درجه</title>
@@ -3891,17 +3765,8 @@
   <programme start="20261208063000 +0000" stop="20261208073000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">آپارات</title>
   </programme>
-  <programme start="20261208063000 +0000" stop="20261208073000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">آپارات</title>
-  </programme>
   <programme start="20261208070000 +0000" stop="20261208073000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
-  </programme>
-  <programme start="20261208070000 +0000" stop="20261208073000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
-  <programme start="20261208140000 +0000" stop="20261208143000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
   </programme>
   <programme start="20261208140000 +0000" stop="20261208143000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
@@ -3909,16 +3774,7 @@
   <programme start="20261208170000 +0000" stop="20261208173000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">کلیک</title>
   </programme>
-  <programme start="20261208170000 +0000" stop="20261208173000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">کلیک</title>
-  </programme>
   <programme start="20261208180000 +0000" stop="20261208183000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208183000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
-  <programme start="20261209050000 +0000" stop="20261209053000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
   </programme>
   <programme start="20261209050000 +0000" stop="20261209053000 +0000" channel="BBCPersian.uk">
@@ -3927,31 +3783,16 @@
   <programme start="20261209090000 +0000" stop="20261209093000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">تماشا</title>
   </programme>
-  <programme start="20261209090000 +0000" stop="20261209093000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">تماشا</title>
-  </programme>
-  <programme start="20261209103000 +0000" stop="20261209110000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
-  </programme>
   <programme start="20261209103000 +0000" stop="20261209110000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
   </programme>
   <programme start="20261209140000 +0000" stop="20261209143000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">کلیک</title>
-  </programme>
-  <programme start="20261209140000 +0000" stop="20261209143000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">کلیک</title>
-  </programme>
-  <programme start="20261209170000 +0000" stop="20261209173000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">موسیقی</title>
   </programme>
   <programme start="20261209170000 +0000" stop="20261209173000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">موسیقی</title>
   </programme>
   <programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">آپارات</title>
-  </programme>
-<programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="BBCPersian.uk">
     <title xml:lang="fa">آپارات</title>
   </programme>
 </tv>
