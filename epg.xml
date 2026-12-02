@@ -102,28 +102,25 @@
     <title>The Lord Of The Rings: The Return Of The King</title>
     <desc>As armies mass for a final battle that will decide the fate of the world, one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men.</desc>
   </programme>
-  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="Rap">
+  <programme start="20261130235500 +0000" stop="20261208003000 +0000" channel="Rap">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="folk">
+  <programme start="20261130235500 +0000" stop="20261208003000 +0000" channel="folk">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="iranian">
+  <programme start="20261130235500 +0000" stop="20261208003000 +0000" channel="iranian">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="iranintl.iitv">
+  <programme start="20261130235500 +0000" stop="20261208003000 +0000" channel="music">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="music">
+  <programme start="20261130235500 +0000" stop="20261208003000 +0000" channel="nostalgia">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="nostalgia">
+  <programme start="20261130235500 +0000" stop="20261208003000 +0000" channel="setmix">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="setmix">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261130235500 +0000" stop="20261204015300 +0000" channel="travel">
+  <programme start="20261130235500 +0000" stop="20261208003000 +0000" channel="travel">
     <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261201003000 +0000" stop="20261201011500 +0000" channel="iranintl.iitv">
