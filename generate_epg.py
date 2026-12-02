@@ -104,7 +104,6 @@ def main():
             known.add(cid)
 
     emitted = 0
-    placeholders = 0
     populated_channels = set()
     all_starts = []
     all_ends = []
@@ -190,24 +189,6 @@ def main():
     if emitted < 1:
         raise RuntimeError("No valid programmes could be converted")
 
-    # Add one invisible placeholder only for channels with no programmes.
-    schedule_start = min(all_starts)
-    schedule_end = max(all_ends)
-    for channel_id in sorted(known):
-        rows = programmes_by_channel.get(channel_id, [])
-        if rows:
-            continue
-        filler = ET.Element("programme", {
-            "start": xmltv_time(schedule_start),
-            "stop": xmltv_time(schedule_end),
-            "channel": str(channel_id),
-        })
-        title = ET.SubElement(filler, "title")
-        title.set("{http://www.w3.org/XML/1998/namespace}lang", "fa")
-        title.text = PLACEHOLDER_TITLE
-        tv.append(filler)
-        placeholders += 1
-
     # Keep programme entries chronologically ordered for XMLTV clients.
     programme_nodes = [node for node in list(tv) if node.tag == "programme"]
     for node in programme_nodes:
@@ -216,7 +197,7 @@ def main():
     tv.extend(programme_nodes)
     ET.indent(tv, space="  ")
     ET.ElementTree(tv).write(OUT, encoding="utf-8", xml_declaration=True)
-    print(f"Generated {OUT}: {len(known)} channels, {emitted} real programmes, {placeholders} invisible blocks (including empty channels); API date={data.get('date')}, builtAt={data.get('builtAt')}")
+    print(f"Generated {OUT}: {len(known)} channels, {emitted} programmes; API date={data.get('date')}, builtAt={data.get('builtAt')}")
 
 if __name__ == "__main__":
     main()
