@@ -1,4 +1,4 @@
-name: Discover Persiana schedule source
+name: Inspect Persiana API
 
 on:
   push:
@@ -13,24 +13,21 @@ permissions:
 jobs:
   inspect:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install browser
+      - name: Fetch Persiana schedule API
         run: |
-          python -m pip install --upgrade pip
-          pip install playwright
-          playwright install --with-deps chromium
-      - name: Inspect schedule data requests
-        run: python probe.py
-      - name: Upload diagnostics
-        if: always()
+          python -m pip install requests
+          python probe.py
+      - name: Upload API response
         uses: actions/upload-artifact@v4
         with:
-          name: persiana-schedule-diagnostics
-          path: diagnostics.json
-          if-no-files-found: warn
+          name: persiana-api-response
+          path: |
+            home.json
+            home-summary.json
           retention-days: 7
