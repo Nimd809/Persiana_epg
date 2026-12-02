@@ -101,6 +101,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" />
   </programme>
+  <programme start="20261202211700 +0000" stop="20261202213000 +0000" channel="China">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202213000 +0000" stop="20261202214300 +0000" channel="China">
     <title xml:lang="fa">تجدید دیدار در گذر زمان</title>
     <title xml:lang="en">Reunion Across Time</title>
@@ -114,6 +117,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" />
   </programme>
+  <programme start="20261202214300 +0000" stop="20261202223000 +0000" channel="China">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202223000 +0000" stop="20261202231600 +0000" channel="China">
     <title xml:lang="fa">پادشاه کمدی</title>
     <title xml:lang="en">King of Comedy</title>
@@ -126,6 +132,9 @@
       <value>6.5</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/dnzBSFuqgLjP8pyuWEvnQpF322c.jpg" />
+  </programme>
+  <programme start="20261202231600 +0000" stop="20261202233000 +0000" channel="China">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202233000 +0000" stop="20261203000900 +0000" channel="China">
     <title xml:lang="fa">ملاقات با شما</title>
@@ -146,6 +155,9 @@
     <desc xml:lang="fa">https://www.youtube.com/watch?v=brzkTni-nTQ</desc>
     <category xml:lang="fa">تاک‌شو</category>
   </programme>
+  <programme start="20261202011500 +0000" stop="20261202030000 +0000" channel="Podcast">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202030000 +0000" stop="20261202043000 +0000" channel="Podcast">
     <title xml:lang="fa">اسلاید</title>
     <desc xml:lang="fa">هر قاب عکس قصه ای دارد ...</desc>
@@ -160,11 +172,17 @@
     <desc xml:lang="fa">https://www.youtube.com/watch?v=Qj6_pvGvSFs</desc>
     <category xml:lang="fa">تاک‌شو</category>
   </programme>
+  <programme start="20261202053000 +0000" stop="20261202063000 +0000" channel="Podcast">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202063000 +0000" stop="20261202073000 +0000" channel="Podcast">
     <title xml:lang="fa">چگونه کسب‌وکار آنلاین خود را راه‌اندازی و توسعه دهیم؟</title>
     <title xml:lang="en">How To Build and Scale Your Online Business</title>
     <desc xml:lang="fa">https://www.youtube.com/watch?v=2eGds8kLszE</desc>
     <category xml:lang="fa">تاک‌شو</category>
+  </programme>
+  <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="Podcast">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202093000 +0000" stop="20261202120000 +0000" channel="Podcast">
     <title xml:lang="fa">بازگشت جنسن هوانگ، GTA VI و جنجال برند رودِ هیلی بیبر</title>
@@ -216,6 +234,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/Au3cmwMLwmlvqe8a611Z0KYZ0Ho.jpg" />
   </programme>
+  <programme start="20261202233000 +0000" stop="20261202234500 +0000" channel="Voyage">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202234500 +0000" stop="20261203011500 +0000" channel="Voyage">
     <title xml:lang="fa">فیلیپینِ ناشناخته</title>
     <title xml:lang="en">UNSEEN PHILIPPINES</title>
@@ -233,6 +254,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/ruUtAsLOTVruXpUeMIJ45Yi5Iny.jpg" />
   </programme>
+  <programme start="20261202012100 +0000" stop="20261202021500 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202021500 +0000" stop="20261202040000 +0000" channel="cinema">
     <title xml:lang="fa">شماره یک</title>
     <title xml:lang="en">Number One</title>
@@ -243,6 +267,9 @@
       <value>6.4</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/mF4kH35jFW3Mxrm35DcK3uM8lOD.jpg" />
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202043000 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202043000 +0000" stop="20261202061500 +0000" channel="cinema">
     <title xml:lang="fa">حصیر</title>
@@ -255,6 +282,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg" />
   </programme>
+  <programme start="20261202061500 +0000" stop="20261202070000 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202070000 +0000" stop="20261202085300 +0000" channel="cinema">
     <title xml:lang="fa">دیگران</title>
     <title xml:lang="en">The Other People</title>
@@ -265,6 +295,9 @@
       <value>6.7</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/qU9TnSJ5g6xn9upRT8z9az2O1Ee.jpg" />
+  </programme>
+  <programme start="20261202085300 +0000" stop="20261202093000 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202093000 +0000" stop="20261202110800 +0000" channel="cinema">
     <title xml:lang="fa">مرغ دریایی</title>
@@ -277,6 +310,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/6nVjSIUScmDScEEfnc7i0eSBthc.jpg" />
   </programme>
+  <programme start="20261202110800 +0000" stop="20261202114500 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202114500 +0000" stop="20261202115500 +0000" channel="cinema">
     <title xml:lang="fa">فصل گمشده بیل را بکش: انتقام یاکی</title>
     <title xml:lang="en">Kil Bill The Lost Chapter: Yuki's Revenge</title>
@@ -287,6 +323,9 @@
       <value>6.1</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/x14YpgJ9Z77vufopLaPGDFSftcM.jpg" />
+  </programme>
+  <programme start="20261202115500 +0000" stop="20261202123000 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202123000 +0000" stop="20261202144100 +0000" channel="cinema">
     <title xml:lang="fa">سامورایی در زمان</title>
@@ -299,6 +338,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/oQbxGmLOqZrFLxLrfeIU4TGaOiU.jpg" />
   </programme>
+  <programme start="20261202144100 +0000" stop="20261202153000 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202153000 +0000" stop="20261202181700 +0000" channel="cinema">
     <title xml:lang="fa">عشق ممکن</title>
     <title xml:lang="en">Possible Love</title>
@@ -309,6 +351,9 @@
       <value>7.2</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg" />
+  </programme>
+  <programme start="20261202181700 +0000" stop="20261202190000 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202190000 +0000" stop="20261202205300 +0000" channel="cinema">
     <title xml:lang="fa">محاکمهٔ شبکه‌های اجتماعی</title>
@@ -321,6 +366,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg" />
   </programme>
+  <programme start="20261202205300 +0000" stop="20261202213000 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202213000 +0000" stop="20261202230800 +0000" channel="cinema">
     <title xml:lang="fa">مرغ دریایی</title>
     <title xml:lang="en">The Seagull</title>
@@ -331,6 +379,9 @@
       <value>5.8</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/6nVjSIUScmDScEEfnc7i0eSBthc.jpg" />
+  </programme>
+  <programme start="20261202230800 +0000" stop="20261202234500 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202234500 +0000" stop="20261202235500 +0000" channel="cinema">
     <title xml:lang="fa">فصل گمشده بیل را بکش: انتقام یاکی</title>
@@ -352,6 +403,9 @@
     <date xml:lang="en">2016</date>
     <episode-num system="onscreen">S01E22</episode-num>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" />
+  </programme>
+  <programme start="20261202231500 +0000" stop="20261202234500 +0000" channel="comedy">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202234500 +0000" stop="20261203000400 +0000" channel="comedy">
     <title xml:lang="fa">اولین ازدواج جورجی و مندی</title>
@@ -379,6 +433,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/fif5p0FxXFCIuasdjkwyOaI3xxo.jpg" />
   </programme>
+  <programme start="20261202211700 +0000" stop="20261202220000 +0000" channel="docs">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="docs">
     <title xml:lang="fa">تشخیص اشتباه من</title>
     <title xml:lang="en">My Misdiagnosis</title>
@@ -388,6 +445,9 @@
     <date xml:lang="en">2021</date>
     <episode-num system="onscreen">S01E08</episode-num>
     <icon src="https://image.tmdb.org/t/p/w300/zGTHe94xlS0bY3XzcyeM7R9rRtM.jpg" />
+  </programme>
+  <programme start="20261202230000 +0000" stop="20261202233000 +0000" channel="docs">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202233000 +0000" stop="20261203003000 +0000" channel="docs">
     <title xml:lang="fa">اسلاید</title>
@@ -407,6 +467,9 @@
       <value>7.2</value>
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68345.20261120-001842.jpg" />
+  </programme>
+  <programme start="20261202223500 +0000" stop="20261202230000 +0000" channel="family">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202230000 +0000" stop="20261203000000 +0000" channel="family">
     <title xml:lang="fa">وان پیس</title>
@@ -436,6 +499,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/cHDNtXswW5uKdHMrjMeLVjB561z.jpg" />
   </programme>
+  <programme start="20261202132500 +0000" stop="20261202133000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202133000 +0000" stop="20261202135400 +0000" channel="junior">
     <title xml:lang="fa">قصه‌های حماسی کاپیتان زیرشلواری</title>
     <title xml:lang="en">The Epic Tales of Captain Underpants</title>
@@ -448,6 +514,9 @@
       <value>7.6</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/hLaK7YPB4VofyDyBcztee8CbnHH.jpg" />
+  </programme>
+  <programme start="20261202135400 +0000" stop="20261202140000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202140000 +0000" stop="20261202142100 +0000" channel="junior">
     <title xml:lang="fa">لاک‌پشت‌های نینجای جهش‌یافته نوجوان</title>
@@ -462,6 +531,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg" />
   </programme>
+  <programme start="20261202142100 +0000" stop="20261202143000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202143000 +0000" stop="20261202145100 +0000" channel="junior">
     <title xml:lang="fa">داک‌تیلز</title>
     <title xml:lang="en">DuckTales</title>
@@ -474,6 +546,9 @@
       <value>7.9</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg" />
+  </programme>
+  <programme start="20261202145100 +0000" stop="20261202150000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202150000 +0000" stop="20261202152200 +0000" channel="junior">
     <title xml:lang="fa">بن ۱۰: اومنیورس</title>
@@ -488,6 +563,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/Re9I5tauOspaJxYCIqRqavKT4F.jpg" />
   </programme>
+  <programme start="20261202152200 +0000" stop="20261202153000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202153000 +0000" stop="20261202154100 +0000" channel="junior">
     <title xml:lang="fa">مستر بین</title>
     <title xml:lang="en">Mr. Bean</title>
@@ -498,6 +576,9 @@
       <value>6.9</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg" />
+  </programme>
+  <programme start="20261202154100 +0000" stop="20261202160000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202160000 +0000" stop="20261202162300 +0000" channel="junior">
     <title xml:lang="fa">نگهبان شیر</title>
@@ -512,6 +593,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/AtDL8ZrOZxW1jakT2R3LcMdLvQD.jpg" />
   </programme>
+  <programme start="20261202162300 +0000" stop="20261202190000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202190000 +0000" stop="20261202192500 +0000" channel="junior">
     <title xml:lang="fa">کماندار نوجوان</title>
     <title xml:lang="en">Robin Hood's Big Adventure</title>
@@ -522,6 +606,9 @@
       <value>7.6</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/cHDNtXswW5uKdHMrjMeLVjB561z.jpg" />
+  </programme>
+  <programme start="20261202192500 +0000" stop="20261202193000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202193000 +0000" stop="20261202195400 +0000" channel="junior">
     <title xml:lang="fa">قصه‌های حماسی کاپیتان زیرشلواری</title>
@@ -536,6 +623,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/hLaK7YPB4VofyDyBcztee8CbnHH.jpg" />
   </programme>
+  <programme start="20261202195400 +0000" stop="20261202200000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202200000 +0000" stop="20261202202100 +0000" channel="junior">
     <title xml:lang="fa">لاک‌پشت‌های نینجای جهش‌یافته نوجوان</title>
     <title xml:lang="en">Teenage Mutant Ninja Turtles</title>
@@ -548,6 +638,9 @@
       <value>7.9</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg" />
+  </programme>
+  <programme start="20261202202100 +0000" stop="20261202203000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202203000 +0000" stop="20261202205100 +0000" channel="junior">
     <title xml:lang="fa">داک‌تیلز</title>
@@ -562,6 +655,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg" />
   </programme>
+  <programme start="20261202205100 +0000" stop="20261202210000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202210000 +0000" stop="20261202212200 +0000" channel="junior">
     <title xml:lang="fa">بن ۱۰: اومنیورس</title>
     <title xml:lang="en">Ben 10: Omniverse</title>
@@ -575,6 +671,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/Re9I5tauOspaJxYCIqRqavKT4F.jpg" />
   </programme>
+  <programme start="20261202212200 +0000" stop="20261202213000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202213000 +0000" stop="20261202214100 +0000" channel="junior">
     <title xml:lang="fa">مستر بین</title>
     <title xml:lang="en">Mr. Bean</title>
@@ -585,6 +684,9 @@
       <value>6.9</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg" />
+  </programme>
+  <programme start="20261202214100 +0000" stop="20261202220000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202220000 +0000" stop="20261202222300 +0000" channel="junior">
     <title xml:lang="fa">نگهبان شیر</title>
@@ -612,6 +714,9 @@
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-317062.20261125-073441.jpg" />
   </programme>
+  <programme start="20261202203200 +0000" stop="20261202220000 +0000" channel="korea">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202220000 +0000" stop="20261202230400 +0000" channel="korea">
     <title xml:lang="fa">دکتر ایکس</title>
     <title xml:lang="en">Doctor X: Mafia in White</title>
@@ -624,6 +729,9 @@
       <value>8.5</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/nDDVzQfv95PGwj9nV2fJvUrkcvU.jpg" />
+  </programme>
+  <programme start="20261202230400 +0000" stop="20261202233000 +0000" channel="korea">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202233000 +0000" stop="20261203003400 +0000" channel="korea">
     <title xml:lang="fa">منو به وجد بیار</title>
@@ -651,6 +759,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/ckHTTYFoEtyggk1Pn8N1crxuriz.jpg" />
   </programme>
+  <programme start="20261202211500 +0000" stop="20261202214500 +0000" channel="medical">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202214500 +0000" stop="20261202222800 +0000" channel="medical">
     <title xml:lang="fa">تیم پزشکی شیکاگو</title>
     <title xml:lang="en">Chicago Med</title>
@@ -663,6 +774,9 @@
       <value>8.3</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" />
+  </programme>
+  <programme start="20261202222800 +0000" stop="20261202230000 +0000" channel="medical">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202230000 +0000" stop="20261202234300 +0000" channel="medical">
     <title xml:lang="fa">نیو آمستردام</title>
@@ -690,12 +804,18 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/6M34aDRWttbjApzgWqYr43xpJzA.jpg" />
   </programme>
+  <programme start="20261202032000 +0000" stop="20261202034500 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202034500 +0000" stop="20261202044500 +0000" channel="plus">
     <title xml:lang="fa">منهای سی</title>
     <desc xml:lang="fa">سفری به دنیای سینمای کوتاه</desc>
     <category xml:lang="fa">برنامه تلویزیونی</category>
     <episode-num system="onscreen">S01E11</episode-num>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68609.20261129-225234.jpg" />
+  </programme>
+  <programme start="20261202044500 +0000" stop="20261202050000 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202050000 +0000" stop="20261202060000 +0000" channel="plus">
     <title xml:lang="fa">بیگانه: زمین</title>
@@ -710,6 +830,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/yueXS3q8BtoWekcHOATFHicLl3e.jpg" />
   </programme>
+  <programme start="20261202060000 +0000" stop="20261202061500 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202061500 +0000" stop="20261202070000 +0000" channel="plus">
     <title xml:lang="fa">عقرب</title>
     <title xml:lang="en">Scorpion</title>
@@ -723,6 +846,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/9KWG2wxaN3kUQVoVhyDlGRuLsZ5.jpg" />
   </programme>
+  <programme start="20261202070000 +0000" stop="20261202073000 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="plus">
     <title xml:lang="fa">فرار از جهنم</title>
     <title xml:lang="en">Anali</title>
@@ -734,6 +860,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/swU1gHR88apVPthor7RVv8AOa1j.jpg" />
   </programme>
+  <programme start="20261202093000 +0000" stop="20261202103000 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202103000 +0000" stop="20261202120000 +0000" channel="plus">
     <title xml:lang="fa">کارآگاه چن ۲</title>
     <title xml:lang="en">Detective Chen 2</title>
@@ -744,6 +873,9 @@
       <value>6.2</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/yJjVE6MBMfqy7PE6i9iBqdl4eP2.jpg" />
+  </programme>
+  <programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="plus">
     <title xml:lang="fa">ژاکت زردها</title>
@@ -758,6 +890,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg" />
   </programme>
+  <programme start="20261202140000 +0000" stop="20261202141500 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202141500 +0000" stop="20261202152400 +0000" channel="plus">
     <title xml:lang="fa">دستورالعمل عشق</title>
     <title xml:lang="en">Recipe For Love</title>
@@ -771,12 +906,18 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/u9CoYXucqSrIVvucjvQq6WsgWOU.jpg" />
   </programme>
+  <programme start="20261202152400 +0000" stop="20261202154500 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202154500 +0000" stop="20261202164500 +0000" channel="plus">
     <title xml:lang="fa">قصه سینما</title>
     <desc xml:lang="fa">بازخوانی ناگفته‌هایی از تاریخ سینمای ایران در لابلای مطبوعات و اسناد</desc>
     <category xml:lang="fa">برنامه تلویزیونی</category>
     <episode-num system="onscreen">S01E10</episode-num>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68615.20261130-231329.jpg" />
+  </programme>
+  <programme start="20261202164500 +0000" stop="20261202170000 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202170000 +0000" stop="20261202180600 +0000" channel="plus">
     <title xml:lang="fa">بیگانه: زمین</title>
@@ -790,6 +931,9 @@
       <value>7.3</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/yueXS3q8BtoWekcHOATFHicLl3e.jpg" />
+  </programme>
+  <programme start="20261202180600 +0000" stop="20261202181500 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202181500 +0000" stop="20261202190000 +0000" channel="plus">
     <title xml:lang="fa">عقرب</title>
@@ -852,6 +996,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/jNY6UVgvKz03yrSgCflkF5NF25K.jpg" />
   </programme>
+  <programme start="20261202212800 +0000" stop="20261202220000 +0000" channel="reality">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202220000 +0000" stop="20261202224200 +0000" channel="reality">
     <title xml:lang="fa">محو کردن</title>
     <title xml:lang="en">Wipeout</title>
@@ -864,6 +1011,9 @@
       <value>5.3</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/eU9W6rliGjyyPFndxVaugCzKaId.jpg" />
+  </programme>
+  <programme start="20261202224200 +0000" stop="20261202230000 +0000" channel="reality">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202230000 +0000" stop="20261203004000 +0000" channel="reality">
     <title xml:lang="fa">اجرای زنده کینگ گنو در توکیو دوم</title>
@@ -887,6 +1037,9 @@
       <value>7.3</value>
     </rating>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-52767.20260826-101409.jpg" />
+  </programme>
+  <programme start="20261202223000 +0000" stop="20261202230000 +0000" channel="series">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202230000 +0000" stop="20261202234300 +0000" channel="series">
     <title xml:lang="fa">فلش</title>
@@ -914,6 +1067,9 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/7kc0Mr2bRCpzIexZqq0ALnamvvY.jpg" />
   </programme>
+  <programme start="20261202214000 +0000" stop="20261202220000 +0000" channel="turkey">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202220000 +0000" stop="20261202231500 +0000" channel="turkey">
     <title xml:lang="fa">بهار</title>
     <title xml:lang="en">Bahar</title>
@@ -926,6 +1082,9 @@
       <value>6.3</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" />
+  </programme>
+  <programme start="20261202231500 +0000" stop="20261202233000 +0000" channel="turkey">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202233000 +0000" stop="20261203001500 +0000" channel="turkey">
     <title xml:lang="fa">خانواده</title>
