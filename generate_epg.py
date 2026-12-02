@@ -13,9 +13,9 @@ OUT = Path("epg.xml")
 IRAN_TZ = timezone(timedelta(hours=3, minutes=30))
 
 
-def xmltv_time(value):
-    """Encode Iran wall-clock digits as UTC so London-configured PVR Live displays Iran time."""
-    return datetime.fromtimestamp(int(value), tz=IRAN_TZ).strftime("%Y%m%d%H%M%S +0000")
+def xmltv_time(value, output_tz=timezone.utc):
+    """Render source instants as wall-clock digits for PVR Live configured to London."""
+    return datetime.fromtimestamp(int(value), tz=output_tz).strftime("%Y%m%d%H%M%S +0000")
 
 
 def parse_xmltv_timestamp(value):
@@ -30,7 +30,7 @@ def parse_xmltv_timestamp(value):
     return int(parsed.astimezone(timezone.utc).timestamp())
 
 
-def normalize_rows(rows):
+def normalize_rows(rows, output_tz=timezone.utc):
     """Sort programmes, remove exact duplicates, and resolve overlaps deterministically."""
     ordered = sorted(rows, key=lambda row: (row[0], row[1]))
     clean, seen = [], set()
@@ -53,11 +53,11 @@ def normalize_rows(rows):
             prev_start, _, prev_node = clean[-1]
             if start_ts <= prev_start:
                 continue
-            prev_node.set("stop", xmltv_time(start_ts))
+            prev_node.set("stop", xmltv_time(start_ts, output_tz))
             clean[-1] = (prev_start, start_ts, prev_node)
 
-        node.set("start", xmltv_time(start_ts))
-        node.set("stop", xmltv_time(end_ts))
+        node.set("start", xmltv_time(start_ts, output_tz))
+        node.set("stop", xmltv_time(end_ts, output_tz))
         clean.append((start_ts, end_ts, node))
     return clean
 
@@ -107,7 +107,8 @@ def import_xmltv_schedule(url, source_channel_id, target_channel_id, minimum=1, 
         if end_ts <= start_ts or end_ts <= now_ts:
             continue
         rows.append((start_ts, end_ts, node))
-    rows = normalize_rows(rows)
+    # Imported XMLTV feeds declare Iran-local timestamps; preserve their Iran clock digits.
+    rows = normalize_rows(rows, output_tz=IRAN_TZ)
     if len(rows) < minimum:
         raise RuntimeError(f"Only {len(rows)} programmes found for {target_channel_id}; minimum is {minimum}")
     return rows
