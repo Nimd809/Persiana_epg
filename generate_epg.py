@@ -216,6 +216,7 @@ def import_bbc_persian_schedule(tv, channel_id):
             next_start = rows[index + 1][0]
             if next_start - start_ts < 15 * 60:
                 print(f"WARNING: Skipping overlapping short BBC Persian slot: {node.findtext('title')} at {start_ts}")
+                tv.remove(node)
                 continue
             end_ts = next_start
             node.set("stop", datetime.fromtimestamp(end_ts, timezone.utc).strftime("%Y%m%d%H%M%S +0000"))
