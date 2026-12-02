@@ -88,6 +88,13 @@
     <display-name xml:lang="en">Voyage</display-name>
     <display-name xml:lang="fa">Voyage</display-name>
   </channel>
+  <channel id="MBC.Persia.ir">
+    <display-name xml:lang="en">MBC Persia</display-name>
+    <display-name xml:lang="fa">ام‌بی‌سی پرشیا</display-name>
+  </channel>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="MBC.Persia.ir">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="Rap">
     <title xml:lang="fa">​</title>
   </programme>
