@@ -11,10 +11,12 @@ import requests
 
 API_URL = "https://persianagroup.com/api/v1/home"
 OUT = Path("epg.xml")
-SOURCE_TZ = ZoneInfo("Europe/London")
+SOURCE_TZ = ZoneInfo("Europe/London")  # Used only to validate the upstream API clock.
+IRAN_TZ = timezone(timedelta(hours=3, minutes=30))
 
 def xmltv_time(value):
-    return datetime.fromtimestamp(int(value), tz=timezone.utc).strftime("%Y%m%d%H%M%S +0000")
+    """Render every XMLTV instant as Iran local time (fixed UTC+03:30)."""
+    return datetime.fromtimestamp(int(value), tz=IRAN_TZ).strftime("%Y%m%d%H%M%S +0330")
 
 
 def parse_xmltv_timestamp(value):
@@ -336,6 +338,11 @@ def main():
         end_ts = parse_xmltv_timestamp(node.get("stop"))
         if end_ts <= start_ts:
             raise RuntimeError(f"Invalid programme interval for {channel_id}")
+        # Enforce one timezone representation across every imported and native feed.
+        if not re.fullmatch(r"\d{14} \+0330", node.get("start", "")):
+            raise RuntimeError(f"Programme start is not expressed in Iran time for {channel_id}")
+        if not re.fullmatch(r"\d{14} \+0330", node.get("stop", "")):
+            raise RuntimeError(f"Programme stop is not expressed in Iran time for {channel_id}")
         by_channel.setdefault(channel_id, []).append((start_ts, end_ts))
     for channel_id, intervals in by_channel.items():
         intervals.sort()
