@@ -227,6 +227,8 @@ def main():
             tv.append(node)
             emitted += 1
         print(f"WARNING: Keeping {len(rows)} previous MBC Persia programmes: {exc}")
+    force_empty_channels = set()
+
     for channel_id, items in epg.items():
         if "voa" in str(channel_id).casefold():
             continue
@@ -277,6 +279,17 @@ def main():
                 continue
 
         channel_programmes = normalize_rows(channel_programmes)
+
+        # Persiana Medical currently returns only a tiny, stale-looking
+        # fragment although its published schedule has no programmes.
+        # Treat fewer than five entries as an empty feed, not as real EPG.
+        # This lets the channel become active automatically when a full
+        # schedule is published again.
+        if str(channel_id).casefold() == "medical" and len(channel_programmes) < 5:
+            force_empty_channels.add(str(channel_id))
+            channel_programmes = []
+            print("Medical EPG suppressed: source returned fewer than 5 programmes")
+
         for start_ts, end_ts, programme in channel_programmes:
             tv.append(programme)
             all_starts.append(start_ts)
@@ -354,6 +367,8 @@ def main():
     if previous_root is not None:
         for node in previous_root.findall("programme"):
             channel_id = node.get("channel")
+            if channel_id in force_empty_channels:
+                continue
             try:
                 start_ts = parse_xmltv_timestamp(node.get("start"))
                 end_ts = parse_xmltv_timestamp(node.get("stop"))
