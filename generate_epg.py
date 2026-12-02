@@ -64,8 +64,7 @@ def main():
         if logo and str(logo).startswith("http"):
             ET.SubElement(node, "icon", {"src": str(logo)})
 
-    # Iran International: import the upstream XMLTV feed generated from its official schedule.
-    # The upstream channel ID is already the tvg-id used by our TV.m3u playlist.
+    # Iran International uses the same tvg-id in our playlist and the upstream XMLTV feed.
     iranintl_id = "iranintl.iitv"
     if iranintl_id not in known:
         iranintl = ET.SubElement(tv, "channel", {"id": iranintl_id})
@@ -75,6 +74,16 @@ def main():
         ET.SubElement(iranintl, "url").text = "https://www.iranintl.com/live"
         known.add(iranintl_id)
 
+    # MBC Persia is present in the playlist, but the upstream XML feed has no real schedule for it.
+    # Add its channel identity so IPTV clients can match the playlist entry; it will receive
+    # the standard invisible placeholder because no programme data is available.
+    mbc_id = "MBC.Persia.ir"
+    if mbc_id not in known:
+        mbc = ET.SubElement(tv, "channel", {"id": mbc_id})
+        add_text(mbc, "display-name", "MBC Persia", "en")
+        add_text(mbc, "display-name", "ام‌بی‌سی پرشیا", "fa")
+        known.add(mbc_id)
+
     emitted = 0
     placeholders = 0
     populated_channels = set()
@@ -82,6 +91,7 @@ def main():
     all_ends = []
     programmes_by_channel = {}
 
+    # Import the official Iran International schedule from its automatically refreshed XMLTV feed.
     iranintl_source_url = "https://raw.githubusercontent.com/SandObserver/live-tv-guide/main/output/iranintl.xml"
     try:
         iranintl_response = requests.get(iranintl_source_url, headers={"User-Agent": "Mozilla/5.0"}, timeout=45)
@@ -89,7 +99,7 @@ def main():
         iranintl_root = ET.fromstring(iranintl_response.content)
         iranintl_rows = []
         for source_programme in iranintl_root.findall("programme"):
-            if source_programme.get("channel") != "iranintl.iitv":
+            if source_programme.get("channel") != iranintl_id:
                 continue
             cloned = ET.fromstring(ET.tostring(source_programme, encoding="utf-8"))
             cloned.set("channel", iranintl_id)
@@ -112,25 +122,7 @@ def main():
         populated_channels.add(iranintl_id)
         print(f"Imported {len(iranintl_rows)} Iran International programmes from {iranintl_source_url}")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        # Keep the rest of the EPG usable if this independent source is temporarily unavailable.
         print(f"WARNING: Could not import Iran International schedule: {exc}")
-
-    # MBC Persia is present in the playlist, but the upstream XML feed has no real schedule for it.
-    # Add its channel identity so IPTV clients can match the playlist entry; it will receive
-    # the standard invisible placeholder because no programme data is available.
-    mbc_id = "MBC.Persia.ir"
-    if mbc_id not in known:
-        mbc = ET.SubElement(tv, "channel", {"id": mbc_id})
-        add_text(mbc, "display-name", "MBC Persia", "en")
-        add_text(mbc, "display-name", "ام‌بی‌سی پرشیا", "fa")
-        known.add(mbc_id)
-
-    emitted = 0
-    placeholders = 0
-    populated_channels = set()
-    all_starts = []
-    all_ends = []
-    programmes_by_channel = {}
 
     # Import the real MBC Persia schedule from the Shahid/Persiana XMLTV source.
     # The source identifies this channel as shahid-418308; remap it to the
