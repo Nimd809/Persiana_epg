@@ -65,6 +65,9 @@ def main():
 
     emitted = 0
     placeholders = 0
+    populated_channels = set()
+    all_starts = []
+    all_ends = []
     for channel_id, items in epg.items():
         if not isinstance(items, list):
             continue
@@ -103,6 +106,9 @@ def main():
                 if poster and str(poster).startswith("http"):
                     ET.SubElement(programme, "icon", {"src": str(poster)})
                 channel_programmes.append((start, end, programme))
+                populated_channels.add(str(channel_id))
+                all_starts.append(start)
+                all_ends.append(end)
                 emitted += 1
             except (TypeError, ValueError, OverflowError):
                 continue
@@ -128,9 +134,25 @@ def main():
 
     if emitted < 1:
         raise RuntimeError("No valid programmes could be converted")
+
+    # Channels listed by Persiana but having no schedule entries at all still
+    # receive one invisible block spanning the same overall schedule window.
+    schedule_start = min(all_starts)
+    schedule_end = max(all_ends)
+    for channel_id in sorted(known - populated_channels):
+        filler = ET.Element("programme", {
+            "start": xmltv_time(schedule_start),
+            "stop": xmltv_time(schedule_end),
+            "channel": str(channel_id),
+        })
+        title = ET.SubElement(filler, "title")
+        title.set("{http://www.w3.org/XML/1998/namespace}lang", "fa")
+        title.text = PLACEHOLDER_TITLE
+        tv.append(filler)
+        placeholders += 1
     ET.indent(tv, space="  ")
     ET.ElementTree(tv).write(OUT, encoding="utf-8", xml_declaration=True)
-    print(f"Generated {OUT}: {len(known)} channels, {emitted} programmes; API date={data.get('date')}, builtAt={data.get('builtAt')}")
+    print(f"Generated {OUT}: {len(known)} channels, {emitted} real programmes, {placeholders} invisible blocks (including empty channels); API date={data.get('date')}, builtAt={data.get('builtAt')}")
 
 if __name__ == "__main__":
     main()
