@@ -220,8 +220,6 @@ def main():
             tv.append(node)
             emitted += 1
         print(f"WARNING: Keeping {len(rows)} previous MBC Persia programmes: {exc}")
-    force_empty_channels = set()
-
     for channel_id, items in epg.items():
         if "voa" in str(channel_id).casefold():
             continue
@@ -269,17 +267,6 @@ def main():
                 continue
 
         channel_programmes = normalize_rows(channel_programmes)
-
-        # Persiana Medical currently returns only a tiny, stale-looking
-        # fragment although its published schedule has no programmes.
-        # Treat fewer than five entries as an empty feed, not as real EPG.
-        # This lets the channel become active automatically when a full
-        # schedule is published again.
-        if str(channel_id).casefold() == "medical" and len(channel_programmes) < 5:
-            force_empty_channels.add(str(channel_id))
-            channel_programmes = []
-            print("Medical EPG suppressed: source returned fewer than 5 programmes")
-
         for start_ts, end_ts, programme in channel_programmes:
             tv.append(programme)
             all_starts.append(start_ts)
@@ -290,123 +277,29 @@ def main():
     if emitted < 1:
         raise RuntimeError("No valid programmes could be converted")
 
-    # Smart schedule merge:
-    # Completed programmes remain as history; current/future entries refresh from
-    # fresh channel feeds. If a feed has no usable entries, keep that channel's
-    # previous schedule as a fallback. Fresh data replaces outdated in-progress rows.
-    previous_root = None
-    if OUT.exists():
-        try:
-            previous_root = ET.parse(OUT).getroot()
-        except (ET.ParseError, OSError):
-            previous_root = None
-
-    current_channels = list(tv.findall("channel"))
-    current_programmes = list(tv.findall("programme"))
-    merged = ET.Element("tv", dict(tv.attrib))
-
-    seen_channels = set()
-    if previous_root is not None:
-        for node in previous_root.findall("channel"):
-            cid = node.get("id")
-            if cid and cid not in seen_channels:
-                merged.append(ET.fromstring(ET.tostring(node, encoding="utf-8")))
-                seen_channels.add(cid)
-    for node in current_channels:
-        cid = node.get("id")
-        if cid and cid not in seen_channels:
-            merged.append(node)
-            seen_channels.add(cid)
-
-    now_ts = int(datetime.now(timezone.utc).timestamp())
-    incoming = []
-    for node in current_programmes:
-        try:
-            start_ts = parse_xmltv_timestamp(node.get("start"))
-            end_ts = parse_xmltv_timestamp(node.get("stop"))
-        except ValueError:
-            continue
-        if end_ts <= start_ts or end_ts <= now_ts:
-            continue
-        incoming.append((start_ts, end_ts, node))
-    incoming.sort(key=lambda row: (row[0], row[2].get("channel", "")))
-
-    # Refresh a channel only if its source supplied usable, non-expired rows.
-    fresh_channels = {node.get("channel") for _, _, node in incoming}
-    accepted = {}
-    seen_programmes = set()
-    retained_history = 0
-    retained_fallback = 0
-
-    if previous_root is not None:
-        for node in previous_root.findall("programme"):
-            channel_id = node.get("channel")
-            if channel_id in force_empty_channels:
-                continue
-            try:
-                start_ts = parse_xmltv_timestamp(node.get("start"))
-                end_ts = parse_xmltv_timestamp(node.get("stop"))
-            except ValueError:
-                continue
-            if end_ts <= start_ts:
-                continue
-            key = (channel_id, start_ts)
-            if key in seen_programmes:
-                continue
-
-            if end_ts <= now_ts:
-                keep = True
-                retained_history += 1
-            elif start_ts <= now_ts < end_ts:
-                # A fresh overlapping row supersedes an outdated current row.
-                replaced = any(
-                    new_node.get("channel") == channel_id
-                    and new_start < end_ts
-                    and new_end > start_ts
-                    for new_start, new_end, new_node in incoming
-                )
-                keep = not replaced
-                if keep:
-                    retained_fallback += 1
-            else:
-                # Future schedule is refreshed per channel, not globally.
-                keep = channel_id not in fresh_channels
-                if keep:
-                    retained_fallback += 1
-
-            if not keep:
-                continue
-            merged.append(ET.fromstring(ET.tostring(node, encoding="utf-8")))
-            seen_programmes.add(key)
-            accepted.setdefault(channel_id, []).append((start_ts, end_ts))
-
-    appended = 0
-    for start_ts, end_ts, node in incoming:
-        channel_id = node.get("channel")
-        key = (channel_id, start_ts)
-        if key in seen_programmes:
-            continue
-        intervals = accepted.get(channel_id, [])
-        if any(start_ts < old_end and end_ts > old_start for old_start, old_end in intervals):
-            continue
-        merged.append(node)
-        seen_programmes.add(key)
-        accepted.setdefault(channel_id, []).append((start_ts, end_ts))
-        appended += 1
-
-
-    tv = merged
     channel_ids = {node.get("id") for node in tv.findall("channel")}
+    by_channel = {}
     for node in tv.findall("programme"):
-        if node.get("channel") not in channel_ids:
-            raise RuntimeError(f"Programme references unknown channel: {node.get('channel')}")
-    emitted = len(tv.findall("programme"))
-    print(
-        f"Smart merge: retained {retained_history} completed history entries and "
-        f"{retained_fallback} fallback entries; appended {appended} fresh current/future "
-        f"programmes; total={emitted}"
-    )
+        channel_id = node.get("channel")
+        if channel_id not in channel_ids:
+            raise RuntimeError(f"Programme references unknown channel: {channel_id}")
+        start_ts = parse_xmltv_timestamp(node.get("start"))
+        end_ts = parse_xmltv_timestamp(node.get("stop"))
+        if end_ts <= start_ts:
+            raise RuntimeError(f"Invalid programme interval for {channel_id}")
+        by_channel.setdefault(channel_id, []).append((start_ts, end_ts))
+    for channel_id, intervals in by_channel.items():
+        intervals.sort()
+        for previous, current in zip(intervals, intervals[1:]):
+            if current[0] < previous[1]:
+                raise RuntimeError(f"Overlapping programmes remain for {channel_id}")
 
+    # Keep programme entries chronologically ordered for XMLTV clients.
+    programme_nodes = [node for node in list(tv) if node.tag == "programme"]
+    for node in programme_nodes:
+        tv.remove(node)
+    programme_nodes.sort(key=lambda node: (node.get("start", ""), node.get("channel", ""), node.get("stop", "")))
+    tv.extend(programme_nodes)
     ET.indent(tv, space="  ")
     ET.ElementTree(tv).write(OUT, encoding="utf-8", xml_declaration=True)
     print(f"Generated {OUT}: {len(known)} channels, {emitted} programmes; API date={data.get('date')}, builtAt={data.get('builtAt')}")
