@@ -10,8 +10,6 @@ import requests
 
 API_URL = "https://persianagroup.com/api/v1/home"
 OUT = Path("epg.xml")
-PERSIANA_OFFSET_SECONDS = 3 * 60 * 60 + 30 * 60
-PERSIANA_OFFSET_MARKER = "+0330"
 
 def xmltv_time(value):
     return datetime.fromtimestamp(int(value), tz=timezone.utc).strftime("%Y%m%d%H%M%S +0000")
@@ -138,7 +136,6 @@ def main():
     tv = ET.Element("tv", {
         "generator-info-name": "Persiana EPG automatic generator",
         "generator-info-url": "https://persianagroup.com/schedule.html",
-        "persiana-time-offset": PERSIANA_OFFSET_MARKER,
     })
 
     known = set()
@@ -159,10 +156,6 @@ def main():
         logo = channel.get("logo")
         if logo and str(logo).startswith("http"):
             ET.SubElement(node, "icon", {"src": str(logo)})
-
-    # These IDs come directly from Persiana's API. Imported XMLTV channels
-    # (Iran International and MBC Persia) deliberately keep their own times.
-    persiana_channel_ids = set(known)
 
     # Additional XMLTV channels: Iran International and MBC Persia.
     extra_channels = [
@@ -245,9 +238,6 @@ def main():
                 end = int(item.get("endsAt"))
                 if end <= start:
                     continue
-                # Shift Persiana's API schedules by Iran's UTC+03:30 offset.
-                start += PERSIANA_OFFSET_SECONDS
-                end += PERSIANA_OFFSET_SECONDS
                 title_fa = item.get("fa") or item.get("en") or "برنامه"
                 title_en = item.get("en")
                 programme = ET.Element("programme", {
@@ -310,22 +300,6 @@ def main():
             previous_root = ET.parse(OUT).getroot()
         except (ET.ParseError, OSError):
             previous_root = None
-
-    # One-time migration of the existing XML: shift old Persiana API entries
-    # too, so the first corrected refresh does not leave duplicate old times.
-    # The marker prevents applying this migration again on later runs.
-    if previous_root is not None and previous_root.get("persiana-time-offset") != PERSIANA_OFFSET_MARKER:
-        for old_node in previous_root.findall("programme"):
-            if old_node.get("channel") not in persiana_channel_ids:
-                continue
-            try:
-                old_start = parse_xmltv_timestamp(old_node.get("start"))
-                old_end = parse_xmltv_timestamp(old_node.get("stop"))
-            except ValueError:
-                continue
-            old_node.set("start", xmltv_time(old_start + PERSIANA_OFFSET_SECONDS))
-            old_node.set("stop", xmltv_time(old_end + PERSIANA_OFFSET_SECONDS))
-        previous_root.set("persiana-time-offset", PERSIANA_OFFSET_MARKER)
 
     current_channels = list(tv.findall("channel"))
     current_programmes = list(tv.findall("programme"))
