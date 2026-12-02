@@ -938,12 +938,6 @@
     <desc>Seeking to give his reckless grandson a lesson, rich patriarch Halis Aga decides to marry him to a girl from his hometown.</desc>
     <icon src="https://shahid.mbc.net/mediaObject/2023/Bedour/ThumpEN_The_Golden_Final_v2/original/ThumpEN_The_Golden_Final_v2.jpg?height=270&amp;width=480&amp;version=1" />
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202150000 +0000" channel="Podcast">
-    <title xml:lang="fa">خطرات هوش مصنوعی اَبَرهوشمند | رومن یامپولسکی</title>
-    <title xml:lang="en">Dangers of Superintelligent AI | Roman Yampolskiy</title>
-    <desc xml:lang="fa">https://www.youtube.com/watch?v=NNr6gPelJ3E</desc>
-    <category xml:lang="fa">تاک‌شو</category>
-  </programme>
   <programme start="20261202120000 +0000" stop="20261202123000 +0000" channel="iranintl.iitv">
     <title lang="fa">سیاست با مراد ویسی</title>
     <desc lang="fa">در این برنامه مراد ویسی نگاهی تحلیلی دارد به تازه‌ترین تحولات سیاسی ایران و جهان</desc>
@@ -951,6 +945,17 @@
     <language lang="fa">فارسی</language>
     <icon src="https://i.iranintl.com/images/rdk9umy0/production/455fba048fbef7ff4dac52a1b7f978be5d350af7-450x253.png" />
     <url>https://www.iranintl.com/fa/program/news-special-with-morad</url>
+  </programme>
+  <programme start="20261202123000 +0000" stop="20261202131500 +0000" channel="iranintl.iitv">
+    <title lang="fa">خبر</title>
+    <category lang="en">News</category>
+    <language lang="fa">فارسی</language>
+  </programme>
+  <programme start="20261202120000 +0000" stop="20261202150000 +0000" channel="Podcast">
+    <title xml:lang="fa">خطرات هوش مصنوعی اَبَرهوشمند | رومن یامپولسکی</title>
+    <title xml:lang="en">Dangers of Superintelligent AI | Roman Yampolskiy</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=NNr6gPelJ3E</desc>
+    <category xml:lang="fa">تاک‌شو</category>
   </programme>
   <programme start="20261202123000 +0000" stop="20261202133000 +0000" channel="MBC.Persia.ir">
     <title>Matbakh Al Madeena Season 1 Episode 27</title>
@@ -967,11 +972,6 @@
       <value>7.2</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/oQbxGmLOqZrFLxLrfeIU4TGaOiU.jpg" />
-  </programme>
-  <programme start="20261202123000 +0000" stop="20261202131500 +0000" channel="iranintl.iitv">
-    <title lang="fa">خبر</title>
-    <category lang="en">News</category>
-    <language lang="fa">فارسی</language>
   </programme>
   <programme start="20261202130000 +0000" stop="20261202132500 +0000" channel="junior">
     <title xml:lang="fa">کماندار نوجوان</title>
