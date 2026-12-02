@@ -72,8 +72,14 @@ def parse_persiana_api_timestamps(item, schedule_date):
     start_ts = int(item["startsAt"])
     end_ts = int(item["endsAt"])
 
-    if start_minute < 0 or end_minute <= start_minute:
+    if start_minute < 0 or end_minute < 0:
         raise ValueError("Invalid API minute range")
+    # The source clock resets its end-minute counter to 00:00 at midnight.
+    # Convert that wrapped value to minutes on the following calendar day.
+    if end_minute <= start_minute:
+        end_minute += 1440
+    if end_minute <= start_minute:
+        raise ValueError("Invalid API programme duration")
 
     expected_start = datetime.combine(day, datetime.min.time()) + timedelta(minutes=start_minute)
     expected_end = datetime.combine(day, datetime.min.time()) + timedelta(minutes=end_minute)

@@ -33,6 +33,22 @@ class PersianaTimeTests(unittest.TestCase):
         }
         self.assertEqual(parse_persiana_api_timestamps(item, "2026-12-02"), (item["startsAt"], item["endsAt"]))
 
+    def test_end_minute_wraps_after_midnight(self):
+        item = {
+            "start": 1380, "end": 40,
+            "startsAt": self.epoch("2026-12-02T23:00:00"),
+            "endsAt": self.epoch("2026-12-03T00:40:00"),
+        }
+        self.assertEqual(parse_persiana_api_timestamps(item, "2026-12-02"), (item["startsAt"], item["endsAt"]))
+
+    def test_zero_end_minute_means_midnight_of_next_day(self):
+        item = {
+            "start": 1380, "end": 0,
+            "startsAt": self.epoch("2026-12-02T23:00:00"),
+            "endsAt": self.epoch("2026-12-03T00:00:00"),
+        }
+        self.assertEqual(parse_persiana_api_timestamps(item, "2026-12-02"), (item["startsAt"], item["endsAt"]))
+
     def test_rejects_mismatched_date_or_clock(self):
         item = {
             "start": 1380, "end": 1480,
