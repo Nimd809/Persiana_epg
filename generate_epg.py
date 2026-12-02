@@ -109,7 +109,12 @@ def import_bbc_persian_schedule(tv, channel_id):
     for offset in range(7):
         schedule_date = today + timedelta(days=offset)
         url = base + schedule_date.isoformat()
-        response = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PersianaEPG/1.0)"}, timeout=45)
+        response = requests.get(url, headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "en-GB,en;q=0.9,fa;q=0.8",
+            "Referer": "https://wspartners.bbc.com/",
+        }, timeout=25)
         response.raise_for_status()
         soup = BeautifulSoup(response.content, "html.parser")
         if offset == 0:
