@@ -57,7 +57,8 @@ def main():
             continue
         known.add(cid)
         node = ET.SubElement(tv, "channel", {"id": cid})
-        add_text(node, "display-name", channel.get("name") or cid, "en")
+        display_name = "Persiana Beats" if cid == "Rap" else (channel.get("name") or cid)
+        add_text(node, "display-name", display_name, "en")
         add_text(node, "display-name", channel.get("nameFa") or channel.get("name") or cid, "fa")
         logo = channel.get("logo")
         if logo and str(logo).startswith("http"):
