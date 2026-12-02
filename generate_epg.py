@@ -9,6 +9,8 @@ import requests
 
 API_URL = "https://persianagroup.com/api/v1/home"
 OUT = Path("epg.xml")
+# Invisible title used for unscheduled gaps; most EPG clients render it as blank.
+PLACEHOLDER_TITLE = "\u200b"
 
 def xmltv_time(value):
     return datetime.fromtimestamp(int(value), tz=timezone.utc).strftime("%Y%m%d%H%M%S +0000")
@@ -62,6 +64,7 @@ def main():
             ET.SubElement(node, "icon", {"src": str(logo)})
 
     emitted = 0
+    placeholders = 0
     for channel_id, items in epg.items():
         if not isinstance(items, list):
             continue
@@ -69,6 +72,7 @@ def main():
             node = ET.SubElement(tv, "channel", {"id": str(channel_id)})
             add_text(node, "display-name", str(channel_id), "en")
             known.add(channel_id)
+        channel_programmes = []
         for item in items:
             try:
                 start = int(item.get("startsAt"))
@@ -98,9 +102,29 @@ def main():
                 poster = item.get("poster")
                 if poster and str(poster).startswith("http"):
                     ET.SubElement(programme, "icon", {"src": str(poster)})
+                channel_programmes.append((start, end, programme))
                 emitted += 1
             except (TypeError, ValueError, OverflowError):
                 continue
+
+        # Add invisible entries only between programmes supplied by the source.
+        # Do not invent schedule coverage before the first or after the last item.
+        channel_programmes.sort(key=lambda row: (row[0], row[1]))
+        for previous, following in zip(channel_programmes, channel_programmes[1:]):
+            gap_start = previous[1]
+            gap_end = following[0]
+            if gap_end <= gap_start:
+                continue
+            filler = ET.Element("programme", {
+                "start": xmltv_time(gap_start),
+                "stop": xmltv_time(gap_end),
+                "channel": str(channel_id),
+            })
+            title = ET.SubElement(filler, "title")
+            title.set("{http://www.w3.org/XML/1998/namespace}lang", "fa")
+            title.text = PLACEHOLDER_TITLE
+            tv.insert(tv.index(following[2]), filler)
+            placeholders += 1
 
     if emitted < 1:
         raise RuntimeError("No valid programmes could be converted")
