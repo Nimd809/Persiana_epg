@@ -136,7 +136,6 @@ def import_bbc_persian_schedule(tv, channel_id):
         raise RuntimeError(f"BBC Persian weekly schedule page unavailable: {last_error}")
 
     text_lines = [normalize_digits(line.strip()) for line in soup.get_text("\n", strip=True).splitlines() if line.strip()]
-    print("BBC timetable text sample:", repr(text_lines[:100]))
     programme_names = {
         "آپارات": "آپارات",
         "تماشا": "تماشا",
@@ -149,7 +148,7 @@ def import_bbc_persian_schedule(tv, channel_id):
         "دوشنبه": 0, "سه‌شنبه": 1, "سه شنبه": 1, "چهارشنبه": 2,
         "پنجشنبه": 3, "جمعه": 4, "شنبه": 5, "یکشنبه": 6,
     }
-    time_re = re.compile(r"(?<!\\d)(\\d{1,2}):(\\d{2})(?!\\d)")
+    time_re = re.compile(r"(?<!\d)(\d{1,2}):(\d{2})(?!\d)")
     schedule = []
     current_program = None
     for line in text_lines:
