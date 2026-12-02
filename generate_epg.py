@@ -106,127 +106,6 @@ def import_voa_schedule(tv, channel_id):
 
 
 
-def import_bbc_persian_schedule(tv, channel_id):
-    # BBC Persian publishes a weekly non-news programme timetable in Tehran time.
-    # Prefer the BBC page; use a read-only mirror only if the BBC blocks the runner.
-    urls = [
-        "https://www.bbc.com/persian/articles/c5yvr1q2ejno",
-        "https://bbcinsight.pages.dev/persian/articles/c5yvr1q2ejno",
-    ]
-    soup = None
-    source_url = None
-    last_error = None
-    for url in urls:
-        try:
-            response = requests.get(url, headers={
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
-                "Accept-Language": "fa-IR,fa;q=0.9,en;q=0.8",
-            }, timeout=30)
-            response.raise_for_status()
-            candidate = BeautifulSoup(response.content, "html.parser")
-            page_text = candidate.get_text(" ", strip=True)
-            if "آپارات" not in page_text or "تماشا" not in page_text or "کلیک" not in page_text:
-                raise RuntimeError("BBC Persian weekly schedule headings were not found")
-            soup = candidate
-            source_url = url
-            break
-        except Exception as exc:
-            last_error = exc
-    if soup is None:
-        raise RuntimeError(f"BBC Persian weekly schedule page unavailable: {last_error}")
-
-    text_lines = [normalize_digits(line.strip()) for line in soup.get_text("\n", strip=True).splitlines() if line.strip()]
-    programme_names = {
-        "آپارات": "آپارات",
-        "تماشا": "تماشا",
-        "کلیک": "کلیک",
-        "موسیقی": "موسیقی",
-        "۳۷ درجه": "۳۷ درجه",
-        "37 درجه": "۳۷ درجه",
-    }
-    weekday_map = {
-        "دوشنبه": 0, "سه‌شنبه": 1, "سه شنبه": 1, "چهارشنبه": 2,
-        "پنجشنبه": 3, "جمعه": 4, "شنبه": 5, "یکشنبه": 6,
-    }
-    time_re = re.compile(r"(?<!\d)(\d{1,2}):(\d{2})(?!\d)")
-    schedule = []
-    current_program = None
-    for line in text_lines:
-        heading = line.strip()
-        if heading in programme_names:
-            current_program = programme_names[heading]
-            continue
-        if current_program is None or "باز پخش" in line or "مشاهده برنامه" in line:
-            continue
-        times = [(int(h), int(m)) for h, m in time_re.findall(line)]
-        if not times:
-            continue
-        if "اولین چهارشنبه هر ماه" in line:
-            schedule.append((current_program, "monthly_first_wednesday", times))
-            continue
-        day_name = next((name for name in sorted(weekday_map, key=len, reverse=True) if line.startswith(name)), None)
-        if day_name:
-            schedule.append((current_program, weekday_map[day_name], times))
-
-    if len(schedule) < 10:
-        raise RuntimeError(f"Only {len(schedule)} BBC Persian weekly schedule rules parsed")
-
-    tehran = ZoneInfo("Asia/Tehran")
-    today = datetime.now(tehran).date()
-    rows = []
-    for offset in range(8):
-        day = today + timedelta(days=offset)
-        for title, day_rule, times in schedule:
-            if day_rule == "monthly_first_wednesday":
-                if day.weekday() != 2 or day.day > 7:
-                    continue
-                # The published line lists two transmission times, not one four-hour duration.
-                for start_h, start_m in times:
-                    start_dt = datetime.combine(day, datetime.min.time(), tzinfo=tehran).replace(hour=start_h, minute=start_m)
-                    end_dt = start_dt + timedelta(minutes=60)
-                    node = append_external_programme(tv, channel_id, start_dt, end_dt, title)
-                    if node is not None:
-                        rows.append((int(start_dt.timestamp()), int(end_dt.timestamp()), node))
-                continue
-            if day.weekday() != day_rule:
-                continue
-            for hour, minute in times:
-                try:
-                    start_dt = datetime.combine(day, datetime.min.time(), tzinfo=tehran).replace(hour=hour, minute=minute)
-                except ValueError:
-                    continue
-                # The BBC article publishes start times, not durations. Use conservative
-                # EPG slot lengths: 60 min for feature strands, 30 min for short magazine shows.
-                duration = 60 if title == "۳۷ درجه" else 30
-                end_dt = start_dt + timedelta(minutes=duration)
-                node = append_external_programme(tv, channel_id, start_dt, end_dt, title)
-                if node is not None:
-                    rows.append((int(start_dt.timestamp()), int(end_dt.timestamp()), node))
-
-    unique = {}
-    for row in rows:
-        unique[(row[0], row[1], row[2].findtext("title") or "")] = row
-    rows = sorted(unique.values(), key=lambda row: (row[0], row[1]))
-    # The BBC page publishes start times but not durations. Keep slots conservative and
-    # resolve conflicts by trimming the earlier estimated slot; drop it if less than 15m remains.
-    conflict_free = []
-    for index, row in enumerate(rows):
-        start_ts, end_ts, node = row
-        if index + 1 < len(rows) and end_ts > rows[index + 1][0]:
-            next_start = rows[index + 1][0]
-            if next_start - start_ts < 15 * 60:
-                print(f"WARNING: Skipping overlapping short BBC Persian slot: {node.findtext('title')} at {start_ts}")
-                tv.remove(node)
-                continue
-            end_ts = next_start
-            node.set("stop", datetime.fromtimestamp(end_ts, timezone.utc).strftime("%Y%m%d%H%M%S +0000"))
-        conflict_free.append((start_ts, end_ts, node))
-    rows = conflict_free
-    if len(rows) < 5:
-        raise RuntimeError(f"Only {len(rows)} BBC Persian programme slots generated for the next 8 days")
-    print(f"Imported {len(rows)} BBC Persian non-news programme slots from {source_url}; schedule times are Tehran local time")
-    return rows
-
 
 def main():
     response = requests.get(API_URL, headers={
@@ -288,16 +167,13 @@ def main():
         known.add(mbc_id)
 
 
-    # Match the playlist IDs exactly; BBC here is BBC Persian, not BBC News English.
-    for channel_id, english_name, persian_name in [
-        ("VOAFarsi.us", "VOA Persian", "صدای آمریکا فارسی"),
-        ("BBCPersian.uk", "BBC Persian", "بی‌بی‌سی فارسی"),
-    ]:
-        if channel_id not in known:
-            channel_node = ET.SubElement(tv, "channel", {"id": channel_id})
-            add_text(channel_node, "display-name", english_name, "en")
-            add_text(channel_node, "display-name", persian_name, "fa")
-            known.add(channel_id)
+    # Match the VOA playlist ID exactly.
+    channel_id = "VOAFarsi.us"
+    if channel_id not in known:
+        channel_node = ET.SubElement(tv, "channel", {"id": channel_id})
+        add_text(channel_node, "display-name", "VOA Persian", "en")
+        add_text(channel_node, "display-name", "صدای آمریکا فارسی", "fa")
+        known.add(channel_id)
 
     emitted = 0
     placeholders = 0
@@ -387,16 +263,6 @@ def main():
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
         print(f"WARNING: Could not import VOA Persian schedule: {exc}")
 
-    # Import BBC Persian from the structured BBC iPlayer TV guide when available.
-    try:
-        bbc_rows = import_bbc_persian_schedule(tv, "BBCPersian.uk")
-        programmes_by_channel["BBCPersian.uk"] = bbc_rows
-        populated_channels.add("BBCPersian.uk")
-        all_starts.extend(row[0] for row in bbc_rows)
-        all_ends.extend(row[1] for row in bbc_rows)
-        emitted += len(bbc_rows)
-    except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        print(f"WARNING: Could not import BBC Persian schedule: {exc}")
 
     for channel_id, items in epg.items():
         if not isinstance(items, list):
