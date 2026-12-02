@@ -1462,9 +1462,6 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/7aqx7T9FNu1HPCyb0CBjJtjshoU.jpg" />
   </programme>
-  <programme start="20261202200000 +0000" stop="20261202203000 +0000" channel="BBCPersian.uk">
-    <title xml:lang="fa">آپارات</title>
-  </programme>
   <programme start="20261202200000 +0000" stop="20261202202100 +0000" channel="junior">
     <title xml:lang="fa">لاک‌پشت‌های نینجای جهش‌یافته نوجوان</title>
     <title xml:lang="en">Teenage Mutant Ninja Turtles</title>
