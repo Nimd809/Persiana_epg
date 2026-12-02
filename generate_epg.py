@@ -9,8 +9,6 @@ import requests
 
 API_URL = "https://persianagroup.com/api/v1/home"
 OUT = Path("epg.xml")
-# Invisible title used for unscheduled gaps; most EPG clients render it as blank.
-PLACEHOLDER_TITLE = "\u200b"
 
 def xmltv_time(value):
     return datetime.fromtimestamp(int(value), tz=timezone.utc).strftime("%Y%m%d%H%M%S +0000")
@@ -18,7 +16,8 @@ def xmltv_time(value):
 def add_text(parent, tag, value, lang="fa"):
     if value is None:
         return
-    value = str(value).strip()
+    # Remove the invisible zero-width placeholder character from all EPG text.
+    value = str(value).replace("\u200b", "").strip()
     if not value:
         return
     node = ET.SubElement(parent, tag)
@@ -79,7 +78,12 @@ def main():
 
     known = set()
     for channel in channels:
-        cid = str(channel.get("id") or "").strip()
+        cid = str(channel.get("id") or "").replace("\u200b", "").strip()
+        channel_name = str(channel.get("name") or "")
+        channel_name_fa = str(channel.get("nameFa") or "")
+        # VOA is intentionally excluded from this EPG.
+        if "voa" in (cid + " " + channel_name + " " + channel_name_fa).casefold():
+            continue
         if not cid or cid in known:
             continue
         known.add(cid)
@@ -139,6 +143,8 @@ def main():
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
         print(f"WARNING: Could not import MBC Persia schedule: {exc}")
     for channel_id, items in epg.items():
+        if "voa" in str(channel_id).casefold():
+            continue
         if not isinstance(items, list):
             continue
         if channel_id not in known:
