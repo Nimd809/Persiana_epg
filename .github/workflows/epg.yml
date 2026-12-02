@@ -49,3 +49,5 @@ jobs:
           name: persiana-epg-xml
           path: epg.xml
           retention-days: 7
+
+# Rebuild EPG after the canonical timestamp conversion update.
