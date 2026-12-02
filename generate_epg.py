@@ -121,29 +121,15 @@ def main():
     if emitted < 1:
         raise RuntimeError("No valid programmes could be converted")
 
-    # Fill every uncovered interval for every known channel, including
-    # leading, internal, and trailing gaps within the source schedule window.
+    # Fill only gaps between scheduled programmes. For channels with no
+    # programmes at all, add one invisible block over the schedule window.
     schedule_start = min(all_starts)
     schedule_end = max(all_ends)
     for channel_id in sorted(known):
         rows = sorted(programmes_by_channel.get(channel_id, []), key=lambda row: (row[0], row[1]))
-        cursor = schedule_start
-        for start, end, _programme in rows:
-            if start > cursor:
-                filler = ET.Element("programme", {
-                    "start": xmltv_time(cursor),
-                    "stop": xmltv_time(start),
-                    "channel": str(channel_id),
-                })
-                title = ET.SubElement(filler, "title")
-                title.set("{http://www.w3.org/XML/1998/namespace}lang", "fa")
-                title.text = PLACEHOLDER_TITLE
-                tv.append(filler)
-                placeholders += 1
-            cursor = max(cursor, end)
-        if cursor < schedule_end:
+        if not rows:
             filler = ET.Element("programme", {
-                "start": xmltv_time(cursor),
+                "start": xmltv_time(schedule_start),
                 "stop": xmltv_time(schedule_end),
                 "channel": str(channel_id),
             })
@@ -152,6 +138,21 @@ def main():
             title.text = PLACEHOLDER_TITLE
             tv.append(filler)
             placeholders += 1
+            continue
+        for previous, current in zip(rows, rows[1:]):
+            gap_start = previous[1]
+            gap_end = current[0]
+            if gap_end > gap_start:
+                filler = ET.Element("programme", {
+                    "start": xmltv_time(gap_start),
+                    "stop": xmltv_time(gap_end),
+                    "channel": str(channel_id),
+                })
+                title = ET.SubElement(filler, "title")
+                title.set("{http://www.w3.org/XML/1998/namespace}lang", "fa")
+                title.text = PLACEHOLDER_TITLE
+                tv.append(filler)
+                placeholders += 1
 
     # Keep programme entries chronologically ordered for XMLTV clients.
     programme_nodes = [node for node in list(tv) if node.tag == "programme"]
