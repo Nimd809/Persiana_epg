@@ -3,13 +3,15 @@ import os
 import sys
 import re
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import requests
 
 API_URL = "https://persianagroup.com/api/v1/home"
 OUT = Path("epg.xml")
+SOURCE_TZ = ZoneInfo("Europe/London")
 
 def xmltv_time(value):
     return datetime.fromtimestamp(int(value), tz=timezone.utc).strftime("%Y%m%d%H%M%S +0000")
@@ -28,6 +30,7 @@ def parse_xmltv_timestamp(value):
 
 
 def normalize_rows(rows):
+    """Sort programmes, remove exact duplicates, and resolve overlaps deterministically."""
     ordered = sorted(rows, key=lambda row: (row[0], row[1]))
     clean, seen = [], set()
     for start_ts, end_ts, node in ordered:
@@ -38,21 +41,53 @@ def normalize_rows(rows):
         if signature in seen:
             continue
         seen.add(signature)
+
         if clean and start_ts == clean[-1][0]:
-            if end_ts > clean[-1][1]:
-                clean.pop()
-            else:
+            # For two entries starting together, retain the longer one.
+            if end_ts <= clean[-1][1]:
                 continue
+            clean.pop()
         elif clean and start_ts < clean[-1][1]:
+            # The later-starting entry takes precedence; shorten the prior entry.
             prev_start, _, prev_node = clean[-1]
             if start_ts <= prev_start:
                 continue
             prev_node.set("stop", xmltv_time(start_ts))
             clean[-1] = (prev_start, start_ts, prev_node)
+
         node.set("start", xmltv_time(start_ts))
         node.set("stop", xmltv_time(end_ts))
         clean.append((start_ts, end_ts, node))
     return clean
+
+
+def parse_persiana_api_timestamps(item, schedule_date):
+    """
+    Validate the API's Unix timestamps against its London-local date and
+    minute-of-day fields. Unix timestamps remain the canonical instants.
+    """
+    day = datetime.strptime(str(schedule_date), "%Y-%m-%d").date()
+    start_minute = int(item["start"])
+    end_minute = int(item["end"])
+    start_ts = int(item["startsAt"])
+    end_ts = int(item["endsAt"])
+
+    if start_minute < 0 or end_minute <= start_minute:
+        raise ValueError("Invalid API minute range")
+
+    expected_start = datetime.combine(day, datetime.min.time()) + timedelta(minutes=start_minute)
+    expected_end = datetime.combine(day, datetime.min.time()) + timedelta(minutes=end_minute)
+    actual_start = datetime.fromtimestamp(start_ts, SOURCE_TZ).replace(tzinfo=None)
+    actual_end = datetime.fromtimestamp(end_ts, SOURCE_TZ).replace(tzinfo=None)
+
+    if actual_start != expected_start or actual_end != expected_end:
+        raise ValueError(
+            "API date/minute fields do not match Unix timestamps "
+            f"(expected {expected_start}–{expected_end}, got {actual_start}–{actual_end})"
+        )
+    if end_ts <= start_ts:
+        raise ValueError("API programme ends before it starts")
+    return start_ts, end_ts
 
 
 def load_previous_channel_rows(channel_id, now_ts=None):
@@ -131,6 +166,9 @@ def main():
         raise RuntimeError("Persiana API response has no EPG dictionary")
     if data.get("stale") is True:
         raise RuntimeError("Persiana API marks this schedule as stale; keeping previous epg.xml")
+    schedule_date = data.get("date")
+    # Fail closed if the source date is missing or malformed.
+    datetime.strptime(str(schedule_date), "%Y-%m-%d")
 
     channels = data.get("channels") or []
     epg = data["epg"]
@@ -178,6 +216,8 @@ def main():
             known.add(cid)
 
     emitted = 0
+    rejected_api_items = 0
+    accepted_api_items = 0
     populated_channels = set()
     all_starts = []
     all_ends = []
@@ -196,15 +236,9 @@ def main():
             emitted += 1
         print(f"Imported {len(rows)} Iran International programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        rows = load_previous_channel_rows("iranintl.iitv", now_ts=now_ts)
-        if not rows:
-            raise RuntimeError(f"Iran International schedule failed and no valid previous data exists: {exc}") from exc
-        programmes_by_channel["iranintl.iitv"] = rows
-        populated_channels.add("iranintl.iitv")
-        for start_ts, end_ts, node in rows:
-            tv.append(node)
-            emitted += 1
-        print(f"WARNING: Keeping {len(rows)} previous Iran International programmes: {exc}")
+        # Never replay yesterday's last-known schedule when the live feed fails.
+        programmes_by_channel["iranintl.iitv"] = []
+        print(f"WARNING: Iran International left empty; live schedule unavailable: {exc}")
 
     # MBC Persia: remap the upstream Shahid channel ID to our playlist tvg-id.
     mbc_url = "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/persiana.xml"
@@ -219,15 +253,9 @@ def main():
             emitted += 1
         print(f"Imported {len(rows)} MBC Persia programmes")
     except (requests.RequestException, ET.ParseError, TypeError, ValueError, RuntimeError) as exc:
-        rows = load_previous_channel_rows("MBC.Persia.ir", now_ts=now_ts)
-        if not rows:
-            raise RuntimeError(f"MBC Persia schedule failed and no valid previous data exists: {exc}") from exc
-        programmes_by_channel["MBC.Persia.ir"] = rows
-        populated_channels.add("MBC.Persia.ir")
-        for start_ts, end_ts, node in rows:
-            tv.append(node)
-            emitted += 1
-        print(f"WARNING: Keeping {len(rows)} previous MBC Persia programmes: {exc}")
+        # An empty guide is safer than showing stale programmes from a previous date.
+        programmes_by_channel["MBC.Persia.ir"] = []
+        print(f"WARNING: MBC Persia left empty; live schedule unavailable: {exc}")
     for channel_id, items in epg.items():
         if "voa" in str(channel_id).casefold():
             continue
@@ -240,10 +268,11 @@ def main():
         channel_programmes = []
         for item in items:
             try:
-                start = int(item.get("startsAt"))
-                end = int(item.get("endsAt"))
-                # Compare full Unix timestamps, not clock time alone; discard expired entries.
-                if end <= start or end <= now_ts:
+                # Validate full instants against the source's London-local date and clock.
+                start, end = parse_persiana_api_timestamps(item, schedule_date)
+                accepted_api_items += 1
+                # Discard only programmes whose complete end instant has passed.
+                if end <= now_ts:
                     continue
                 title_fa = item.get("fa") or item.get("en") or "برنامه"
                 title_en = item.get("en")
@@ -272,7 +301,8 @@ def main():
                 populated_channels.add(str(channel_id))
                 all_starts.append(start)
                 all_ends.append(end)
-            except (TypeError, ValueError, OverflowError):
+            except (KeyError, TypeError, ValueError, OverflowError):
+                rejected_api_items += 1
                 continue
 
         channel_programmes = normalize_rows(channel_programmes)
@@ -283,6 +313,10 @@ def main():
             emitted += 1
         programmes_by_channel[str(channel_id)] = channel_programmes
 
+    if accepted_api_items == 0 and total > 0:
+        raise RuntimeError("All Persiana API programmes failed date/time validation; refusing to publish")
+    if total and rejected_api_items / total > 0.20:
+        raise RuntimeError(f"Too many Persiana API date/time mismatches ({rejected_api_items}/{total}); refusing to publish")
     if emitted < 1:
         raise RuntimeError("No valid programmes could be converted")
 
@@ -311,7 +345,7 @@ def main():
     tv.extend(programme_nodes)
     ET.indent(tv, space="  ")
     ET.ElementTree(tv).write(OUT, encoding="utf-8", xml_declaration=True)
-    print(f"Generated {OUT}: {len(known)} channels, {emitted} programmes; API date={data.get('date')}, builtAt={data.get('builtAt')}")
+    print(f"Generated {OUT}: {len(known)} channels, {emitted} programmes; API date={schedule_date}, accepted API items={accepted_api_items}, rejected={rejected_api_items}, builtAt={data.get('builtAt')}")
 
 if __name__ == "__main__":
     main()
