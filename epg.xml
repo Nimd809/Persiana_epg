@@ -88,160 +88,17 @@
     <display-name xml:lang="en">Voyage</display-name>
     <display-name xml:lang="fa">Voyage</display-name>
   </channel>
-  <programme start="20261202203000 +0000" stop="20261202211700 +0000" channel="China">
-    <title xml:lang="fa">نظارت طولانی</title>
-    <title xml:lang="en">The Long Watch</title>
-    <sub-title xml:lang="fa">قسمت ۳</sub-title>
-    <desc xml:lang="fa">در پرونده‌ای از دوران هزارساله که بر روابط دو سوی تنگه اثر می‌گذارد، نبردی پنهان میان نیروهای خارجی و مأموران چینی جریان دارد. اواخر دهه ۹۰، چون‌شیاو تازه‌کار و مأمور برجسته ما چی با هم توطئه‌ها را خنثی می‌کنند، اما گذر زمان سرنوشت همه را دگرگون می‌کند.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2026</date>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <rating>
-      <value>6.8</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" />
-  </programme>
-  <programme start="20261202211700 +0000" stop="20261202213000 +0000" channel="China">
+  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="China">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202213000 +0000" stop="20261202214300 +0000" channel="China">
-    <title xml:lang="fa">تجدید دیدار در گذر زمان</title>
-    <title xml:lang="en">Reunion Across Time</title>
-    <sub-title xml:lang="fa">قسمت ۵</sub-title>
-    <desc xml:lang="fa">پس از کشتار ۳۰۰ هزار نفر در حمله بای‌چی به یینگ، چو لی برای بازگرداندن زمان می‌جنگد اما کشته می‌شود. او و سونگ زی‌یوان ۴۹ روز به گذشته برمی‌گردند و برای جلوگیری از فاجعه و کشف پیوندشان در زندگی پیشین، ناچارند با هم متحد شوند.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2026</date>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <rating>
-      <value>10</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" />
-  </programme>
-  <programme start="20261202214300 +0000" stop="20261202223000 +0000" channel="China">
+  <programme start="20261202000000 +0000" stop="20261202001500 +0000" channel="Podcast">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202223000 +0000" stop="20261202231600 +0000" channel="China">
-    <title xml:lang="fa">پادشاه کمدی</title>
-    <title xml:lang="en">King of Comedy</title>
-    <sub-title xml:lang="fa">قسمت سیزدهم</sub-title>
-    <desc xml:lang="fa">دختری پرشور از روستا با هم‌پیمانی بی‌میل، در هفت روزِ آخر برای نجات زادگاه ساحلی‌شان از تخریب می‌جنگد؛ میان دردسرهای وایرال، دعوای کپی‌رایت و خرابکاری روستای رقیب، کم‌کم عشق هم میانشان جوانه می‌زند.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2026</date>
-    <episode-num system="onscreen">S01E13</episode-num>
-    <rating>
-      <value>6.5</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/dnzBSFuqgLjP8pyuWEvnQpF322c.jpg" />
-  </programme>
-  <programme start="20261202231600 +0000" stop="20261202233000 +0000" channel="China">
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="Rap">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202233000 +0000" stop="20261203000900 +0000" channel="China">
-    <title xml:lang="fa">ملاقات با شما</title>
-    <title xml:lang="en">Meeting You</title>
-    <sub-title xml:lang="fa">آشنایی با تو</sub-title>
-    <desc xml:lang="fa">عشق غیرمنتظره‌ای میان نابغه‌ای گوشه‌گیر و دختری پرشور و اجتماعی شکل می‌گیرد و مرزهای ارتباط و رفاقت را به چالش می‌کشد.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2020</date>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>7.7</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" />
-  </programme>
-  <programme start="20261202001500 +0000" stop="20261202011500 +0000" channel="Podcast">
-    <title xml:lang="fa">با زندگی در لحظه، عمیق‌تر زندگی کنید | اکهارت تله</title>
-    <title xml:lang="en">Access the Power of Now to Experience Life More Fully | Eckhart Tolle</title>
-    <desc xml:lang="fa">https://www.youtube.com/watch?v=brzkTni-nTQ</desc>
-    <category xml:lang="fa">تاک‌شو</category>
-  </programme>
-  <programme start="20261202011500 +0000" stop="20261202030000 +0000" channel="Podcast">
+  <programme start="20261202000000 +0000" stop="20261202223000 +0000" channel="Voyage">
     <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202030000 +0000" stop="20261202043000 +0000" channel="Podcast">
-    <title xml:lang="fa">اسلاید</title>
-    <desc xml:lang="fa">هر قاب عکس قصه ای دارد ...</desc>
-    <category xml:lang="fa">برنامه تلویزیونی</category>
-    <date xml:lang="en">1405</date>
-    <episode-num system="onscreen">S01E11</episode-num>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57510.20260921-224916.png" />
-  </programme>
-  <programme start="20261202043000 +0000" stop="20261202053000 +0000" channel="Podcast">
-    <title xml:lang="fa">چگونه به فردی قابل‌اعتماد تبدیل شویم؟</title>
-    <title xml:lang="en">How To Become Someone People Rely On</title>
-    <desc xml:lang="fa">https://www.youtube.com/watch?v=Qj6_pvGvSFs</desc>
-    <category xml:lang="fa">تاک‌شو</category>
-  </programme>
-  <programme start="20261202053000 +0000" stop="20261202063000 +0000" channel="Podcast">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202063000 +0000" stop="20261202073000 +0000" channel="Podcast">
-    <title xml:lang="fa">چگونه کسب‌وکار آنلاین خود را راه‌اندازی و توسعه دهیم؟</title>
-    <title xml:lang="en">How To Build and Scale Your Online Business</title>
-    <desc xml:lang="fa">https://www.youtube.com/watch?v=2eGds8kLszE</desc>
-    <category xml:lang="fa">تاک‌شو</category>
-  </programme>
-  <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="Podcast">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202093000 +0000" stop="20261202120000 +0000" channel="Podcast">
-    <title xml:lang="fa">بازگشت جنسن هوانگ، GTA VI و جنجال برند رودِ هیلی بیبر</title>
-    <title xml:lang="en">Jensen Huang Returns, GTA VI &amp; Hailey Bieber’s Rhode Rage</title>
-    <desc xml:lang="fa">https://www.youtube.com/watch?v=1rponSUD1L8</desc>
-    <category xml:lang="fa">تاک‌شو</category>
-  </programme>
-  <programme start="20261202120000 +0000" stop="20261202150000 +0000" channel="Podcast">
-    <title xml:lang="fa">خطرات هوش مصنوعی اَبَرهوشمند | رومن یامپولسکی</title>
-    <title xml:lang="en">Dangers of Superintelligent AI | Roman Yampolskiy</title>
-    <desc xml:lang="fa">https://www.youtube.com/watch?v=NNr6gPelJ3E</desc>
-    <category xml:lang="fa">تاک‌شو</category>
-  </programme>
-  <programme start="20261202150000 +0000" stop="20261202161500 +0000" channel="Podcast">
-    <title xml:lang="fa">پشت پرده گزارش</title>
-    <desc xml:lang="fa">وقتی رسانه جریان ساز میشود</desc>
-    <category xml:lang="fa">برنامه تلویزیونی</category>
-    <date xml:lang="en">1405</date>
-    <episode-num system="onscreen">S01E11</episode-num>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57734.20260922-225210.png" />
-  </programme>
-  <programme start="20261202161500 +0000" stop="20261202183000 +0000" channel="Podcast">
-    <title xml:lang="fa">کاسکید از روی تاریک شهرت به‌عنوان یک دی‌جی می‌گوید</title>
-    <title xml:lang="en">Kaskade Reveals the Dark Side of Being a Famous DJ</title>
-    <desc xml:lang="fa">https://www.youtube.com/watch?v=1xMCGti2Xq8</desc>
-    <category xml:lang="fa">تاک‌شو</category>
-  </programme>
-  <programme start="20261202183000 +0000" stop="20261202213000 +0000" channel="Podcast">
-    <title xml:lang="fa">هوش مصنوعی در پزشکی؛ تحولی در درمان بیماران و کشف داروهای جدید</title>
-    <title xml:lang="en">AI in healthcare: the potential to transform patient care and drug discovery</title>
-    <desc xml:lang="fa">https://www.youtube.com/watch?v=iXVNe9yoIX0</desc>
-    <category xml:lang="fa">تاک‌شو</category>
-  </programme>
-  <programme start="20261202213000 +0000" stop="20261203000000 +0000" channel="Podcast">
-    <title xml:lang="fa">بازگشت جنسن هوانگ، GTA VI و جنجال برند رودِ هیلی بیبر</title>
-    <title xml:lang="en">Jensen Huang Returns, GTA VI &amp; Hailey Bieber’s Rhode Rage</title>
-    <desc xml:lang="fa">https://www.youtube.com/watch?v=1rponSUD1L8</desc>
-    <category xml:lang="fa">تاک‌شو</category>
-  </programme>
-  <programme start="20261202223000 +0000" stop="20261202233000 +0000" channel="Voyage">
-    <title xml:lang="fa">ماجراجویی در طبیعت با بیر گریلز</title>
-    <title xml:lang="en">Running Wild with Bear Grylls</title>
-    <desc xml:lang="fa">بیر گریلز همراه با چهره های مشهور راهی برخی از دورافتاده ترین و خشن ترین نقاط جهان می شود تا در سفرهایی پرخطر با شرایط سخت، مسیرهای دشوار و چالش های بقا روبه رو شوند و توان جسمی و روحی خود را به آزمون بگذارند ...</desc>
-    <category xml:lang="fa">رئالیتی شو</category>
-    <date xml:lang="en">2014</date>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <rating>
-      <value>6.9</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/Au3cmwMLwmlvqe8a611Z0KYZ0Ho.jpg" />
-  </programme>
-  <programme start="20261202233000 +0000" stop="20261202234500 +0000" channel="Voyage">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202234500 +0000" stop="20261203011500 +0000" channel="Voyage">
-    <title xml:lang="fa">فیلیپینِ ناشناخته</title>
-    <title xml:lang="en">UNSEEN PHILIPPINES</title>
-    <desc xml:lang="fa">https://www.youtube.com/watch?v=EyYOJ4EL_EE</desc>
-    <category xml:lang="fa">فیلم مستند</category>
   </programme>
   <programme start="20261202000000 +0000" stop="20261202012100 +0000" channel="cinema">
     <title xml:lang="fa">سقوط آزاد</title>
@@ -253,6 +110,66 @@
       <value>5.5</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/ruUtAsLOTVruXpUeMIJ45Yi5Iny.jpg" />
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202223000 +0000" channel="comedy">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="docs">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202214500 +0000" channel="family">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202163000 +0000" channel="fight">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="folk">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="iranian">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202130000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="korea">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="medical">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="music">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="nostalgia">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202021500 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="reality">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202214500 +0000" channel="series">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="setmix">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="travel">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202203000 +0000" channel="turkey">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202001500 +0000" stop="20261202011500 +0000" channel="Podcast">
+    <title xml:lang="fa">با زندگی در لحظه، عمیق‌تر زندگی کنید | اکهارت تله</title>
+    <title xml:lang="en">Access the Power of Now to Experience Life More Fully | Eckhart Tolle</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=brzkTni-nTQ</desc>
+    <category xml:lang="fa">تاک‌شو</category>
+  </programme>
+  <programme start="20261202011500 +0000" stop="20261202030000 +0000" channel="Podcast">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202012100 +0000" stop="20261202021500 +0000" channel="cinema">
     <title xml:lang="fa">​</title>
@@ -268,8 +185,45 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/mF4kH35jFW3Mxrm35DcK3uM8lOD.jpg" />
   </programme>
+  <programme start="20261202021500 +0000" stop="20261202032000 +0000" channel="plus">
+    <title xml:lang="fa">عشق در منو</title>
+    <title xml:lang="en">Love on the Menu</title>
+    <sub-title xml:lang="fa">دیگر هیچ فداکاری‌ای</sub-title>
+    <desc xml:lang="fa">صاحب خوش‌مشرب یک مغازه غذای جانبی و سرآشپزی با رازی پنهان، در بازار محلی با هم آشنا می‌شوند و دل‌باختگی‌شان آغاز می‌شود، اما رسیدن به عشق برایشان آسان نیست.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2026</date>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <rating>
+      <value>5.6</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/6M34aDRWttbjApzgWqYr43xpJzA.jpg" />
+  </programme>
+  <programme start="20261202030000 +0000" stop="20261202043000 +0000" channel="Podcast">
+    <title xml:lang="fa">اسلاید</title>
+    <desc xml:lang="fa">هر قاب عکس قصه ای دارد ...</desc>
+    <category xml:lang="fa">برنامه تلویزیونی</category>
+    <date xml:lang="en">1405</date>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57510.20260921-224916.png" />
+  </programme>
+  <programme start="20261202032000 +0000" stop="20261202034500 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202034500 +0000" stop="20261202044500 +0000" channel="plus">
+    <title xml:lang="fa">منهای سی</title>
+    <desc xml:lang="fa">سفری به دنیای سینمای کوتاه</desc>
+    <category xml:lang="fa">برنامه تلویزیونی</category>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68609.20261129-225234.jpg" />
+  </programme>
   <programme start="20261202040000 +0000" stop="20261202043000 +0000" channel="cinema">
     <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202043000 +0000" stop="20261202053000 +0000" channel="Podcast">
+    <title xml:lang="fa">چگونه به فردی قابل‌اعتماد تبدیل شویم؟</title>
+    <title xml:lang="en">How To Become Someone People Rely On</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=Qj6_pvGvSFs</desc>
+    <category xml:lang="fa">تاک‌شو</category>
   </programme>
   <programme start="20261202043000 +0000" stop="20261202061500 +0000" channel="cinema">
     <title xml:lang="fa">حصیر</title>
@@ -282,8 +236,49 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg" />
   </programme>
+  <programme start="20261202044500 +0000" stop="20261202050000 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202050000 +0000" stop="20261202060000 +0000" channel="plus">
+    <title xml:lang="fa">بیگانه: زمین</title>
+    <title xml:lang="en">Alien: Earth</title>
+    <sub-title xml:lang="fa">مشاهده</sub-title>
+    <desc xml:lang="fa">با سقوط مرموز سفینهٔ تحقیقاتی USCSS Maginot روی زمین، وندی و گروهی از سربازان پراکنده به کشفی سرنوشت‌ساز می‌رسند و با بزرگ‌ترین تهدید سیاره روبه‌رو می‌شوند.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2025</date>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>7.3</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/yueXS3q8BtoWekcHOATFHicLl3e.jpg" />
+  </programme>
+  <programme start="20261202053000 +0000" stop="20261202063000 +0000" channel="Podcast">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202061500 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202061500 +0000" stop="20261202070000 +0000" channel="cinema">
     <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202061500 +0000" stop="20261202070000 +0000" channel="plus">
+    <title xml:lang="fa">عقرب</title>
+    <title xml:lang="en">Scorpion</title>
+    <sub-title xml:lang="fa">قسمت ۲۶</sub-title>
+    <desc xml:lang="fa">پریهان و دخترانش زندگی آرامی دارند تا اینکه فرادا، دختر مشهورش، با برنا، شوهر برنا رابطه پنهانی دارد و فاجعه‌ای رخ می‌دهد. با آمدن دورو برای مراسم خاکسپاری، رازی قدیمی فاش می‌شود و جنگی تلخ میان مادر و دختر، زندگی همه را به هم می‌ریزد.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2020</date>
+    <episode-num system="onscreen">S01E43</episode-num>
+    <rating>
+      <value>3.8</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/9KWG2wxaN3kUQVoVhyDlGRuLsZ5.jpg" />
+  </programme>
+  <programme start="20261202063000 +0000" stop="20261202073000 +0000" channel="Podcast">
+    <title xml:lang="fa">چگونه کسب‌وکار آنلاین خود را راه‌اندازی و توسعه دهیم؟</title>
+    <title xml:lang="en">How To Build and Scale Your Online Business</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=2eGds8kLszE</desc>
+    <category xml:lang="fa">تاک‌شو</category>
   </programme>
   <programme start="20261202070000 +0000" stop="20261202085300 +0000" channel="cinema">
     <title xml:lang="fa">دیگران</title>
@@ -296,8 +291,31 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/qU9TnSJ5g6xn9upRT8z9az2O1Ee.jpg" />
   </programme>
+  <programme start="20261202070000 +0000" stop="20261202073000 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="Podcast">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="plus">
+    <title xml:lang="fa">فرار از جهنم</title>
+    <title xml:lang="en">Anali</title>
+    <desc xml:lang="fa">داستان در یک شب می‌گذرد؛ جَنسی و کودک ۸ ساله‌اش میان تنش‌های جنگ جهانی سوم و مردان خطرناکی مثل لال چتا، خان‌بهی و رانگا ردی گیر می‌افتند. جَنسی با هوش خود برای نجاتشان می‌جنگد و از این کابوس جان سالم به در می‌برد.</desc>
+    <category xml:lang="fa">فیلم سینمایی</category>
+    <date xml:lang="en">2026</date>
+    <rating>
+      <value>5.5</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/swU1gHR88apVPthor7RVv8AOa1j.jpg" />
+  </programme>
   <programme start="20261202085300 +0000" stop="20261202093000 +0000" channel="cinema">
     <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202093000 +0000" stop="20261202120000 +0000" channel="Podcast">
+    <title xml:lang="fa">بازگشت جنسن هوانگ، GTA VI و جنجال برند رودِ هیلی بیبر</title>
+    <title xml:lang="en">Jensen Huang Returns, GTA VI &amp; Hailey Bieber’s Rhode Rage</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=1rponSUD1L8</desc>
+    <category xml:lang="fa">تاک‌شو</category>
   </programme>
   <programme start="20261202093000 +0000" stop="20261202110800 +0000" channel="cinema">
     <title xml:lang="fa">مرغ دریایی</title>
@@ -309,6 +327,20 @@
       <value>5.8</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/6nVjSIUScmDScEEfnc7i0eSBthc.jpg" />
+  </programme>
+  <programme start="20261202093000 +0000" stop="20261202103000 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202103000 +0000" stop="20261202120000 +0000" channel="plus">
+    <title xml:lang="fa">کارآگاه چن ۲</title>
+    <title xml:lang="en">Detective Chen 2</title>
+    <desc xml:lang="fa">در شانگهای دهه ۱۹۳۰، قهرمانی که به‌اشتباه محکوم شده از مرگ می‌گریزد و توطئه‌ای مرگبار را فاش می‌کند؛ او با دشمنان می‌جنگد و نقشه‌ای خارجی را برملا می‌سازد که کشورش را تهدید می‌کند.</desc>
+    <category xml:lang="fa">فیلم سینمایی</category>
+    <date xml:lang="en">2026</date>
+    <rating>
+      <value>6.2</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/yJjVE6MBMfqy7PE6i9iBqdl4eP2.jpg" />
   </programme>
   <programme start="20261202110800 +0000" stop="20261202114500 +0000" channel="cinema">
     <title xml:lang="fa">​</title>
@@ -327,6 +359,15 @@
   <programme start="20261202115500 +0000" stop="20261202123000 +0000" channel="cinema">
     <title xml:lang="fa">​</title>
   </programme>
+  <programme start="20261202120000 +0000" stop="20261202150000 +0000" channel="Podcast">
+    <title xml:lang="fa">خطرات هوش مصنوعی اَبَرهوشمند | رومن یامپولسکی</title>
+    <title xml:lang="en">Dangers of Superintelligent AI | Roman Yampolskiy</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=NNr6gPelJ3E</desc>
+    <category xml:lang="fa">تاک‌شو</category>
+  </programme>
+  <programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202123000 +0000" stop="20261202144100 +0000" channel="cinema">
     <title xml:lang="fa">سامورایی در زمان</title>
     <title xml:lang="en">A Samurai in Time</title>
@@ -338,156 +379,6 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/oQbxGmLOqZrFLxLrfeIU4TGaOiU.jpg" />
   </programme>
-  <programme start="20261202144100 +0000" stop="20261202153000 +0000" channel="cinema">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202153000 +0000" stop="20261202181700 +0000" channel="cinema">
-    <title xml:lang="fa">عشق ممکن</title>
-    <title xml:lang="en">Possible Love</title>
-    <desc xml:lang="fa">یک کارگر اخراج‌شده و همسرش با یک فیلم‌ساز مستند و شریک زندگی‌اش روبه‌رو می‌شوند و با خواسته‌های پنهان خودشان مواجه می‌شوند.</desc>
-    <category xml:lang="fa">فیلم سینمایی</category>
-    <date xml:lang="en">2026</date>
-    <rating>
-      <value>7.2</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg" />
-  </programme>
-  <programme start="20261202181700 +0000" stop="20261202190000 +0000" channel="cinema">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202190000 +0000" stop="20261202205300 +0000" channel="cinema">
-    <title xml:lang="fa">محاکمهٔ شبکه‌های اجتماعی</title>
-    <title xml:lang="en">The Social Reckoning</title>
-    <desc xml:lang="fa">فرانسیس هاوگن، مهندس جوان فیسبوک، با کمک جف هوروویتز، خبرنگار وال‌استریت ژورنال، وارد مسیری خطرناک می‌شود که به افشای پنهان‌ترین رازهای این شبکه اجتماعی می‌انجامد.</desc>
-    <category xml:lang="fa">فیلم سینمایی</category>
-    <date xml:lang="en">2026</date>
-    <rating>
-      <value>7</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg" />
-  </programme>
-  <programme start="20261202205300 +0000" stop="20261202213000 +0000" channel="cinema">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202213000 +0000" stop="20261202230800 +0000" channel="cinema">
-    <title xml:lang="fa">مرغ دریایی</title>
-    <title xml:lang="en">The Seagull</title>
-    <desc xml:lang="fa">در عمارتی کنار دریاچه، مثلث عشقی میان ایرینا، دیوای افسانه‌ای، معشوقش بوریس و نینا، دختر جوان و معصوم، شکل می‌گیرد.</desc>
-    <category xml:lang="fa">فیلم سینمایی</category>
-    <date xml:lang="en">2018</date>
-    <rating>
-      <value>5.8</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/6nVjSIUScmDScEEfnc7i0eSBthc.jpg" />
-  </programme>
-  <programme start="20261202230800 +0000" stop="20261202234500 +0000" channel="cinema">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202234500 +0000" stop="20261202235500 +0000" channel="cinema">
-    <title xml:lang="fa">فصل گمشده بیل را بکش: انتقام یاکی</title>
-    <title xml:lang="en">Kil Bill The Lost Chapter: Yuki's Revenge</title>
-    <desc xml:lang="fa">کوئنتین تارانتینو سال‌ها پیش رؤیای فصلی از Kill Bill به نام «انتقام یوکی» را داشت که هرگز روی پرده نرفت؛ حالا پس از بیش از بیست سال، او و اپیک این داستان را در فورتنایت زنده کرده‌اند.</desc>
-    <category xml:lang="fa">فیلم کوتاه</category>
-    <date xml:lang="en">2025</date>
-    <rating>
-      <value>6.1</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/x14YpgJ9Z77vufopLaPGDFSftcM.jpg" />
-  </programme>
-  <programme start="20261202223000 +0000" stop="20261202231500 +0000" channel="comedy">
-    <title xml:lang="fa">کوچه آقاقیا</title>
-    <title xml:lang="en">Kooche Aghaghia</title>
-    <sub-title xml:lang="fa">قسمت ۲۸</sub-title>
-    <desc xml:lang="fa">این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2016</date>
-    <episode-num system="onscreen">S01E22</episode-num>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" />
-  </programme>
-  <programme start="20261202231500 +0000" stop="20261202234500 +0000" channel="comedy">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202234500 +0000" stop="20261203000400 +0000" channel="comedy">
-    <title xml:lang="fa">اولین ازدواج جورجی و مندی</title>
-    <title xml:lang="en">Georgie &amp; Mandy's First Marriage</title>
-    <sub-title xml:lang="fa">خانه‌ای از هم‌گسیخته</sub-title>
-    <desc xml:lang="fa">Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2024</date>
-    <episode-num system="onscreen">S01E10</episode-num>
-    <rating>
-      <value>8</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" />
-  </programme>
-  <programme start="20261202203000 +0000" stop="20261202211700 +0000" channel="docs">
-    <title xml:lang="fa">رازهای اقیانوس‌ها</title>
-    <title xml:lang="en">Drain the Oceans</title>
-    <sub-title xml:lang="fa">جهان‌های گمشدهٔ مدیترانه</sub-title>
-    <desc xml:lang="fa">این مجموعه با داده‌های علمی و بازسازی‌های دیجیتال، رازهای دریا را زنده می‌کند و از کشتی‌های غرق‌شده، گنج‌ها و شهرهای مدفون در اعماق اقیانوس‌ها پرده برمی‌دارد.</desc>
-    <category xml:lang="fa">مجموعه مستند</category>
-    <date xml:lang="en">2018</date>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <rating>
-      <value>7.1</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/fif5p0FxXFCIuasdjkwyOaI3xxo.jpg" />
-  </programme>
-  <programme start="20261202211700 +0000" stop="20261202220000 +0000" channel="docs">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="docs">
-    <title xml:lang="fa">تشخیص اشتباه من</title>
-    <title xml:lang="en">My Misdiagnosis</title>
-    <sub-title xml:lang="fa">ویتنی و کلی</sub-title>
-    <desc xml:lang="fa">در هر قسمت، دو بیمار از تجربه تشخیص اشتباه و نجات جانشان با گرفتن نظر دوم می‌گویند. این برنامه با بازسازی و نظر کارشناسان، مردم را تشویق می‌کند اگر حالشان خوب نیست، حتماً نظر دوم یا سوم بگیرند.</desc>
-    <category xml:lang="fa">مجموعه مستند</category>
-    <date xml:lang="en">2021</date>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <icon src="https://image.tmdb.org/t/p/w300/zGTHe94xlS0bY3XzcyeM7R9rRtM.jpg" />
-  </programme>
-  <programme start="20261202230000 +0000" stop="20261202233000 +0000" channel="docs">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202233000 +0000" stop="20261203003000 +0000" channel="docs">
-    <title xml:lang="fa">اسلاید</title>
-    <desc xml:lang="fa">هر قاب عکس قصه‌ای دارد</desc>
-    <category xml:lang="fa">برنامه تلویزیونی</category>
-    <episode-num system="onscreen">S01E11</episode-num>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-67448.20261129-224605.jpg" />
-  </programme>
-  <programme start="20261202214500 +0000" stop="20261202223500 +0000" channel="family">
-    <title xml:lang="fa">چرخ زمان</title>
-    <title xml:lang="en">The Wheel of Time</title>
-    <desc xml:lang="fa">دربارهٔ زنی به نام موارین از سازمان آیس سدای است، که با گروهی از افرادی سفر می‌کند که معتقد به تناسخ شخصی هستند که موجب نجات یا نابودی بشریت خواهد شد.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2021</date>
-    <episode-num system="onscreen">S02E04</episode-num>
-    <rating>
-      <value>7.2</value>
-    </rating>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68345.20261120-001842.jpg" />
-  </programme>
-  <programme start="20261202223500 +0000" stop="20261202230000 +0000" channel="family">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202230000 +0000" stop="20261203000000 +0000" channel="family">
-    <title xml:lang="fa">وان پیس</title>
-    <title xml:lang="en">One Piece</title>
-    <desc xml:lang="fa">در دنیای دریانوردی، یک کاپیتان دزد دریایی جوان به همراه خدمه خود برای رسیدن به عنوان پادشاه دزدان دریایی و کشف گنج اسطوره ای معروف به "One Piece" حرکت می کند</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2026</date>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <rating>
-      <value>8.5</value>
-    </rating>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-69985.20261130-132103.jpg" />
-  </programme>
-  <programme start="20261202163000 +0000" stop="20261202201700 +0000" channel="fight">
-    <title xml:lang="fa">مسابقات جودو PGF</title>
-    <desc xml:lang="fa">https://m.youtube.com/watch?v=wSLljLsVTdc&amp;pp=ygUIUGdmIGp1ZG8%3D&amp;ra=m</desc>
-    <category xml:lang="fa">مسابقه ورزشی</category>
-  </programme>
   <programme start="20261202130000 +0000" stop="20261202132500 +0000" channel="junior">
     <title xml:lang="fa">کماندار نوجوان</title>
     <title xml:lang="en">Robin Hood's Big Adventure</title>
@@ -498,6 +389,19 @@
       <value>7.6</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/cHDNtXswW5uKdHMrjMeLVjB561z.jpg" />
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="plus">
+    <title xml:lang="fa">ژاکت زردها</title>
+    <title xml:lang="en">Yellowjackets</title>
+    <sub-title xml:lang="fa">دایرهٔ کامل</sub-title>
+    <desc xml:lang="fa">داستان گروهی از دختران فوتبالیست دبیرستانی است که پس از سقوط هواپیما در بیابان‌های دورافتاده شمال، برای بقا می‌جنگند و به‌تدریج از یک تیم منسجم به قبیله‌هایی وحشی فرو می‌پاشند؛ ۲۵ سال بعد، زخم‌های آن فاجعه هنوز زندگی‌شان را شکل می‌دهد.</desc>
+    <category xml:lang="fa">انیمه</category>
+    <date xml:lang="en">2025</date>
+    <episode-num system="onscreen">S03E10</episode-num>
+    <rating>
+      <value>7.4</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg" />
   </programme>
   <programme start="20261202132500 +0000" stop="20261202133000 +0000" channel="junior">
     <title xml:lang="fa">​</title>
@@ -531,6 +435,22 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg" />
   </programme>
+  <programme start="20261202140000 +0000" stop="20261202141500 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202141500 +0000" stop="20261202152400 +0000" channel="plus">
+    <title xml:lang="fa">دستورالعمل عشق</title>
+    <title xml:lang="en">Recipe For Love</title>
+    <sub-title xml:lang="fa">دو خانواده</sub-title>
+    <desc xml:lang="fa">دو خانواده که ۳۰ سال درگیر کینه و سوءتفاهم بودند، با آشتی و التیام زخم‌های هم، سرانجام دوباره به یک خانواده تبدیل می‌شوند.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2026</date>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>8</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/u9CoYXucqSrIVvucjvQq6WsgWOU.jpg" />
+  </programme>
   <programme start="20261202142100 +0000" stop="20261202143000 +0000" channel="junior">
     <title xml:lang="fa">​</title>
   </programme>
@@ -547,8 +467,19 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg" />
   </programme>
+  <programme start="20261202144100 +0000" stop="20261202153000 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202145100 +0000" stop="20261202150000 +0000" channel="junior">
     <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202150000 +0000" stop="20261202161500 +0000" channel="Podcast">
+    <title xml:lang="fa">پشت پرده گزارش</title>
+    <desc xml:lang="fa">وقتی رسانه جریان ساز میشود</desc>
+    <category xml:lang="fa">برنامه تلویزیونی</category>
+    <date xml:lang="en">1405</date>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57734.20260922-225210.png" />
   </programme>
   <programme start="20261202150000 +0000" stop="20261202152200 +0000" channel="junior">
     <title xml:lang="fa">بن ۱۰: اومنیورس</title>
@@ -566,6 +497,20 @@
   <programme start="20261202152200 +0000" stop="20261202153000 +0000" channel="junior">
     <title xml:lang="fa">​</title>
   </programme>
+  <programme start="20261202152400 +0000" stop="20261202154500 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202153000 +0000" stop="20261202181700 +0000" channel="cinema">
+    <title xml:lang="fa">عشق ممکن</title>
+    <title xml:lang="en">Possible Love</title>
+    <desc xml:lang="fa">یک کارگر اخراج‌شده و همسرش با یک فیلم‌ساز مستند و شریک زندگی‌اش روبه‌رو می‌شوند و با خواسته‌های پنهان خودشان مواجه می‌شوند.</desc>
+    <category xml:lang="fa">فیلم سینمایی</category>
+    <date xml:lang="en">2026</date>
+    <rating>
+      <value>7.2</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg" />
+  </programme>
   <programme start="20261202153000 +0000" stop="20261202154100 +0000" channel="junior">
     <title xml:lang="fa">مستر بین</title>
     <title xml:lang="en">Mr. Bean</title>
@@ -580,6 +525,13 @@
   <programme start="20261202154100 +0000" stop="20261202160000 +0000" channel="junior">
     <title xml:lang="fa">​</title>
   </programme>
+  <programme start="20261202154500 +0000" stop="20261202164500 +0000" channel="plus">
+    <title xml:lang="fa">قصه سینما</title>
+    <desc xml:lang="fa">بازخوانی ناگفته‌هایی از تاریخ سینمای ایران در لابلای مطبوعات و اسناد</desc>
+    <category xml:lang="fa">برنامه تلویزیونی</category>
+    <episode-num system="onscreen">S01E10</episode-num>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68615.20261130-231329.jpg" />
+  </programme>
   <programme start="20261202160000 +0000" stop="20261202162300 +0000" channel="junior">
     <title xml:lang="fa">نگهبان شیر</title>
     <title xml:lang="en">The Lion Guard</title>
@@ -593,328 +545,19 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/AtDL8ZrOZxW1jakT2R3LcMdLvQD.jpg" />
   </programme>
+  <programme start="20261202161500 +0000" stop="20261202183000 +0000" channel="Podcast">
+    <title xml:lang="fa">کاسکید از روی تاریک شهرت به‌عنوان یک دی‌جی می‌گوید</title>
+    <title xml:lang="en">Kaskade Reveals the Dark Side of Being a Famous DJ</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=1xMCGti2Xq8</desc>
+    <category xml:lang="fa">تاک‌شو</category>
+  </programme>
   <programme start="20261202162300 +0000" stop="20261202190000 +0000" channel="junior">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202190000 +0000" stop="20261202192500 +0000" channel="junior">
-    <title xml:lang="fa">کماندار نوجوان</title>
-    <title xml:lang="en">Robin Hood's Big Adventure</title>
-    <desc xml:lang="fa">ماجراجویی بزرگ رابین‌هود، اقتباسی انیمه‌ای از داستان کلاسیک رابین‌هود در ۵۲ قسمت است که در آن رابین و یارانش بیشتر نوجوان‌اند.</desc>
-    <category xml:lang="fa">انیمه</category>
-    <date xml:lang="en">1990</date>
-    <rating>
-      <value>7.6</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/cHDNtXswW5uKdHMrjMeLVjB561z.jpg" />
-  </programme>
-  <programme start="20261202192500 +0000" stop="20261202193000 +0000" channel="junior">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202193000 +0000" stop="20261202195400 +0000" channel="junior">
-    <title xml:lang="fa">قصه‌های حماسی کاپیتان زیرشلواری</title>
-    <title xml:lang="en">The Epic Tales of Captain Underpants</title>
-    <sub-title xml:lang="fa">کاپیتان زیرشلواری و گُوِه نگران‌کنندهٔ جنگ‌افروزانِ آب</sub-title>
-    <desc xml:lang="fa">دوست‌های کلاس چهارم، جورج و هارولد، عاشق شیطنت و کمیک‌اند و با شوخی‌هایشان مدیر مدرسه را به یک ابرقهرمانِ شورت‌پوش تبدیل می‌کنند.</desc>
-    <category xml:lang="fa">سریال انیمیشن</category>
-    <date xml:lang="en">2019</date>
-    <episode-num system="onscreen">S03E01</episode-num>
-    <rating>
-      <value>7.6</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/hLaK7YPB4VofyDyBcztee8CbnHH.jpg" />
-  </programme>
-  <programme start="20261202195400 +0000" stop="20261202200000 +0000" channel="junior">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202200000 +0000" stop="20261202202100 +0000" channel="junior">
-    <title xml:lang="fa">لاک‌پشت‌های نینجای جهش‌یافته نوجوان</title>
-    <title xml:lang="en">Teenage Mutant Ninja Turtles</title>
-    <sub-title xml:lang="fa">بازگشت نیروهای عدالت</sub-title>
-    <desc xml:lang="fa">چهار لاک‌پشت خانگی با ماده‌ای بیگانه جهش‌یافته می‌شوند و زیر نظر استاد اسپلینتر در فاضلاب‌های نیویورک به نینجاهایی عدالت‌جو بدل می‌شوند. آن‌ها با یادگیری نینجوتسو، با جنایتکاران، باندها و دشمن سرسختشان شردر می‌جنگند.</desc>
-    <category xml:lang="fa">سریال انیمیشن</category>
-    <date xml:lang="en">2003</date>
-    <episode-num system="onscreen">S02E22</episode-num>
-    <rating>
-      <value>7.9</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg" />
-  </programme>
-  <programme start="20261202202100 +0000" stop="20261202203000 +0000" channel="junior">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202203000 +0000" stop="20261202205100 +0000" channel="junior">
-    <title xml:lang="fa">داک‌تیلز</title>
-    <title xml:lang="en">DuckTales</title>
-    <sub-title xml:lang="fa">تولدت مبارک، دوفوس دریک!</sub-title>
-    <desc xml:lang="fa">ماجراهای اسکروج مک‌داک میلیاردر و برادرزاده‌هایش هیویی، دیویی و لویی، به‌همراه عمو دونالد، خلبان ماجراجو لانچ‌پد، خانم بیکلی، وبی و روبوداک؛ در جست‌وجوی گنج‌های پنهان، از داک‌برگ تا سراسر جهان.</desc>
-    <category xml:lang="fa">سریال انیمیشن</category>
-    <date xml:lang="en">2018</date>
-    <episode-num system="onscreen">S02E18</episode-num>
-    <rating>
-      <value>7.9</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg" />
-  </programme>
-  <programme start="20261202205100 +0000" stop="20261202210000 +0000" channel="junior">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202210000 +0000" stop="20261202212200 +0000" channel="junior">
-    <title xml:lang="fa">بن ۱۰: اومنیورس</title>
-    <title xml:lang="en">Ben 10: Omniverse</title>
-    <sub-title xml:lang="fa">مهمانی هیولایی دیوانه‌وار</sub-title>
-    <desc xml:lang="fa">یک سال پس از نبرد نهایی، بن تنیسن ۱۶ ساله با اومنی‌ترکس کامل و تازه‌اش باید با دشمنان جدید روبه‌رو شود.</desc>
-    <category xml:lang="fa">سریال انیمیشن</category>
-    <date xml:lang="en">2014</date>
-    <episode-num system="onscreen">S05E06</episode-num>
-    <rating>
-      <value>8.2</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/Re9I5tauOspaJxYCIqRqavKT4F.jpg" />
-  </programme>
-  <programme start="20261202212200 +0000" stop="20261202213000 +0000" channel="junior">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202213000 +0000" stop="20261202214100 +0000" channel="junior">
-    <title xml:lang="fa">مستر بین</title>
-    <title xml:lang="en">Mr. Bean</title>
-    <desc xml:lang="fa">ماجراهای روزمره و پرفرازونشیب آقای بینِ تنها، ساده‌دل اما زیرک، که با کمک دوست همیشگی‌اش تدی از یک دردسر به دردسر بعدی می‌افتد و برای ساده‌ترین مشکلات، راه‌حل‌های عجیب و پیچیده پیدا می‌کند.</desc>
-    <category xml:lang="fa">سریال انیمیشن</category>
-    <date xml:lang="en">2002</date>
-    <rating>
-      <value>6.9</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg" />
-  </programme>
-  <programme start="20261202214100 +0000" stop="20261202220000 +0000" channel="junior">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202220000 +0000" stop="20261202222300 +0000" channel="junior">
-    <title xml:lang="fa">نگهبان شیر</title>
-    <title xml:lang="en">The Lion Guard</title>
-    <sub-title xml:lang="fa">بازگشت به سرزمینِ غرور</sub-title>
-    <desc xml:lang="fa">کایون، پسر سیمبا، گروهی از حیوانات را گرد هم می‌آورد تا از سرزمین‌های پراید محافظت کنند؛ نگهبانان شیر.</desc>
-    <category xml:lang="fa">سریال انیمیشن</category>
-    <date xml:lang="en">2019</date>
-    <episode-num system="onscreen">S03E19</episode-num>
-    <rating>
-      <value>7.6</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/AtDL8ZrOZxW1jakT2R3LcMdLvQD.jpg" />
-  </programme>
-  <programme start="20261202203000 +0000" stop="20261202203200 +0000" channel="korea">
-    <title xml:lang="fa">پارتنر خوب</title>
-    <title xml:lang="en">Good Partner</title>
-    <sub-title xml:lang="fa">قسمت ۷</sub-title>
-    <desc xml:lang="fa">چا یون کیونگ یک وکیل 17 ساله کهنه کار در شرکت حقوقی دی جونگ است. تخصص او در زمینه حقوق طلاق است و ...</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2026</date>
-    <episode-num system="onscreen">S01E07</episode-num>
-    <rating>
-      <value>7.5</value>
-    </rating>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-317062.20261125-073441.jpg" />
-  </programme>
-  <programme start="20261202203200 +0000" stop="20261202220000 +0000" channel="korea">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202220000 +0000" stop="20261202230400 +0000" channel="korea">
-    <title xml:lang="fa">دکتر ایکس</title>
-    <title xml:lang="en">Doctor X: Mafia in White</title>
-    <sub-title xml:lang="fa">قسمت ۵</sub-title>
-    <desc xml:lang="fa">در بیمارستانی آلوده به غرور و فساد، جراحی مرموز و نابغه وارد می‌شود و با وجود مخالفت‌های شدید، سراغ پرونده‌های تقریباً ناممکن می‌رود.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2026</date>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <rating>
-      <value>8.5</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/nDDVzQfv95PGwj9nV2fJvUrkcvU.jpg" />
-  </programme>
-  <programme start="20261202230400 +0000" stop="20261202233000 +0000" channel="korea">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202233000 +0000" stop="20261203003400 +0000" channel="korea">
-    <title xml:lang="fa">منو به وجد بیار</title>
-    <title xml:lang="en">Love in Disguise</title>
-    <sub-title xml:lang="fa">قسمت اول</sub-title>
-    <desc xml:lang="fa">یی‌جون، وارث گروه تائه‌کانگ، مظنون اصلی یک قتل تکان‌دهنده است. جائه‌هی برای کشف حقیقت با هویتی پنهان به او نزدیک می‌شود، اما هرچه به رازها نزدیک‌تر می‌شوند، عشقشان هم عمیق‌تر می‌شود؛ آیا می‌توانند با این همه دروغ و خطر، به هم برسند؟</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2026</date>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>8.8</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/c9DEtqCDZBPL9i06WmbDrcndrBy.jpg" />
-  </programme>
-  <programme start="20261202203000 +0000" stop="20261202211500 +0000" channel="medical">
-    <title xml:lang="fa">۹۹۹: تماس اضطراری</title>
-    <title xml:lang="en">999: Emergency Call Out</title>
-    <sub-title xml:lang="fa">قسمت ۸</sub-title>
-    <desc xml:lang="fa">مستندی درباره تیم‌های مشترک پلیس و اورژانس است که با یک خودروی پرسرعت کنار هم به حوادث می‌رسند و در لحظه‌های بحرانی برای نجات جان‌ها می‌جنگند.</desc>
-    <category xml:lang="fa">مجموعه مستند</category>
-    <date xml:lang="en">2023</date>
-    <episode-num system="onscreen">S02E08</episode-num>
-    <rating>
-      <value>3</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/ckHTTYFoEtyggk1Pn8N1crxuriz.jpg" />
-  </programme>
-  <programme start="20261202211500 +0000" stop="20261202214500 +0000" channel="medical">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202214500 +0000" stop="20261202222800 +0000" channel="medical">
-    <title xml:lang="fa">تیم پزشکی شیکاگو</title>
-    <title xml:lang="en">Chicago Med</title>
-    <sub-title xml:lang="fa">داستان‌هایی که برای خودمان می‌گوییم</sub-title>
-    <desc xml:lang="fa">سفری پرتنش و احساسی در دل هرج‌ومرج یک بیمارستان شلوغ شهری و تیمی از پزشکان شجاع که آن را سرپا نگه می‌دارند؛ آن‌ها با پرونده‌های تازه و الهام‌گرفته از رویدادهای روز روبه‌رو می‌شوند و میان آشوب اورژانس، رابطه‌هایی پرشور می‌سازند.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2024</date>
-    <episode-num system="onscreen">S10E19</episode-num>
-    <rating>
-      <value>8.3</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" />
-  </programme>
-  <programme start="20261202222800 +0000" stop="20261202230000 +0000" channel="medical">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202230000 +0000" stop="20261202234300 +0000" channel="medical">
-    <title xml:lang="fa">نیو آمستردام</title>
-    <title xml:lang="en">New Amsterdam</title>
-    <sub-title xml:lang="fa">کار ناتمام</sub-title>
-    <desc xml:lang="fa">مدیر پزشکی تازه با شکستن قوانین می‌خواهد قدیمی‌ترین بیمارستان دولتی آمریکا را از بحران نجات دهد. مکس گودوین با شعار «چطور می‌توانم کمک کنم؟» می‌کوشد بوروکراسی را کنار بزند، مراقبت عالی بدهد و به این بیمارستان فراموش‌شده جان تازه‌ای ببخشد.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2021</date>
-    <episode-num system="onscreen">S04E17</episode-num>
-    <rating>
-      <value>8.3</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/jsH4AeGZn5Q6h314A3OTUHKxHhR.jpg" />
-  </programme>
-  <programme start="20261202021500 +0000" stop="20261202032000 +0000" channel="plus">
-    <title xml:lang="fa">عشق در منو</title>
-    <title xml:lang="en">Love on the Menu</title>
-    <sub-title xml:lang="fa">دیگر هیچ فداکاری‌ای</sub-title>
-    <desc xml:lang="fa">صاحب خوش‌مشرب یک مغازه غذای جانبی و سرآشپزی با رازی پنهان، در بازار محلی با هم آشنا می‌شوند و دل‌باختگی‌شان آغاز می‌شود، اما رسیدن به عشق برایشان آسان نیست.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2026</date>
-    <episode-num system="onscreen">S01E12</episode-num>
-    <rating>
-      <value>5.6</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/6M34aDRWttbjApzgWqYr43xpJzA.jpg" />
-  </programme>
-  <programme start="20261202032000 +0000" stop="20261202034500 +0000" channel="plus">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202034500 +0000" stop="20261202044500 +0000" channel="plus">
-    <title xml:lang="fa">منهای سی</title>
-    <desc xml:lang="fa">سفری به دنیای سینمای کوتاه</desc>
-    <category xml:lang="fa">برنامه تلویزیونی</category>
-    <episode-num system="onscreen">S01E11</episode-num>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68609.20261129-225234.jpg" />
-  </programme>
-  <programme start="20261202044500 +0000" stop="20261202050000 +0000" channel="plus">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202050000 +0000" stop="20261202060000 +0000" channel="plus">
-    <title xml:lang="fa">بیگانه: زمین</title>
-    <title xml:lang="en">Alien: Earth</title>
-    <sub-title xml:lang="fa">مشاهده</sub-title>
-    <desc xml:lang="fa">با سقوط مرموز سفینهٔ تحقیقاتی USCSS Maginot روی زمین، وندی و گروهی از سربازان پراکنده به کشفی سرنوشت‌ساز می‌رسند و با بزرگ‌ترین تهدید سیاره روبه‌رو می‌شوند.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2025</date>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <rating>
-      <value>7.3</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/yueXS3q8BtoWekcHOATFHicLl3e.jpg" />
-  </programme>
-  <programme start="20261202060000 +0000" stop="20261202061500 +0000" channel="plus">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202061500 +0000" stop="20261202070000 +0000" channel="plus">
-    <title xml:lang="fa">عقرب</title>
-    <title xml:lang="en">Scorpion</title>
-    <sub-title xml:lang="fa">قسمت ۲۶</sub-title>
-    <desc xml:lang="fa">پریهان و دخترانش زندگی آرامی دارند تا اینکه فرادا، دختر مشهورش، با برنا، شوهر برنا رابطه پنهانی دارد و فاجعه‌ای رخ می‌دهد. با آمدن دورو برای مراسم خاکسپاری، رازی قدیمی فاش می‌شود و جنگی تلخ میان مادر و دختر، زندگی همه را به هم می‌ریزد.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2020</date>
-    <episode-num system="onscreen">S01E43</episode-num>
-    <rating>
-      <value>3.8</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/9KWG2wxaN3kUQVoVhyDlGRuLsZ5.jpg" />
-  </programme>
-  <programme start="20261202070000 +0000" stop="20261202073000 +0000" channel="plus">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="plus">
-    <title xml:lang="fa">فرار از جهنم</title>
-    <title xml:lang="en">Anali</title>
-    <desc xml:lang="fa">داستان در یک شب می‌گذرد؛ جَنسی و کودک ۸ ساله‌اش میان تنش‌های جنگ جهانی سوم و مردان خطرناکی مثل لال چتا، خان‌بهی و رانگا ردی گیر می‌افتند. جَنسی با هوش خود برای نجاتشان می‌جنگد و از این کابوس جان سالم به در می‌برد.</desc>
-    <category xml:lang="fa">فیلم سینمایی</category>
-    <date xml:lang="en">2026</date>
-    <rating>
-      <value>5.5</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/swU1gHR88apVPthor7RVv8AOa1j.jpg" />
-  </programme>
-  <programme start="20261202093000 +0000" stop="20261202103000 +0000" channel="plus">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202103000 +0000" stop="20261202120000 +0000" channel="plus">
-    <title xml:lang="fa">کارآگاه چن ۲</title>
-    <title xml:lang="en">Detective Chen 2</title>
-    <desc xml:lang="fa">در شانگهای دهه ۱۹۳۰، قهرمانی که به‌اشتباه محکوم شده از مرگ می‌گریزد و توطئه‌ای مرگبار را فاش می‌کند؛ او با دشمنان می‌جنگد و نقشه‌ای خارجی را برملا می‌سازد که کشورش را تهدید می‌کند.</desc>
-    <category xml:lang="fa">فیلم سینمایی</category>
-    <date xml:lang="en">2026</date>
-    <rating>
-      <value>6.2</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/yJjVE6MBMfqy7PE6i9iBqdl4eP2.jpg" />
-  </programme>
-  <programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="plus">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="plus">
-    <title xml:lang="fa">ژاکت زردها</title>
-    <title xml:lang="en">Yellowjackets</title>
-    <sub-title xml:lang="fa">دایرهٔ کامل</sub-title>
-    <desc xml:lang="fa">داستان گروهی از دختران فوتبالیست دبیرستانی است که پس از سقوط هواپیما در بیابان‌های دورافتاده شمال، برای بقا می‌جنگند و به‌تدریج از یک تیم منسجم به قبیله‌هایی وحشی فرو می‌پاشند؛ ۲۵ سال بعد، زخم‌های آن فاجعه هنوز زندگی‌شان را شکل می‌دهد.</desc>
-    <category xml:lang="fa">انیمه</category>
-    <date xml:lang="en">2025</date>
-    <episode-num system="onscreen">S03E10</episode-num>
-    <rating>
-      <value>7.4</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg" />
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202141500 +0000" channel="plus">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202141500 +0000" stop="20261202152400 +0000" channel="plus">
-    <title xml:lang="fa">دستورالعمل عشق</title>
-    <title xml:lang="en">Recipe For Love</title>
-    <sub-title xml:lang="fa">دو خانواده</sub-title>
-    <desc xml:lang="fa">دو خانواده که ۳۰ سال درگیر کینه و سوءتفاهم بودند، با آشتی و التیام زخم‌های هم، سرانجام دوباره به یک خانواده تبدیل می‌شوند.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2026</date>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>8</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/u9CoYXucqSrIVvucjvQq6WsgWOU.jpg" />
-  </programme>
-  <programme start="20261202152400 +0000" stop="20261202154500 +0000" channel="plus">
-    <title xml:lang="fa">​</title>
-  </programme>
-  <programme start="20261202154500 +0000" stop="20261202164500 +0000" channel="plus">
-    <title xml:lang="fa">قصه سینما</title>
-    <desc xml:lang="fa">بازخوانی ناگفته‌هایی از تاریخ سینمای ایران در لابلای مطبوعات و اسناد</desc>
-    <category xml:lang="fa">برنامه تلویزیونی</category>
-    <episode-num system="onscreen">S01E10</episode-num>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68615.20261130-231329.jpg" />
+  <programme start="20261202163000 +0000" stop="20261202201700 +0000" channel="fight">
+    <title xml:lang="fa">مسابقات جودو PGF</title>
+    <desc xml:lang="fa">https://m.youtube.com/watch?v=wSLljLsVTdc&amp;pp=ygUIUGdmIGp1ZG8%3D&amp;ra=m</desc>
+    <category xml:lang="fa">مسابقه ورزشی</category>
   </programme>
   <programme start="20261202164500 +0000" stop="20261202170000 +0000" channel="plus">
     <title xml:lang="fa">​</title>
@@ -948,6 +591,37 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/9KWG2wxaN3kUQVoVhyDlGRuLsZ5.jpg" />
   </programme>
+  <programme start="20261202181700 +0000" stop="20261202190000 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202183000 +0000" stop="20261202213000 +0000" channel="Podcast">
+    <title xml:lang="fa">هوش مصنوعی در پزشکی؛ تحولی در درمان بیماران و کشف داروهای جدید</title>
+    <title xml:lang="en">AI in healthcare: the potential to transform patient care and drug discovery</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=iXVNe9yoIX0</desc>
+    <category xml:lang="fa">تاک‌شو</category>
+  </programme>
+  <programme start="20261202190000 +0000" stop="20261202205300 +0000" channel="cinema">
+    <title xml:lang="fa">محاکمهٔ شبکه‌های اجتماعی</title>
+    <title xml:lang="en">The Social Reckoning</title>
+    <desc xml:lang="fa">فرانسیس هاوگن، مهندس جوان فیسبوک، با کمک جف هوروویتز، خبرنگار وال‌استریت ژورنال، وارد مسیری خطرناک می‌شود که به افشای پنهان‌ترین رازهای این شبکه اجتماعی می‌انجامد.</desc>
+    <category xml:lang="fa">فیلم سینمایی</category>
+    <date xml:lang="en">2026</date>
+    <rating>
+      <value>7</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg" />
+  </programme>
+  <programme start="20261202190000 +0000" stop="20261202192500 +0000" channel="junior">
+    <title xml:lang="fa">کماندار نوجوان</title>
+    <title xml:lang="en">Robin Hood's Big Adventure</title>
+    <desc xml:lang="fa">ماجراجویی بزرگ رابین‌هود، اقتباسی انیمه‌ای از داستان کلاسیک رابین‌هود در ۵۲ قسمت است که در آن رابین و یارانش بیشتر نوجوان‌اند.</desc>
+    <category xml:lang="fa">انیمه</category>
+    <date xml:lang="en">1990</date>
+    <rating>
+      <value>7.6</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/cHDNtXswW5uKdHMrjMeLVjB561z.jpg" />
+  </programme>
   <programme start="20261202190000 +0000" stop="20261202203000 +0000" channel="plus">
     <title xml:lang="fa">کارآگاه چن ۲</title>
     <title xml:lang="en">Detective Chen 2</title>
@@ -958,6 +632,22 @@
       <value>6.2</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/yJjVE6MBMfqy7PE6i9iBqdl4eP2.jpg" />
+  </programme>
+  <programme start="20261202192500 +0000" stop="20261202193000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202193000 +0000" stop="20261202195400 +0000" channel="junior">
+    <title xml:lang="fa">قصه‌های حماسی کاپیتان زیرشلواری</title>
+    <title xml:lang="en">The Epic Tales of Captain Underpants</title>
+    <sub-title xml:lang="fa">کاپیتان زیرشلواری و گُوِه نگران‌کنندهٔ جنگ‌افروزانِ آب</sub-title>
+    <desc xml:lang="fa">دوست‌های کلاس چهارم، جورج و هارولد، عاشق شیطنت و کمیک‌اند و با شوخی‌هایشان مدیر مدرسه را به یک ابرقهرمانِ شورت‌پوش تبدیل می‌کنند.</desc>
+    <category xml:lang="fa">سریال انیمیشن</category>
+    <date xml:lang="en">2019</date>
+    <episode-num system="onscreen">S03E01</episode-num>
+    <rating>
+      <value>7.6</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/hLaK7YPB4VofyDyBcztee8CbnHH.jpg" />
   </programme>
   <programme start="20261202193000 +0000" stop="20261202220300 +0000" channel="plus">
     <title xml:lang="fa">آقای ایکس</title>
@@ -970,18 +660,92 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/7aqx7T9FNu1HPCyb0CBjJtjshoU.jpg" />
   </programme>
-  <programme start="20261202213000 +0000" stop="20261202223000 +0000" channel="plus">
-    <title xml:lang="fa">ژاکت زردها</title>
-    <title xml:lang="en">Yellowjackets</title>
-    <sub-title xml:lang="fa">دایرهٔ کامل</sub-title>
-    <desc xml:lang="fa">داستان گروهی از دختران فوتبالیست دبیرستانی است که پس از سقوط هواپیما در بیابان‌های دورافتاده شمال، برای بقا می‌جنگند و به‌تدریج از یک تیم منسجم به قبیله‌هایی وحشی فرو می‌پاشند؛ ۲۵ سال بعد، زخم‌های آن فاجعه هنوز زندگی‌شان را شکل می‌دهد.</desc>
-    <category xml:lang="fa">انیمه</category>
-    <date xml:lang="en">2025</date>
-    <episode-num system="onscreen">S03E10</episode-num>
+  <programme start="20261202195400 +0000" stop="20261202200000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202202100 +0000" channel="junior">
+    <title xml:lang="fa">لاک‌پشت‌های نینجای جهش‌یافته نوجوان</title>
+    <title xml:lang="en">Teenage Mutant Ninja Turtles</title>
+    <sub-title xml:lang="fa">بازگشت نیروهای عدالت</sub-title>
+    <desc xml:lang="fa">چهار لاک‌پشت خانگی با ماده‌ای بیگانه جهش‌یافته می‌شوند و زیر نظر استاد اسپلینتر در فاضلاب‌های نیویورک به نینجاهایی عدالت‌جو بدل می‌شوند. آن‌ها با یادگیری نینجوتسو، با جنایتکاران، باندها و دشمن سرسختشان شردر می‌جنگند.</desc>
+    <category xml:lang="fa">سریال انیمیشن</category>
+    <date xml:lang="en">2003</date>
+    <episode-num system="onscreen">S02E22</episode-num>
     <rating>
-      <value>7.4</value>
+      <value>7.9</value>
     </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg" />
+    <icon src="https://image.tmdb.org/t/p/w300/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg" />
+  </programme>
+  <programme start="20261202201700 +0000" stop="20261203011500 +0000" channel="fight">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202202100 +0000" stop="20261202203000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202203000 +0000" stop="20261202211700 +0000" channel="China">
+    <title xml:lang="fa">نظارت طولانی</title>
+    <title xml:lang="en">The Long Watch</title>
+    <sub-title xml:lang="fa">قسمت ۳</sub-title>
+    <desc xml:lang="fa">در پرونده‌ای از دوران هزارساله که بر روابط دو سوی تنگه اثر می‌گذارد، نبردی پنهان میان نیروهای خارجی و مأموران چینی جریان دارد. اواخر دهه ۹۰، چون‌شیاو تازه‌کار و مأمور برجسته ما چی با هم توطئه‌ها را خنثی می‌کنند، اما گذر زمان سرنوشت همه را دگرگون می‌کند.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2026</date>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>6.8</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" />
+  </programme>
+  <programme start="20261202203000 +0000" stop="20261202211700 +0000" channel="docs">
+    <title xml:lang="fa">رازهای اقیانوس‌ها</title>
+    <title xml:lang="en">Drain the Oceans</title>
+    <sub-title xml:lang="fa">جهان‌های گمشدهٔ مدیترانه</sub-title>
+    <desc xml:lang="fa">این مجموعه با داده‌های علمی و بازسازی‌های دیجیتال، رازهای دریا را زنده می‌کند و از کشتی‌های غرق‌شده، گنج‌ها و شهرهای مدفون در اعماق اقیانوس‌ها پرده برمی‌دارد.</desc>
+    <category xml:lang="fa">مجموعه مستند</category>
+    <date xml:lang="en">2018</date>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>7.1</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/fif5p0FxXFCIuasdjkwyOaI3xxo.jpg" />
+  </programme>
+  <programme start="20261202203000 +0000" stop="20261202205100 +0000" channel="junior">
+    <title xml:lang="fa">داک‌تیلز</title>
+    <title xml:lang="en">DuckTales</title>
+    <sub-title xml:lang="fa">تولدت مبارک، دوفوس دریک!</sub-title>
+    <desc xml:lang="fa">ماجراهای اسکروج مک‌داک میلیاردر و برادرزاده‌هایش هیویی، دیویی و لویی، به‌همراه عمو دونالد، خلبان ماجراجو لانچ‌پد، خانم بیکلی، وبی و روبوداک؛ در جست‌وجوی گنج‌های پنهان، از داک‌برگ تا سراسر جهان.</desc>
+    <category xml:lang="fa">سریال انیمیشن</category>
+    <date xml:lang="en">2018</date>
+    <episode-num system="onscreen">S02E18</episode-num>
+    <rating>
+      <value>7.9</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg" />
+  </programme>
+  <programme start="20261202203000 +0000" stop="20261202203200 +0000" channel="korea">
+    <title xml:lang="fa">پارتنر خوب</title>
+    <title xml:lang="en">Good Partner</title>
+    <sub-title xml:lang="fa">قسمت ۷</sub-title>
+    <desc xml:lang="fa">چا یون کیونگ یک وکیل 17 ساله کهنه کار در شرکت حقوقی دی جونگ است. تخصص او در زمینه حقوق طلاق است و ...</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2026</date>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <rating>
+      <value>7.5</value>
+    </rating>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-317062.20261125-073441.jpg" />
+  </programme>
+  <programme start="20261202203000 +0000" stop="20261202211500 +0000" channel="medical">
+    <title xml:lang="fa">۹۹۹: تماس اضطراری</title>
+    <title xml:lang="en">999: Emergency Call Out</title>
+    <sub-title xml:lang="fa">قسمت ۸</sub-title>
+    <desc xml:lang="fa">مستندی درباره تیم‌های مشترک پلیس و اورژانس است که با یک خودروی پرسرعت کنار هم به حوادث می‌رسند و در لحظه‌های بحرانی برای نجات جان‌ها می‌جنگند.</desc>
+    <category xml:lang="fa">مجموعه مستند</category>
+    <date xml:lang="en">2023</date>
+    <episode-num system="onscreen">S02E08</episode-num>
+    <rating>
+      <value>3</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/ckHTTYFoEtyggk1Pn8N1crxuriz.jpg" />
   </programme>
   <programme start="20261202203000 +0000" stop="20261202212800 +0000" channel="reality">
     <title xml:lang="fa">نقشه شیطان</title>
@@ -996,8 +760,191 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/jNY6UVgvKz03yrSgCflkF5NF25K.jpg" />
   </programme>
+  <programme start="20261202203000 +0000" stop="20261202214000 +0000" channel="turkey">
+    <title xml:lang="fa">ولیعهد</title>
+    <title xml:lang="en">Crown Prince</title>
+    <sub-title xml:lang="fa">قسمت ۹</sub-title>
+    <desc xml:lang="fa">زلفیکار کارسلی که قدرتش در ترمینال رو به افول است، به‌دنبال وارثی به‌جای پسرش می‌گردد و با تیمور، تعمیرکاری آواره و بدهکار، روبه‌رو می‌شود. این دیدار زندگی همه را زیرورو می‌کند؛ تیمور با هویت زافر وارد می‌شود و ناچار نقش همسر ریحان را هم بازی می‌کند، اما این بازی کم‌کم به عشقی واقعی در دل دروغ‌ها...</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2025</date>
+    <episode-num system="onscreen">S01E09</episode-num>
+    <rating>
+      <value>8.6</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/7kc0Mr2bRCpzIexZqq0ALnamvvY.jpg" />
+  </programme>
+  <programme start="20261202203200 +0000" stop="20261202220000 +0000" channel="korea">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202205100 +0000" stop="20261202210000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202205300 +0000" stop="20261202213000 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202210000 +0000" stop="20261202212200 +0000" channel="junior">
+    <title xml:lang="fa">بن ۱۰: اومنیورس</title>
+    <title xml:lang="en">Ben 10: Omniverse</title>
+    <sub-title xml:lang="fa">مهمانی هیولایی دیوانه‌وار</sub-title>
+    <desc xml:lang="fa">یک سال پس از نبرد نهایی، بن تنیسن ۱۶ ساله با اومنی‌ترکس کامل و تازه‌اش باید با دشمنان جدید روبه‌رو شود.</desc>
+    <category xml:lang="fa">سریال انیمیشن</category>
+    <date xml:lang="en">2014</date>
+    <episode-num system="onscreen">S05E06</episode-num>
+    <rating>
+      <value>8.2</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/Re9I5tauOspaJxYCIqRqavKT4F.jpg" />
+  </programme>
+  <programme start="20261202211500 +0000" stop="20261202214500 +0000" channel="medical">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202211700 +0000" stop="20261202213000 +0000" channel="China">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202211700 +0000" stop="20261202220000 +0000" channel="docs">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202212200 +0000" stop="20261202213000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202212800 +0000" stop="20261202220000 +0000" channel="reality">
     <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202213000 +0000" stop="20261202214300 +0000" channel="China">
+    <title xml:lang="fa">تجدید دیدار در گذر زمان</title>
+    <title xml:lang="en">Reunion Across Time</title>
+    <sub-title xml:lang="fa">قسمت ۵</sub-title>
+    <desc xml:lang="fa">پس از کشتار ۳۰۰ هزار نفر در حمله بای‌چی به یینگ، چو لی برای بازگرداندن زمان می‌جنگد اما کشته می‌شود. او و سونگ زی‌یوان ۴۹ روز به گذشته برمی‌گردند و برای جلوگیری از فاجعه و کشف پیوندشان در زندگی پیشین، ناچارند با هم متحد شوند.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2026</date>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <rating>
+      <value>10</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" />
+  </programme>
+  <programme start="20261202213000 +0000" stop="20261203000000 +0000" channel="Podcast">
+    <title xml:lang="fa">بازگشت جنسن هوانگ، GTA VI و جنجال برند رودِ هیلی بیبر</title>
+    <title xml:lang="en">Jensen Huang Returns, GTA VI &amp; Hailey Bieber’s Rhode Rage</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=1rponSUD1L8</desc>
+    <category xml:lang="fa">تاک‌شو</category>
+  </programme>
+  <programme start="20261202213000 +0000" stop="20261202230800 +0000" channel="cinema">
+    <title xml:lang="fa">مرغ دریایی</title>
+    <title xml:lang="en">The Seagull</title>
+    <desc xml:lang="fa">در عمارتی کنار دریاچه، مثلث عشقی میان ایرینا، دیوای افسانه‌ای، معشوقش بوریس و نینا، دختر جوان و معصوم، شکل می‌گیرد.</desc>
+    <category xml:lang="fa">فیلم سینمایی</category>
+    <date xml:lang="en">2018</date>
+    <rating>
+      <value>5.8</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/6nVjSIUScmDScEEfnc7i0eSBthc.jpg" />
+  </programme>
+  <programme start="20261202213000 +0000" stop="20261202214100 +0000" channel="junior">
+    <title xml:lang="fa">مستر بین</title>
+    <title xml:lang="en">Mr. Bean</title>
+    <desc xml:lang="fa">ماجراهای روزمره و پرفرازونشیب آقای بینِ تنها، ساده‌دل اما زیرک، که با کمک دوست همیشگی‌اش تدی از یک دردسر به دردسر بعدی می‌افتد و برای ساده‌ترین مشکلات، راه‌حل‌های عجیب و پیچیده پیدا می‌کند.</desc>
+    <category xml:lang="fa">سریال انیمیشن</category>
+    <date xml:lang="en">2002</date>
+    <rating>
+      <value>6.9</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg" />
+  </programme>
+  <programme start="20261202213000 +0000" stop="20261202223000 +0000" channel="plus">
+    <title xml:lang="fa">ژاکت زردها</title>
+    <title xml:lang="en">Yellowjackets</title>
+    <sub-title xml:lang="fa">دایرهٔ کامل</sub-title>
+    <desc xml:lang="fa">داستان گروهی از دختران فوتبالیست دبیرستانی است که پس از سقوط هواپیما در بیابان‌های دورافتاده شمال، برای بقا می‌جنگند و به‌تدریج از یک تیم منسجم به قبیله‌هایی وحشی فرو می‌پاشند؛ ۲۵ سال بعد، زخم‌های آن فاجعه هنوز زندگی‌شان را شکل می‌دهد.</desc>
+    <category xml:lang="fa">انیمه</category>
+    <date xml:lang="en">2025</date>
+    <episode-num system="onscreen">S03E10</episode-num>
+    <rating>
+      <value>7.4</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg" />
+  </programme>
+  <programme start="20261202214000 +0000" stop="20261202220000 +0000" channel="turkey">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202214100 +0000" stop="20261202220000 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202214300 +0000" stop="20261202223000 +0000" channel="China">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202214500 +0000" stop="20261202223500 +0000" channel="family">
+    <title xml:lang="fa">چرخ زمان</title>
+    <title xml:lang="en">The Wheel of Time</title>
+    <desc xml:lang="fa">دربارهٔ زنی به نام موارین از سازمان آیس سدای است، که با گروهی از افرادی سفر می‌کند که معتقد به تناسخ شخصی هستند که موجب نجات یا نابودی بشریت خواهد شد.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2021</date>
+    <episode-num system="onscreen">S02E04</episode-num>
+    <rating>
+      <value>7.2</value>
+    </rating>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68345.20261120-001842.jpg" />
+  </programme>
+  <programme start="20261202214500 +0000" stop="20261202222800 +0000" channel="medical">
+    <title xml:lang="fa">تیم پزشکی شیکاگو</title>
+    <title xml:lang="en">Chicago Med</title>
+    <sub-title xml:lang="fa">داستان‌هایی که برای خودمان می‌گوییم</sub-title>
+    <desc xml:lang="fa">سفری پرتنش و احساسی در دل هرج‌ومرج یک بیمارستان شلوغ شهری و تیمی از پزشکان شجاع که آن را سرپا نگه می‌دارند؛ آن‌ها با پرونده‌های تازه و الهام‌گرفته از رویدادهای روز روبه‌رو می‌شوند و میان آشوب اورژانس، رابطه‌هایی پرشور می‌سازند.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2024</date>
+    <episode-num system="onscreen">S10E19</episode-num>
+    <rating>
+      <value>8.3</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" />
+  </programme>
+  <programme start="20261202214500 +0000" stop="20261202223000 +0000" channel="series">
+    <title xml:lang="fa">۹۱۱</title>
+    <title xml:lang="en">9-1-1</title>
+    <desc xml:lang="fa">داستان نیروهای موقعیت‌های ویژه که سریعاً و به‌عنوان اولین واحد به موقعیت اعزام می‌شوند تا با بدترین و وخیم‌ترین وضعیت‌ها دست و پنجه نرم کنند.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2018</date>
+    <episode-num system="onscreen">S07E06</episode-num>
+    <rating>
+      <value>7.3</value>
+    </rating>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-52767.20260826-101409.jpg" />
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="docs">
+    <title xml:lang="fa">تشخیص اشتباه من</title>
+    <title xml:lang="en">My Misdiagnosis</title>
+    <sub-title xml:lang="fa">ویتنی و کلی</sub-title>
+    <desc xml:lang="fa">در هر قسمت، دو بیمار از تجربه تشخیص اشتباه و نجات جانشان با گرفتن نظر دوم می‌گویند. این برنامه با بازسازی و نظر کارشناسان، مردم را تشویق می‌کند اگر حالشان خوب نیست، حتماً نظر دوم یا سوم بگیرند.</desc>
+    <category xml:lang="fa">مجموعه مستند</category>
+    <date xml:lang="en">2021</date>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <icon src="https://image.tmdb.org/t/p/w300/zGTHe94xlS0bY3XzcyeM7R9rRtM.jpg" />
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261202222300 +0000" channel="junior">
+    <title xml:lang="fa">نگهبان شیر</title>
+    <title xml:lang="en">The Lion Guard</title>
+    <sub-title xml:lang="fa">بازگشت به سرزمینِ غرور</sub-title>
+    <desc xml:lang="fa">کایون، پسر سیمبا، گروهی از حیوانات را گرد هم می‌آورد تا از سرزمین‌های پراید محافظت کنند؛ نگهبانان شیر.</desc>
+    <category xml:lang="fa">سریال انیمیشن</category>
+    <date xml:lang="en">2019</date>
+    <episode-num system="onscreen">S03E19</episode-num>
+    <rating>
+      <value>7.6</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/AtDL8ZrOZxW1jakT2R3LcMdLvQD.jpg" />
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261202230400 +0000" channel="korea">
+    <title xml:lang="fa">دکتر ایکس</title>
+    <title xml:lang="en">Doctor X: Mafia in White</title>
+    <sub-title xml:lang="fa">قسمت ۵</sub-title>
+    <desc xml:lang="fa">در بیمارستانی آلوده به غرور و فساد، جراحی مرموز و نابغه وارد می‌شود و با وجود مخالفت‌های شدید، سراغ پرونده‌های تقریباً ناممکن می‌رود.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2026</date>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <rating>
+      <value>8.5</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/nDDVzQfv95PGwj9nV2fJvUrkcvU.jpg" />
   </programme>
   <programme start="20261202220000 +0000" stop="20261202224200 +0000" channel="reality">
     <title xml:lang="fa">محو کردن</title>
@@ -1012,8 +959,99 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/eU9W6rliGjyyPFndxVaugCzKaId.jpg" />
   </programme>
+  <programme start="20261202220000 +0000" stop="20261202231500 +0000" channel="turkey">
+    <title xml:lang="fa">بهار</title>
+    <title xml:lang="en">Bahar</title>
+    <sub-title xml:lang="fa">قسمت ۳۲</sub-title>
+    <desc xml:lang="fa">بهار برای همسر و فرزندانش از حرفه پزشکی‌اش گذشت، اما سال‌ها نادیده گرفته شد. وقتی بیماری ناگهانی او را تا مرز مرگ می‌برد، می‌فهمد خانواده‌اش چقدر کم قدرش را می‌دانند. پس از نجات، به زندگی برمی‌گردد، دوباره پزشک می‌شود، با رازهای شوهرش روبه‌رو می‌شود و خودش را از نو پیدا می‌کند.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2024</date>
+    <episode-num system="onscreen">S02E41</episode-num>
+    <rating>
+      <value>6.3</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" />
+  </programme>
+  <programme start="20261202222300 +0000" stop="20261203011500 +0000" channel="junior">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202222800 +0000" stop="20261202230000 +0000" channel="medical">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202223000 +0000" stop="20261202231600 +0000" channel="China">
+    <title xml:lang="fa">پادشاه کمدی</title>
+    <title xml:lang="en">King of Comedy</title>
+    <sub-title xml:lang="fa">قسمت سیزدهم</sub-title>
+    <desc xml:lang="fa">دختری پرشور از روستا با هم‌پیمانی بی‌میل، در هفت روزِ آخر برای نجات زادگاه ساحلی‌شان از تخریب می‌جنگد؛ میان دردسرهای وایرال، دعوای کپی‌رایت و خرابکاری روستای رقیب، کم‌کم عشق هم میانشان جوانه می‌زند.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2026</date>
+    <episode-num system="onscreen">S01E13</episode-num>
+    <rating>
+      <value>6.5</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/dnzBSFuqgLjP8pyuWEvnQpF322c.jpg" />
+  </programme>
+  <programme start="20261202223000 +0000" stop="20261202233000 +0000" channel="Voyage">
+    <title xml:lang="fa">ماجراجویی در طبیعت با بیر گریلز</title>
+    <title xml:lang="en">Running Wild with Bear Grylls</title>
+    <desc xml:lang="fa">بیر گریلز همراه با چهره های مشهور راهی برخی از دورافتاده ترین و خشن ترین نقاط جهان می شود تا در سفرهایی پرخطر با شرایط سخت، مسیرهای دشوار و چالش های بقا روبه رو شوند و توان جسمی و روحی خود را به آزمون بگذارند ...</desc>
+    <category xml:lang="fa">رئالیتی شو</category>
+    <date xml:lang="en">2014</date>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <rating>
+      <value>6.9</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/Au3cmwMLwmlvqe8a611Z0KYZ0Ho.jpg" />
+  </programme>
+  <programme start="20261202223000 +0000" stop="20261202231500 +0000" channel="comedy">
+    <title xml:lang="fa">کوچه آقاقیا</title>
+    <title xml:lang="en">Kooche Aghaghia</title>
+    <sub-title xml:lang="fa">قسمت ۲۸</sub-title>
+    <desc xml:lang="fa">این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2016</date>
+    <episode-num system="onscreen">S01E22</episode-num>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" />
+  </programme>
+  <programme start="20261202223000 +0000" stop="20261203011500 +0000" channel="plus">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202223000 +0000" stop="20261202230000 +0000" channel="series">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202223500 +0000" stop="20261202230000 +0000" channel="family">
+    <title xml:lang="fa">​</title>
+  </programme>
   <programme start="20261202224200 +0000" stop="20261202230000 +0000" channel="reality">
     <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202230000 +0000" stop="20261202233000 +0000" channel="docs">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202230000 +0000" stop="20261203000000 +0000" channel="family">
+    <title xml:lang="fa">وان پیس</title>
+    <title xml:lang="en">One Piece</title>
+    <desc xml:lang="fa">در دنیای دریانوردی، یک کاپیتان دزد دریایی جوان به همراه خدمه خود برای رسیدن به عنوان پادشاه دزدان دریایی و کشف گنج اسطوره ای معروف به "One Piece" حرکت می کند</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2026</date>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>8.5</value>
+    </rating>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-69985.20261130-132103.jpg" />
+  </programme>
+  <programme start="20261202230000 +0000" stop="20261202234300 +0000" channel="medical">
+    <title xml:lang="fa">نیو آمستردام</title>
+    <title xml:lang="en">New Amsterdam</title>
+    <sub-title xml:lang="fa">کار ناتمام</sub-title>
+    <desc xml:lang="fa">مدیر پزشکی تازه با شکستن قوانین می‌خواهد قدیمی‌ترین بیمارستان دولتی آمریکا را از بحران نجات دهد. مکس گودوین با شعار «چطور می‌توانم کمک کنم؟» می‌کوشد بوروکراسی را کنار بزند، مراقبت عالی بدهد و به این بیمارستان فراموش‌شده جان تازه‌ای ببخشد.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2021</date>
+    <episode-num system="onscreen">S04E17</episode-num>
+    <rating>
+      <value>8.3</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/jsH4AeGZn5Q6h314A3OTUHKxHhR.jpg" />
   </programme>
   <programme start="20261202230000 +0000" stop="20261203004000 +0000" channel="reality">
     <title xml:lang="fa">اجرای زنده کینگ گنو در توکیو دوم</title>
@@ -1025,21 +1063,6 @@
       <value>7.2</value>
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/Xy5P0M5il64DBeapjeTx5r9eEA.jpg" />
-  </programme>
-  <programme start="20261202214500 +0000" stop="20261202223000 +0000" channel="series">
-    <title xml:lang="fa">۹۱۱</title>
-    <title xml:lang="en">9-1-1</title>
-    <desc xml:lang="fa">داستان نیروهای موقعیت‌های ویژه که سریعاً و به‌عنوان اولین واحد به موقعیت اعزام می‌شوند تا با بدترین و وخیم‌ترین وضعیت‌ها دست و پنجه نرم کنند.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2018</date>
-    <episode-num system="onscreen">S07E06</episode-num>
-    <rating>
-      <value>7.3</value>
-    </rating>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-52767.20260826-101409.jpg" />
-  </programme>
-  <programme start="20261202223000 +0000" stop="20261202230000 +0000" channel="series">
-    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202230000 +0000" stop="20261202234300 +0000" channel="series">
     <title xml:lang="fa">فلش</title>
@@ -1054,37 +1077,56 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/uDnx0j18nFM4JFLMviF3GK1biTF.jpg" />
   </programme>
-  <programme start="20261202203000 +0000" stop="20261202214000 +0000" channel="turkey">
-    <title xml:lang="fa">ولیعهد</title>
-    <title xml:lang="en">Crown Prince</title>
-    <sub-title xml:lang="fa">قسمت ۹</sub-title>
-    <desc xml:lang="fa">زلفیکار کارسلی که قدرتش در ترمینال رو به افول است، به‌دنبال وارثی به‌جای پسرش می‌گردد و با تیمور، تعمیرکاری آواره و بدهکار، روبه‌رو می‌شود. این دیدار زندگی همه را زیرورو می‌کند؛ تیمور با هویت زافر وارد می‌شود و ناچار نقش همسر ریحان را هم بازی می‌کند، اما این بازی کم‌کم به عشقی واقعی در دل دروغ‌ها...</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2025</date>
-    <episode-num system="onscreen">S01E09</episode-num>
-    <rating>
-      <value>8.6</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w300/7kc0Mr2bRCpzIexZqq0ALnamvvY.jpg" />
-  </programme>
-  <programme start="20261202214000 +0000" stop="20261202220000 +0000" channel="turkey">
+  <programme start="20261202230400 +0000" stop="20261202233000 +0000" channel="korea">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202220000 +0000" stop="20261202231500 +0000" channel="turkey">
-    <title xml:lang="fa">بهار</title>
-    <title xml:lang="en">Bahar</title>
-    <sub-title xml:lang="fa">قسمت ۳۲</sub-title>
-    <desc xml:lang="fa">بهار برای همسر و فرزندانش از حرفه پزشکی‌اش گذشت، اما سال‌ها نادیده گرفته شد. وقتی بیماری ناگهانی او را تا مرز مرگ می‌برد، می‌فهمد خانواده‌اش چقدر کم قدرش را می‌دانند. پس از نجات، به زندگی برمی‌گردد، دوباره پزشک می‌شود، با رازهای شوهرش روبه‌رو می‌شود و خودش را از نو پیدا می‌کند.</desc>
-    <category xml:lang="fa">مجموعه تلویزیونی</category>
-    <date xml:lang="en">2024</date>
-    <episode-num system="onscreen">S02E41</episode-num>
-    <rating>
-      <value>6.3</value>
-    </rating>
-    <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" />
+  <programme start="20261202230800 +0000" stop="20261202234500 +0000" channel="cinema">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202231500 +0000" stop="20261202234500 +0000" channel="comedy">
+    <title xml:lang="fa">​</title>
   </programme>
   <programme start="20261202231500 +0000" stop="20261202233000 +0000" channel="turkey">
     <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202231600 +0000" stop="20261202233000 +0000" channel="China">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202233000 +0000" stop="20261203000900 +0000" channel="China">
+    <title xml:lang="fa">ملاقات با شما</title>
+    <title xml:lang="en">Meeting You</title>
+    <sub-title xml:lang="fa">آشنایی با تو</sub-title>
+    <desc xml:lang="fa">عشق غیرمنتظره‌ای میان نابغه‌ای گوشه‌گیر و دختری پرشور و اجتماعی شکل می‌گیرد و مرزهای ارتباط و رفاقت را به چالش می‌کشد.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2020</date>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>7.7</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" />
+  </programme>
+  <programme start="20261202233000 +0000" stop="20261202234500 +0000" channel="Voyage">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261202233000 +0000" stop="20261203003000 +0000" channel="docs">
+    <title xml:lang="fa">اسلاید</title>
+    <desc xml:lang="fa">هر قاب عکس قصه‌ای دارد</desc>
+    <category xml:lang="fa">برنامه تلویزیونی</category>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-67448.20261129-224605.jpg" />
+  </programme>
+  <programme start="20261202233000 +0000" stop="20261203003400 +0000" channel="korea">
+    <title xml:lang="fa">منو به وجد بیار</title>
+    <title xml:lang="en">Love in Disguise</title>
+    <sub-title xml:lang="fa">قسمت اول</sub-title>
+    <desc xml:lang="fa">یی‌جون، وارث گروه تائه‌کانگ، مظنون اصلی یک قتل تکان‌دهنده است. جائه‌هی برای کشف حقیقت با هویتی پنهان به او نزدیک می‌شود، اما هرچه به رازها نزدیک‌تر می‌شوند، عشقشان هم عمیق‌تر می‌شود؛ آیا می‌توانند با این همه دروغ و خطر، به هم برسند؟</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2026</date>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>8.8</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/c9DEtqCDZBPL9i06WmbDrcndrBy.jpg" />
   </programme>
   <programme start="20261202233000 +0000" stop="20261203001500 +0000" channel="turkey">
     <title xml:lang="fa">خانواده</title>
@@ -1099,25 +1141,67 @@
     </rating>
     <icon src="https://image.tmdb.org/t/p/w300/o1FRgsUSD0mqrmwZtCDtGmZbCh3.jpg" />
   </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="Rap">
+  <programme start="20261202234300 +0000" stop="20261203011500 +0000" channel="medical">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="folk">
+  <programme start="20261202234300 +0000" stop="20261203011500 +0000" channel="series">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="iranian">
+  <programme start="20261202234500 +0000" stop="20261203011500 +0000" channel="Voyage">
+    <title xml:lang="fa">فیلیپینِ ناشناخته</title>
+    <title xml:lang="en">UNSEEN PHILIPPINES</title>
+    <desc xml:lang="fa">https://www.youtube.com/watch?v=EyYOJ4EL_EE</desc>
+    <category xml:lang="fa">فیلم مستند</category>
+  </programme>
+  <programme start="20261202234500 +0000" stop="20261202235500 +0000" channel="cinema">
+    <title xml:lang="fa">فصل گمشده بیل را بکش: انتقام یاکی</title>
+    <title xml:lang="en">Kil Bill The Lost Chapter: Yuki's Revenge</title>
+    <desc xml:lang="fa">کوئنتین تارانتینو سال‌ها پیش رؤیای فصلی از Kill Bill به نام «انتقام یوکی» را داشت که هرگز روی پرده نرفت؛ حالا پس از بیش از بیست سال، او و اپیک این داستان را در فورتنایت زنده کرده‌اند.</desc>
+    <category xml:lang="fa">فیلم کوتاه</category>
+    <date xml:lang="en">2025</date>
+    <rating>
+      <value>6.1</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/x14YpgJ9Z77vufopLaPGDFSftcM.jpg" />
+  </programme>
+  <programme start="20261202234500 +0000" stop="20261203000400 +0000" channel="comedy">
+    <title xml:lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title xml:lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <sub-title xml:lang="fa">خانه‌ای از هم‌گسیخته</sub-title>
+    <desc xml:lang="fa">Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.</desc>
+    <category xml:lang="fa">مجموعه تلویزیونی</category>
+    <date xml:lang="en">2024</date>
+    <episode-num system="onscreen">S01E10</episode-num>
+    <rating>
+      <value>8</value>
+    </rating>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" />
+  </programme>
+  <programme start="20261202235500 +0000" stop="20261203011500 +0000" channel="cinema">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="music">
+  <programme start="20261203000000 +0000" stop="20261203011500 +0000" channel="Podcast">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="nostalgia">
+  <programme start="20261203000000 +0000" stop="20261203011500 +0000" channel="family">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="setmix">
+  <programme start="20261203000400 +0000" stop="20261203011500 +0000" channel="comedy">
     <title xml:lang="fa">​</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261203011500 +0000" channel="travel">
+  <programme start="20261203000900 +0000" stop="20261203011500 +0000" channel="China">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261203001500 +0000" stop="20261203011500 +0000" channel="turkey">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261203003000 +0000" stop="20261203011500 +0000" channel="docs">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261203003400 +0000" stop="20261203011500 +0000" channel="korea">
+    <title xml:lang="fa">​</title>
+  </programme>
+  <programme start="20261203004000 +0000" stop="20261203011500 +0000" channel="reality">
     <title xml:lang="fa">​</title>
   </programme>
 </tv>
