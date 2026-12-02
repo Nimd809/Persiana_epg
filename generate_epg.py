@@ -123,7 +123,7 @@ def main():
             title = ET.SubElement(filler, "title")
             title.set("{http://www.w3.org/XML/1998/namespace}lang", "fa")
             title.text = PLACEHOLDER_TITLE
-            tv.insert(tv.index(following[2]), filler)
+            tv.insert(list(tv).index(following[2]), filler)
             placeholders += 1
 
     if emitted < 1:
