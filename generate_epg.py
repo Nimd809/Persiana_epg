@@ -64,6 +64,16 @@ def main():
         if logo and str(logo).startswith("http"):
             ET.SubElement(node, "icon", {"src": str(logo)})
 
+    # MBC Persia is present in the playlist, but the upstream XML feed has no real schedule for it.
+    # Add its channel identity so IPTV clients can match the playlist entry; it will receive
+    # the standard invisible placeholder because no programme data is available.
+    mbc_id = "MBC.Persia.ir"
+    if mbc_id not in known:
+        mbc = ET.SubElement(tv, "channel", {"id": mbc_id})
+        add_text(mbc, "display-name", "MBC Persia", "en")
+        add_text(mbc, "display-name", "ام‌بی‌سی پرشیا", "fa")
+        known.add(mbc_id)
+
     emitted = 0
     placeholders = 0
     populated_channels = set()
