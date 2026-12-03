@@ -5,6 +5,7 @@ import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -13,9 +14,12 @@ OUT = Path("epg.xml")
 IRAN_TZ = timezone(timedelta(hours=3, minutes=30))
 
 
-def xmltv_time(value, output_tz=IRAN_TZ):
-    """Write Iran wall-clock digits, tagged +0000 for PVR Live configured to London."""
-    return datetime.fromtimestamp(int(value), tz=output_tz).strftime("%Y%m%d%H%M%S +0000")
+SOURCE_TZ = ZoneInfo("Europe/London")  # Validate the upstream API clock.
+
+
+def xmltv_time(value):
+    """Render XMLTV timestamps in the original Iran-local +0330 format."""
+    return datetime.fromtimestamp(int(value), tz=IRAN_TZ).strftime("%Y%m%d%H%M%S +0330")
 
 
 def parse_xmltv_timestamp(value):
@@ -30,7 +34,7 @@ def parse_xmltv_timestamp(value):
     return int(parsed.astimezone(timezone.utc).timestamp())
 
 
-def normalize_rows(rows, output_tz=timezone.utc):
+def normalize_rows(rows, output_tz=IRAN_TZ):
     """Sort programmes, remove exact duplicates, and resolve overlaps deterministically."""
     ordered = sorted(rows, key=lambda row: (row[0], row[1]))
     clean, seen = [], set()
@@ -62,19 +66,32 @@ def normalize_rows(rows, output_tz=timezone.utc):
     return clean
 
 
-def parse_persiana_api_timestamps(item):
-    """Use API Unix seconds as canonical instants; never infer a source timezone."""
-    try:
-        start_ts = int(item["startsAt"])
-        end_ts = int(item["endsAt"])
-    except (KeyError, TypeError, ValueError, OverflowError) as exc:
-        raise ValueError("Missing or invalid Unix timestamps") from exc
-    if start_ts <= 0 or end_ts <= start_ts:
-        raise ValueError("Invalid API programme interval")
-    if start_ts > 100_000_000_000 or end_ts > 100_000_000_000:
-        raise ValueError("API timestamps must be Unix seconds, not milliseconds")
-    return start_ts, end_ts
+def parse_persiana_api_timestamps(item, schedule_date):
+    """Validate API Unix timestamps against its London-local date and minute fields."""
+    day = datetime.strptime(str(schedule_date), "%Y-%m-%d").date()
+    start_minute = int(item["start"])
+    end_minute = int(item["end"])
+    start_ts = int(item["startsAt"])
+    end_ts = int(item["endsAt"])
 
+    if start_minute < 0 or end_minute < 0:
+        raise ValueError("Invalid API minute range")
+    if end_minute <= start_minute:
+        end_minute += 1440
+    if end_minute <= start_minute:
+        raise ValueError("Invalid API programme duration")
+
+    expected_start = datetime.combine(day, datetime.min.time()) + timedelta(minutes=start_minute)
+    expected_end = datetime.combine(day, datetime.min.time()) + timedelta(minutes=end_minute)
+    actual_start = datetime.fromtimestamp(start_ts, SOURCE_TZ).replace(tzinfo=None)
+    actual_end = datetime.fromtimestamp(end_ts, SOURCE_TZ).replace(tzinfo=None)
+
+    if actual_start != expected_start or actual_end != expected_end:
+        raise ValueError("API date/minute fields do not match Unix timestamps "
+                         f"(expected {expected_start}–{expected_end}, got {actual_start}–{actual_end})")
+    if end_ts <= start_ts:
+        raise ValueError("API programme ends before it starts")
+    return start_ts, end_ts
 
 def add_text(parent, tag, value, lang="fa"):
     if value is None:
@@ -129,8 +146,7 @@ def main():
     if data.get("stale") is True:
         raise RuntimeError("Persiana API marks this schedule as stale; keeping previous epg.xml")
     schedule_date = data.get("date")
-    if schedule_date is not None:
-        datetime.strptime(str(schedule_date), "%Y-%m-%d")
+    datetime.strptime(str(schedule_date), "%Y-%m-%d")
 
     channels = data.get("channels") or []
     epg = data["epg"]
@@ -213,7 +229,7 @@ def main():
         channel_programmes = []
         for item in items:
             try:
-                start, end = parse_persiana_api_timestamps(item)
+                start, end = parse_persiana_api_timestamps(item, schedule_date)
                 accepted_api_items += 1
                 if end <= now_ts:
                     continue
