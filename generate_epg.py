@@ -284,9 +284,9 @@ def main():
         end_ts = parse_xmltv_timestamp(node.get("stop"))
         if end_ts <= start_ts:
             raise RuntimeError(f"Invalid programme interval for {channel_id}")
-        if not re.fullmatch(r"\d{14} \+0000", node.get("start", "")):
+        if not re.fullmatch(r"\d{14} \+0330", node.get("start", "")):
             raise RuntimeError(f"Programme start is not encoded for London-configured PVR Live: {channel_id}")
-        if not re.fullmatch(r"\d{14} \+0000", node.get("stop", "")):
+        if not re.fullmatch(r"\d{14} \+0330", node.get("stop", "")):
             raise RuntimeError(f"Programme stop is not encoded for London-configured PVR Live: {channel_id}")
         by_channel.setdefault(channel_id, []).append((start_ts, end_ts))
     for channel_id, intervals in by_channel.items():
