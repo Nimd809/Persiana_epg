@@ -17,9 +17,9 @@ IRAN_TZ = timezone(timedelta(hours=3, minutes=30))
 SOURCE_TZ = ZoneInfo("Europe/London")  # Validate the upstream API clock.
 
 
-def xmltv_time(value):
+def xmltv_time(value, output_tz=IRAN_TZ):
     """Render XMLTV timestamps in the original Iran-local +0330 format."""
-    return datetime.fromtimestamp(int(value), tz=IRAN_TZ).strftime("%Y%m%d%H%M%S +0330")
+    return datetime.fromtimestamp(int(value), tz=output_tz).strftime("%Y%m%d%H%M%S +0330")
 
 
 def parse_xmltv_timestamp(value):
