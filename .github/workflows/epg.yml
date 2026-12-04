@@ -1,11 +1,7 @@
 name: Build and publish Persiana EPG
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: "*/15 * * * *"
 
 permissions:
   contents: write
