@@ -1,0 +1,42 @@
+name: Build Persiana EPG from upstream API
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: persiana-api-epg
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependency
+        run: python -m pip install requests
+      - name: Generate EPG using upstream Persiana project
+        run: python generate_persiana.py
+      - name: Publish generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg.xml epg.xml.gz persiana.m3u
+          if git diff --cached --quiet; then
+            echo "EPG is unchanged"
+          else
+            git commit -m "Update Persiana EPG from upstream API"
+            git push origin HEAD:main
+          fi
