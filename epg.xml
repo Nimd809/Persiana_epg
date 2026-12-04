@@ -4501,10 +4501,10 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261205003000 +0000" stop="20261205034700 +0000" channel="fight">
-    <title lang="fa">موی تای وان چمپیونشیپ</title>
-    <title lang="en">موی تای وان چمپیونشیپ</title>
-    <desc lang="fa">[زبان اصلی] https://m.youtube.com/watch?v=T3yglbAoE9A&amp;pp=ygUQb25lIGNoYW1waW9uc2hpcA%3D%3D&amp;ra=m</desc>
+  <programme start="20261205163000 +0000" stop="20261205171500 +0000" channel="fight">
+    <title lang="fa">پشت پرده معبد شائولین </title>
+    <title lang="en">پشت پرده معبد شائولین </title>
+    <desc lang="fa">[زبان اصلی] https://m.youtube.com/watch?v=brACZ4VhdMU&amp;pp=ygUHS3VuZyBmdQ%3D%3D&amp;ra=m</desc>
     <rating>
       <value>1.0</value>
     </rating>
@@ -5381,7 +5381,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261205220000 +0000" stop="20261205224900 +0000" channel="reality">
     <title lang="fa">بیشتر زنده بودن</title>
     <title lang="en">Outlast</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/hZLXQs2Mtrun7OwC03cCokZSLRQ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/t20juC6GSxuGLQW8io6aM9PCXAc.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس اختصاصی] در طبیعت وحشی و یخ‌زده آلاسکا، ۱۶ بقاگر برای بردن جایزه‌ای بزرگ رقابت می‌کنند؛ اما برای پیروزی باید از گرگ‌های تنها به یک تیم واقعی تبدیل شوند.</desc>
     <sub-title lang="fa">آتش. آب. شعله.</sub-title>
@@ -5712,109 +5712,145 @@ https://www.imdb.com/title/tt3816666/</desc>
     </credits>
     <category lang="fa">گفتگو محور</category>
   </programme>
-  <programme start="20261206013000 +0000" stop="20261206021500 +0000" channel="Voyage">
-    <title lang="fa">سفر به 50 ایالت در 50 روز (روز نهم)</title>
-    <title lang="en">I Visited 50 States in 50 Days (Day 9)</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=n1JbUJLUZks</desc>
+  <programme start="20261206093000 +0000" stop="20261206111500 +0000" channel="Podcast">
+    <title lang="fa">آخرین ماموت‌ها</title>
+    <title lang="en">The Last of the Mammoths</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=T_BHt5RGYuc</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
-      <actor>Ryan Trahan</actor>
+      <actor>The Rest Is History</actor>
     </credits>
-    <date>2026</date>
-    <category lang="fa">مستند</category>
+    <category lang="fa">گفتگو محور</category>
   </programme>
-  <programme start="20261206021500 +0000" stop="20261206030000 +0000" channel="Voyage">
-    <title lang="fa">اقامت در گران‌ترین هتل دبی | برج‌العرب</title>
-    <title lang="en">I Stayed at the Most Expensive Hotel in Dubai | Burj Al Arab</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=jmX9O7fS1Ls</desc>
+  <programme start="20261206111500 +0000" stop="20261206124500 +0000" channel="Podcast">
+    <title lang="fa">واکنش یک تاریخ‌نگار باستان به حماسه ادیسه</title>
+    <title lang="en">Ancient Historian Reacts to The Odyssey</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=wmhHVcXeqzs</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
-      <actor>Brett Conti</actor>
+      <actor>EXP</actor>
     </credits>
-    <category lang="fa">مستند</category>
+    <category lang="fa">گفتگو محور</category>
   </programme>
-  <programme start="20261206030000 +0000" stop="20261206063000 +0000" channel="Voyage">
-    <title lang="fa">کولمار، فرانسه | پایتخت کریسمس</title>
-    <title lang="en">Colmar, France | If Christmas Had a Capital, This Would Be It</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=swGzYmRGHhI</desc>
+  <programme start="20261206124500 +0000" stop="20261206150000 +0000" channel="Podcast">
+    <title lang="fa">طرز فکر یک درصد برتر درباره پیروزی</title>
+    <title lang="en">How the Top 1% Think About Winning</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=px3bOkrXYSU</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
-      <actor>Tourister</actor>
+      <actor>Open Residency</actor>
     </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="Podcast">
+    <title lang="fa">مصائب شیرین</title>
+    <title lang="en">مصائب شیرین</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57336.20260920-204403.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57336.20260920-204403.png" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] پرسش والدین، تجربه کودکان</desc>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <date>1405</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">خانوادگی</category>
+    <category lang="fa">روانشناسی</category>
+  </programme>
+  <programme start="20261206163000 +0000" stop="20261206181500 +0000" channel="Podcast">
+    <title lang="fa">برداشت دوم</title>
+    <title lang="en">برداشت دوم</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-60999.20261013-021748.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-60999.20261013-021748.png" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] روایت پشت صحنه ساخت فیلم از نگاه کارگردان</desc>
+    <episode-num system="onscreen">S01E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <date>1405</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">هنری</category>
+    <category lang="fa">فرهنگی</category>
+  </programme>
+  <programme start="20261206181500 +0000" stop="20261206191500 +0000" channel="Podcast">
+    <title lang="fa">پدرخوانده | مایکل فرانزیز</title>
+    <title lang="en">Mafia/Mob Boss | Michael Franzese</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=RjwnDF2dRgI</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Soft White Underbelly</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261206191500 +0000" stop="20261206213000 +0000" channel="Podcast">
+    <title lang="fa">پیش از هک شدن، این 3 کار را انجام دهید! | رایان «زیرو دی» مونتگمری</title>
+    <title lang="en">Do These 3 Things Before You Get Hacked! | Ryan &quot;0day&quot; Montgomery</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=Uj81Qo15wBc</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>The Diary Of A CEO</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261206213000 +0000" stop="20261206231500 +0000" channel="Podcast">
+    <title lang="fa">آخرین ماموت‌ها</title>
+    <title lang="en">The Last of the Mammoths</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=T_BHt5RGYuc</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>The Rest Is History</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261206231500 +0000" stop="20261207004500 +0000" channel="Podcast">
+    <title lang="fa">واکنش یک تاریخ‌نگار باستان به حماسه ادیسه</title>
+    <title lang="en">Ancient Historian Reacts to The Odyssey</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=wmhHVcXeqzs</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>EXP</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261206223000 +0000" stop="20261206233000 +0000" channel="Voyage">
+    <title lang="fa">هنرِ طبیعت</title>
+    <title lang="en">Moving Art</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/toipfuHBYvQILUvDgWlSAS7LN4W.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/g4YBmzX5yyu9w3oyBIurVcFzMKf.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] لوئی شوارتزبرگ با نگاهی شاعرانه، زیبایی پنهان در اقیانوس‌ها، جنگل‌ها، بیابان‌ها و گل‌ها را به تصویر می‌کشد ...</desc>
+    <episode-num system="onscreen">S03E04</episode-num>
+    <episode-num system="xmltv_ns">2.3.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <date>2014</date>
     <category lang="fa">مستند</category>
   </programme>
-  <programme start="20261206063000 +0000" stop="20261206073000 +0000" channel="Voyage">
-    <title lang="fa">ماجراجویی در طبیعت با بیر گریلز</title>
-    <title lang="en">Running Wild with Bear Grylls</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/p1J0I7uDaWfwCh21ZEOpk27Wpak.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/Au3cmwMLwmlvqe8a611Z0KYZ0Ho.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس اختصاصی] بیر گریلز همراه با چهره های مشهور راهی برخی از دورافتاده ترین و خشن ترین نقاط جهان می شود تا در سفرهایی پرخطر با شرایط سخت، مسیرهای دشوار و چالش های بقا روبه رو شوند و توان جسمی و روحی خود را به آزمون بگذارند ...
-----------
-https://www.imdb.com/title/tt3816666/</desc>
-    <episode-num system="onscreen">S02E01</episode-num>
-    <episode-num system="xmltv_ns">1.0.</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <date>2015</date>
-    <category lang="fa">ماجراجویی</category>
-    <category lang="fa">رئالیتی شو</category>
-    <star-rating system="IMDB">
-      <value>6.9/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261206074500 +0000" stop="20261206093000 +0000" channel="Voyage">
-    <title lang="fa">دیدنی‌ترین مکان‌های جهان که کمتر دیده‌اید</title>
-    <title lang="en">The Most Impressive Places on Earth You Rarely See</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=WCsBDQ9Z_uY</desc>
+  <programme start="20261206233000 +0000" stop="20261207011500 +0000" channel="Voyage">
+    <title lang="fa">ابرسازه‌های چین | شاهکارهای مهندسی از آینده</title>
+    <title lang="en">CHINESE MEGASTRUCTURES | Engineering Wonders That Look Like the Future</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=ttAwxLDzPbk</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
       <actor>Unknown Planet</actor>
-    </credits>
-    <category lang="fa">مستند</category>
-  </programme>
-  <programme start="20261206093000 +0000" stop="20261206101500 +0000" channel="Voyage">
-    <title lang="fa">سفر به 50 ایالت در 50 روز (روز نهم)</title>
-    <title lang="en">I Visited 50 States in 50 Days (Day 9)</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=n1JbUJLUZks</desc>
-    <rating>
-      <value>1.0</value>
-    </rating>
-    <credits>
-      <actor>Ryan Trahan</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="fa">مستند</category>
-  </programme>
-  <programme start="20261206101500 +0000" stop="20261206110000 +0000" channel="Voyage">
-    <title lang="fa">اقامت در گران‌ترین هتل دبی | برج‌العرب</title>
-    <title lang="en">I Stayed at the Most Expensive Hotel in Dubai | Burj Al Arab</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=jmX9O7fS1Ls</desc>
-    <rating>
-      <value>1.0</value>
-    </rating>
-    <credits>
-      <actor>Brett Conti</actor>
-    </credits>
-    <category lang="fa">مستند</category>
-  </programme>
-  <programme start="20261206110000 +0000" stop="20261206143000 +0000" channel="Voyage">
-    <title lang="fa">کولمار، فرانسه | پایتخت کریسمس</title>
-    <title lang="en">Colmar, France | If Christmas Had a Capital, This Would Be It</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=swGzYmRGHhI</desc>
-    <rating>
-      <value>1.0</value>
-    </rating>
-    <credits>
-      <actor>Tourister</actor>
     </credits>
     <category lang="fa">مستند</category>
   </programme>
@@ -6257,6 +6293,14 @@ https://www.imdb.com/title/tt3816666/</desc>
     <star-rating system="IMDB">
       <value>8.5/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261206003000 +0000" stop="20261206011500 +0000" channel="fight">
+    <title lang="fa">پشت پرده معبد شائولین </title>
+    <title lang="en">پشت پرده معبد شائولین </title>
+    <desc lang="fa">[زبان اصلی] https://m.youtube.com/watch?v=brACZ4VhdMU&amp;pp=ygUHS3VuZyBmdQ%3D%3D&amp;ra=m</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
   </programme>
   <programme start="20261206130000 +0000" stop="20261206132500 +0000" channel="junior">
     <title lang="fa">کماندار نوجوان</title>
@@ -7172,7 +7216,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261206220000 +0000" stop="20261206223700 +0000" channel="reality">
     <title lang="fa">بیشتر زنده بودن</title>
     <title lang="en">Outlast</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/hZLXQs2Mtrun7OwC03cCokZSLRQ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/t20juC6GSxuGLQW8io6aM9PCXAc.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس اختصاصی] در طبیعت وحشی و یخ‌زده آلاسکا، ۱۶ بقاگر برای بردن جایزه‌ای بزرگ رقابت می‌کنند؛ اما برای پیروزی باید از گرگ‌های تنها به یک تیم واقعی تبدیل شوند.</desc>
     <sub-title lang="fa">دردِ گرسنگی</sub-title>
@@ -7457,6 +7501,176 @@ https://www.imdb.com/title/tt3816666/</desc>
     <star-rating system="IMDB">
       <value>7.7/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261207004500 +0000" stop="20261207030000 +0000" channel="Podcast">
+    <title lang="fa">طرز فکر یک درصد برتر درباره پیروزی</title>
+    <title lang="en">How the Top 1% Think About Winning</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=px3bOkrXYSU</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Open Residency</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261207030000 +0000" stop="20261207040000 +0000" channel="Podcast">
+    <title lang="fa">مصائب شیرین</title>
+    <title lang="en">مصائب شیرین</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57336.20260920-204403.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57336.20260920-204403.png" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] پرسش والدین، تجربه کودکان</desc>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <date>1405</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">خانوادگی</category>
+    <category lang="fa">روانشناسی</category>
+  </programme>
+  <programme start="20261207043000 +0000" stop="20261207061500 +0000" channel="Podcast">
+    <title lang="fa">برداشت دوم</title>
+    <title lang="en">برداشت دوم</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-60999.20261013-021748.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-60999.20261013-021748.png" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] روایت پشت صحنه ساخت فیلم از نگاه کارگردان</desc>
+    <episode-num system="onscreen">S01E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <date>1405</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">هنری</category>
+    <category lang="fa">فرهنگی</category>
+  </programme>
+  <programme start="20261207061500 +0000" stop="20261207071500 +0000" channel="Podcast">
+    <title lang="fa">پدرخوانده | مایکل فرانزیز</title>
+    <title lang="en">Mafia/Mob Boss | Michael Franzese</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=RjwnDF2dRgI</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Soft White Underbelly</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261207071500 +0000" stop="20261207093000 +0000" channel="Podcast">
+    <title lang="fa">پیش از هک شدن، این 3 کار را انجام دهید! | رایان «زیرو دی» مونتگمری</title>
+    <title lang="en">Do These 3 Things Before You Get Hacked! | Ryan &quot;0day&quot; Montgomery</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=Uj81Qo15wBc</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>The Diary Of A CEO</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261207011500 +0000" stop="20261207020000 +0000" channel="Voyage">
+    <title lang="fa">سفر به 50 ایالت در 50 روز (روز دهم)</title>
+    <title lang="en">I Visited 50 States in 50 Days (Day 10)</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=N9ITNp6gqJY</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Ryan Trahan</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207024500 +0000" channel="Voyage">
+    <title lang="fa">در دل شگفتی باستانی ژاپن | کیوتو</title>
+    <title lang="en">Inside Japan’s Ancient Wonder | Kyoto</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=wqC5FdnfKu0</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Brett Conti</actor>
+    </credits>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261207024500 +0000" stop="20261207034500 +0000" channel="Voyage">
+    <title lang="fa">لندن، انگلستان</title>
+    <title lang="en">London, England</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=pHhgUA2Zv64</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Tourister</actor>
+    </credits>
+    <country lang="fa">04:00</country>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261207063000 +0000" stop="20261207073000 +0000" channel="Voyage">
+    <title lang="fa">هنرِ طبیعت</title>
+    <title lang="en">Moving Art</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/toipfuHBYvQILUvDgWlSAS7LN4W.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/g4YBmzX5yyu9w3oyBIurVcFzMKf.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] لوئی شوارتزبرگ با نگاهی شاعرانه، زیبایی پنهان در اقیانوس‌ها، جنگل‌ها، بیابان‌ها و گل‌ها را به تصویر می‌کشد ...</desc>
+    <episode-num system="onscreen">S03E04</episode-num>
+    <episode-num system="xmltv_ns">2.3.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <date>2014</date>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207091500 +0000" channel="Voyage">
+    <title lang="fa">ابرسازه‌های چین | شاهکارهای مهندسی از آینده</title>
+    <title lang="en">CHINESE MEGASTRUCTURES | Engineering Wonders That Look Like the Future</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=ttAwxLDzPbk</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Unknown Planet</actor>
+    </credits>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261207091500 +0000" stop="20261207100000 +0000" channel="Voyage">
+    <title lang="fa">سفر به 50 ایالت در 50 روز (روز دهم)</title>
+    <title lang="en">I Visited 50 States in 50 Days (Day 10)</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=N9ITNp6gqJY</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Ryan Trahan</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261207100000 +0000" stop="20261207104500 +0000" channel="Voyage">
+    <title lang="fa">در دل شگفتی باستانی ژاپن | کیوتو</title>
+    <title lang="en">Inside Japan’s Ancient Wonder | Kyoto</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=wqC5FdnfKu0</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Brett Conti</actor>
+    </credits>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261207104500 +0000" stop="20261207114500 +0000" channel="Voyage">
+    <title lang="fa">لندن، انگلستان</title>
+    <title lang="en">London, England</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=pHhgUA2Zv64</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Tourister</actor>
+    </credits>
+    <country lang="fa">04:00</country>
+    <category lang="fa">مستند</category>
   </programme>
   <programme start="20261207020000 +0000" stop="20261207035600 +0000" channel="cinema">
     <title lang="fa">شیر یا خط</title>
@@ -9002,7 +9216,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261207220000 +0000" stop="20261207224000 +0000" channel="reality">
     <title lang="fa">بیشتر زنده بودن</title>
     <title lang="en">Outlast</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/hZLXQs2Mtrun7OwC03cCokZSLRQ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/t20juC6GSxuGLQW8io6aM9PCXAc.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس اختصاصی] در طبیعت وحشی و یخ‌زده آلاسکا، ۱۶ بقاگر برای بردن جایزه‌ای بزرگ رقابت می‌کنند؛ اما برای پیروزی باید از گرگ‌های تنها به یک تیم واقعی تبدیل شوند.</desc>
     <sub-title lang="fa">مردِ زخمی</sub-title>
@@ -10510,7 +10724,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261208220000 +0000" stop="20261208224300 +0000" channel="reality">
     <title lang="fa">بیشتر زنده بودن</title>
     <title lang="en">Outlast</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/hZLXQs2Mtrun7OwC03cCokZSLRQ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/t20juC6GSxuGLQW8io6aM9PCXAc.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس اختصاصی] در طبیعت وحشی و یخ‌زده آلاسکا، ۱۶ بقاگر برای بردن جایزه‌ای بزرگ رقابت می‌کنند؛ اما برای پیروزی باید از گرگ‌های تنها به یک تیم واقعی تبدیل شوند.</desc>
     <sub-title lang="fa">شکارِ دزد</sub-title>
@@ -12149,7 +12363,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261209060000 +0000" stop="20261209064300 +0000" channel="reality">
     <title lang="fa">بیشتر زنده بودن</title>
     <title lang="en">Outlast</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/hZLXQs2Mtrun7OwC03cCokZSLRQ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/t20juC6GSxuGLQW8io6aM9PCXAc.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس اختصاصی] در طبیعت وحشی و یخ‌زده آلاسکا، ۱۶ بقاگر برای بردن جایزه‌ای بزرگ رقابت می‌کنند؛ اما برای پیروزی باید از گرگ‌های تنها به یک تیم واقعی تبدیل شوند.</desc>
     <sub-title lang="fa">شکارِ دزد</sub-title>
