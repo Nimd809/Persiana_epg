@@ -2538,7 +2538,7 @@ https://www.imdb.com/title/tt3816666/</desc>
     <title lang="en">Georgie &amp; Mandy's First Marriage</title>
     <icon src="https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.</desc>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانواده‌ی جوانشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
     <sub-title lang="fa">نبردِ بچه‌ها</sub-title>
     <episode-num system="onscreen">S01E16</episode-num>
     <episode-num system="xmltv_ns">0.15.</episode-num>
@@ -11458,14 +11458,32 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261210170000 +0000" stop="20261210180000 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[زیرنویس]</desc>
+  <programme start="20261210170000 +0000" stop="20261210185200 +0000" channel="cinema">
+    <title lang="fa">فرضیهٔ عشق</title>
+    <title lang="en">The Love Hypothesis</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/vfZxVHextAGC70zrNhS8lsROqP1.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] اولیو اسمیت، دانشجوی دکترای زیست‌شناسی، و دکتر آدام کارلسن، استاد مشهور و سخت‌گیر، برای حفظ ظاهر وارد یک رابطهٔ ساختگی می‌شوند؛ اما این تصمیم، تمام نظریه‌های حساب‌شده‌شان دربارهٔ عشق را به هم می‌ریزد.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+17</value>
     </rating>
+    <credits>
+      <director>Claire Scanlon</director>
+      <actor>Lili Reinhart</actor>
+      <actor>Tom Bateman</actor>
+      <actor>Rachel Marsh</actor>
+      <actor>Arty Froushan</actor>
+      <actor>Jaboukie Young-White</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">رمانتیک</category>
+    <star-rating system="IMDB">
+      <value>7.8/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261210191500 +0000" stop="20261210204100 +0000" channel="cinema">
+  <programme start="20261210193000 +0000" stop="20261210205600 +0000" channel="cinema">
     <title lang="fa">صحنهٔ قتل</title>
     <title lang="en">Center Stage for Murder</title>
     <icon src="https://image.tmdb.org/t/p/w1280/khHvOL2YNb57FQcLr7W9xhW8DcV.jpg" width="780" height="439"/>
@@ -12714,14 +12732,32 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261211050000 +0000" stop="20261211060000 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[زیرنویس]</desc>
+  <programme start="20261211050000 +0000" stop="20261211065200 +0000" channel="cinema">
+    <title lang="fa">فرضیهٔ عشق</title>
+    <title lang="en">The Love Hypothesis</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/vfZxVHextAGC70zrNhS8lsROqP1.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] اولیو اسمیت، دانشجوی دکترای زیست‌شناسی، و دکتر آدام کارلسن، استاد مشهور و سخت‌گیر، برای حفظ ظاهر وارد یک رابطهٔ ساختگی می‌شوند؛ اما این تصمیم، تمام نظریه‌های حساب‌شده‌شان دربارهٔ عشق را به هم می‌ریزد.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+17</value>
     </rating>
+    <credits>
+      <director>Claire Scanlon</director>
+      <actor>Lili Reinhart</actor>
+      <actor>Tom Bateman</actor>
+      <actor>Rachel Marsh</actor>
+      <actor>Arty Froushan</actor>
+      <actor>Jaboukie Young-White</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">رمانتیک</category>
+    <star-rating system="IMDB">
+      <value>7.8/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261211071500 +0000" stop="20261211084100 +0000" channel="cinema">
+  <programme start="20261211073000 +0000" stop="20261211085600 +0000" channel="cinema">
     <title lang="fa">صحنهٔ قتل</title>
     <title lang="en">Center Stage for Murder</title>
     <icon src="https://image.tmdb.org/t/p/w1280/khHvOL2YNb57FQcLr7W9xhW8DcV.jpg" width="780" height="439"/>
@@ -12823,16 +12859,35 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.1/10</value>
     </star-rating>
   </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[دوبله]</desc>
+  <programme start="20261211170000 +0000" stop="20261211183400 +0000" channel="cinema">
+    <title lang="fa">گالری‌دار</title>
+    <title lang="en">The Gallerist</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/rUxGujreICpOSF00TxqVbTNoSEA.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] یک گالری‌دار فرصت‌طلب برای نجات حرفه‌اش، جسدی را به‌جای اثر هنری در آرت بازل میامی جا می‌زند و ناخواسته توجه اینفلوئنسرها و پلیس را جلب می‌کند.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+17</value>
     </rating>
+    <credits>
+      <director>Cathy Yan</director>
+      <actor>Natalie Portman</actor>
+      <actor>Jenna Ortega</actor>
+      <actor>Sterling K. Brown</actor>
+      <actor>Daniel Brühl</actor>
+      <actor>Charli xcx</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <country lang="fa">فرانسه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <star-rating system="IMDB">
+      <value>6.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20261211191500 +0000" stop="20261211204000 +0000" channel="cinema">
-    <title lang="fa">سرگذشت ترسناک کریسمسِ ابنیزر اسکروج</title>
-    <title lang="en">Ebenezer Scrooge: A Christmas Carol Horror</title>
+    <title lang="fa">سرگذشت ترسناک کریسمسِ اسکروج</title>
+    <title lang="en">Scrooge: A Christmas Carol Horror</title>
     <icon src="https://image.tmdb.org/t/p/w1280/qRgZvZ1auGg2pWaQdMQtSu0vdik.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/AgmA793SvgZidRwYJvba5MjK3m1.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] روایتی ترسناک از یک داستان کلاسیک؛ وقتی اسکروجِ تاجرِ سنگدل در شب کریسمس با ارواح روبه‌رو می‌شود، باید میان تغییر و رستگاری یا ماندن در بی‌رحمی و سردی یکی را انتخاب کند.</desc>
@@ -14089,16 +14144,35 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.1/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[دوبله]</desc>
+  <programme start="20261212050000 +0000" stop="20261212063400 +0000" channel="cinema">
+    <title lang="fa">گالری‌دار</title>
+    <title lang="en">The Gallerist</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/rUxGujreICpOSF00TxqVbTNoSEA.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] یک گالری‌دار فرصت‌طلب برای نجات حرفه‌اش، جسدی را به‌جای اثر هنری در آرت بازل میامی جا می‌زند و ناخواسته توجه اینفلوئنسرها و پلیس را جلب می‌کند.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+17</value>
     </rating>
+    <credits>
+      <director>Cathy Yan</director>
+      <actor>Natalie Portman</actor>
+      <actor>Jenna Ortega</actor>
+      <actor>Sterling K. Brown</actor>
+      <actor>Daniel Brühl</actor>
+      <actor>Charli xcx</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <country lang="fa">فرانسه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <star-rating system="IMDB">
+      <value>6.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20261212071500 +0000" stop="20261212084000 +0000" channel="cinema">
-    <title lang="fa">سرگذشت ترسناک کریسمسِ ابنیزر اسکروج</title>
-    <title lang="en">Ebenezer Scrooge: A Christmas Carol Horror</title>
+    <title lang="fa">سرگذشت ترسناک کریسمسِ اسکروج</title>
+    <title lang="en">Scrooge: A Christmas Carol Horror</title>
     <icon src="https://image.tmdb.org/t/p/w1280/qRgZvZ1auGg2pWaQdMQtSu0vdik.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/AgmA793SvgZidRwYJvba5MjK3m1.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] روایتی ترسناک از یک داستان کلاسیک؛ وقتی اسکروجِ تاجرِ سنگدل در شب کریسمس با ارواح روبه‌رو می‌شود، باید میان تغییر و رستگاری یا ماندن در بی‌رحمی و سردی یکی را انتخاب کند.</desc>
@@ -14144,12 +14218,31 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212120000 +0000" stop="20261212130000 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[زیرنویس اختصاصی]</desc>
+  <programme start="20261212120000 +0000" stop="20261212133000 +0000" channel="cinema">
+    <title lang="fa">میکائلا</title>
+    <title lang="en">Mikaela</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/wOZvsn941QaQEIZWkeqJLXWPBcD.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/jm6lNbpmKcxX6M0pieaKhP6hs3w.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در شب ششم ژانویه، طوفان برفی بی‌سابقه اسپانیا را فلج می‌کند. در دل این هرج‌ومرج، گروهی سارق خودروی زرهی را می‌ربایند. لئو، پلیس ازکارافتاده‌ای که چیزی برای از دست دادن ندارد، با کمک غیرمنتظره یک زن جوان برای متوقف‌کردن فرار آن‌ها وارد نبردی نفس‌گیر می‌شود.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+13</value>
     </rating>
+    <credits>
+      <director>Daniel Calparsoro</director>
+      <actor>Antonio Resines</actor>
+      <actor>Natalia Azahara</actor>
+      <actor>Roger Casamajor</actor>
+      <actor>Pavel Anton</actor>
+      <actor>Cristina Kovani</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">اسپانیا</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>6.2/10</value>
+    </star-rating>
   </programme>
   <programme start="20261212141500 +0000" stop="20261212160500 +0000" channel="cinema">
     <title lang="fa">دروغ بزرگ</title>
