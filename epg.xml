@@ -4464,10 +4464,11 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261206003000 +0000" stop="20261206011500 +0000" channel="fight">
-    <title lang="fa">پشت پرده معبد شائولین </title>
-    <title lang="en">پشت پرده معبد شائولین </title>
-    <desc lang="fa">[زبان اصلی] https://m.youtube.com/watch?v=brACZ4VhdMU&amp;pp=ygUHS3VuZyBmdQ%3D%3D&amp;ra=m</desc>
+  <programme start="20261206163000 +0000" stop="20261206190700 +0000" channel="fight">
+    <title lang="fa">Bellator MMA</title>
+    <title lang="en">Bellator MMA</title>
+    <icon src="https://image.tmdb.org/t/p/w500/xq6FEEn7FGRZ0S4Rt7YbsFBcSUI.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] https://m.youtube.com/watch?v=UtxXM_3QsdU&amp;ra=m</desc>
     <rating>
       <value>1.0</value>
     </rating>
@@ -5740,106 +5741,140 @@ https://www.imdb.com/title/tt3816666/</desc>
     </credits>
     <category lang="fa">گفتگو محور</category>
   </programme>
-  <programme start="20261207011500 +0000" stop="20261207020000 +0000" channel="Voyage">
-    <title lang="fa">سفر به 50 ایالت در 50 روز (روز دهم)</title>
-    <title lang="en">I Visited 50 States in 50 Days (Day 10)</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=N9ITNp6gqJY</desc>
+  <programme start="20261207093000 +0000" stop="20261207114500 +0000" channel="Podcast">
+    <title lang="fa">بحران خطرناکی که 75 درصد خانه‌ها را تهدید می‌کند | آریانا تاکر</title>
+    <title lang="en">The Deadly Crisis Affecting 75% Of Homes | Ariana Thacker</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=nAYGcwS4qaY</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
-      <actor>Ryan Trahan</actor>
+      <actor>Chris Williamson</actor>
     </credits>
-    <date>2026</date>
-    <category lang="fa">مستند</category>
+    <category lang="fa">گفتگو محور</category>
   </programme>
-  <programme start="20261207020000 +0000" stop="20261207024500 +0000" channel="Voyage">
-    <title lang="fa">در دل شگفتی باستانی ژاپن | کیوتو</title>
-    <title lang="en">Inside Japan’s Ancient Wonder | Kyoto</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=wqC5FdnfKu0</desc>
+  <programme start="20261207114500 +0000" stop="20261207123000 +0000" channel="Podcast">
+    <title lang="fa">چگونه دوستی بر مغز و زندگی شما اثر می‌گذارد</title>
+    <title lang="en">چگونه دوستی بر مغز و زندگی شما اثر می‌گذارد</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=Gfc09wKDbiA</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
-      <actor>Brett Conti</actor>
+      <actor>Bplus Podcast</actor>
     </credits>
-    <category lang="fa">مستند</category>
+    <category lang="fa">گفتگو محور</category>
   </programme>
-  <programme start="20261207024500 +0000" stop="20261207034500 +0000" channel="Voyage">
-    <title lang="fa">لندن، انگلستان</title>
-    <title lang="en">London, England</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=pHhgUA2Zv64</desc>
+  <programme start="20261207124500 +0000" stop="20261207150000 +0000" channel="Podcast">
+    <title lang="fa">چرا تیم‌های ورزشی میلیون‌ها دلار ضرر می‌کنند، اما میلیاردها دلار ارزش دارند؟ | پل ربیل</title>
+    <title lang="en">Why Sports Teams Lose Millions But Are Worth Billions | Paul Rabil</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=px3bOkrXYSU</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
-      <actor>Tourister</actor>
+      <actor>Open Residency</actor>
     </credits>
-    <country lang="fa">04:00</country>
-    <category lang="fa">مستند</category>
+    <category lang="fa">گفتگو محور</category>
   </programme>
-  <programme start="20261207063000 +0000" stop="20261207073000 +0000" channel="Voyage">
-    <title lang="fa">هنرِ طبیعت</title>
-    <title lang="en">Moving Art</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/toipfuHBYvQILUvDgWlSAS7LN4W.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/g4YBmzX5yyu9w3oyBIurVcFzMKf.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس اختصاصی] لوئی شوارتزبرگ با نگاهی شاعرانه، زیبایی پنهان در اقیانوس‌ها، جنگل‌ها، بیابان‌ها و گل‌ها را به تصویر می‌کشد ...</desc>
-    <episode-num system="onscreen">S03E04</episode-num>
-    <episode-num system="xmltv_ns">2.3.</episode-num>
+  <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="Podcast">
+    <title lang="fa">بی مقدمه</title>
+    <title lang="en">بی مقدمه</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-58782.20261002-015920.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-58782.20261002-015920.png" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] بررسی هفتگی متن و حاشیه مهمترین اتفاقات و رویداد های حوزه های مختلف فرهنگ و هنر</desc>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
     <rating>
-      <value>G</value>
+      <value>PG</value>
     </rating>
-    <date>2014</date>
-    <category lang="fa">مستند</category>
+    <date>1405</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">هنری</category>
+    <category lang="fa">فرهنگی</category>
   </programme>
-  <programme start="20261207073000 +0000" stop="20261207091500 +0000" channel="Voyage">
-    <title lang="fa">ابرسازه‌های چین | شاهکارهای مهندسی از آینده</title>
-    <title lang="en">CHINESE MEGASTRUCTURES | Engineering Wonders That Look Like the Future</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=ttAwxLDzPbk</desc>
+  <programme start="20261207163000 +0000" stop="20261207180000 +0000" channel="Podcast">
+    <title lang="fa">گفت‌وگوی فرهنگی</title>
+    <title lang="en">گفت‌وگوی فرهنگی</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-59872.20261004-225150.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-59872.20261004-225150.png" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] بررسی مسائل و چالش های فرهنگ و هنر در گفت‌وگو با چهره های تأثیر گذار فرهنگی</desc>
+    <episode-num system="onscreen">S01E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <date>1405</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">هنری</category>
+    <category lang="fa">فرهنگی</category>
+  </programme>
+  <programme start="20261207180000 +0000" stop="20261207213000 +0000" channel="Podcast">
+    <title lang="fa">پادکست جو روگان | تیلور مک‌ماهون</title>
+    <title lang="en">Joe Rogan Experience | Taylor McMahon</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=DvsrZqYxJBM</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>PowerfulJRE</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261207213000 +0000" stop="20261207234500 +0000" channel="Podcast">
+    <title lang="fa">بحران خطرناکی که 75 درصد خانه‌ها را تهدید می‌کند | آریانا تاکر</title>
+    <title lang="en">The Deadly Crisis Affecting 75% Of Homes | Ariana Thacker</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=nAYGcwS4qaY</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Chris Williamson</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261207234500 +0000" stop="20261208003000 +0000" channel="Podcast">
+    <title lang="fa">چگونه دوستی بر مغز و زندگی شما اثر می‌گذارد</title>
+    <title lang="en">چگونه دوستی بر مغز و زندگی شما اثر می‌گذارد</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=Gfc09wKDbiA</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Bplus Podcast</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261207223000 +0000" stop="20261207233000 +0000" channel="Voyage">
+    <title lang="fa">ماجراجویی در طبیعت با بیر گریلز</title>
+    <title lang="en">Running Wild with Bear Grylls</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/p1J0I7uDaWfwCh21ZEOpk27Wpak.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/Au3cmwMLwmlvqe8a611Z0KYZ0Ho.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] بیر گریلز همراه با چهره های مشهور راهی برخی از دورافتاده ترین و خشن ترین نقاط جهان می شود تا در سفرهایی پرخطر با شرایط سخت، مسیرهای دشوار و چالش های بقا روبه رو شوند و توان جسمی و روحی خود را به آزمون بگذارند ...
+----------
+https://www.imdb.com/title/tt3816666/</desc>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <date>2015</date>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>6.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261207234500 +0000" stop="20261208011500 +0000" channel="Voyage">
+    <title lang="fa">مرتفع‌ترین و خطرناک‌ترین روستاهایی که هنوز مردم در آن‌ها زندگی می‌کنند</title>
+    <title lang="en">Highest and Most Dangerous Villages Where People Still Live</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=bf79QZYgMcs</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
       <actor>Unknown Planet</actor>
     </credits>
-    <category lang="fa">مستند</category>
-  </programme>
-  <programme start="20261207091500 +0000" stop="20261207100000 +0000" channel="Voyage">
-    <title lang="fa">سفر به 50 ایالت در 50 روز (روز دهم)</title>
-    <title lang="en">I Visited 50 States in 50 Days (Day 10)</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=N9ITNp6gqJY</desc>
-    <rating>
-      <value>1.0</value>
-    </rating>
-    <credits>
-      <actor>Ryan Trahan</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="fa">مستند</category>
-  </programme>
-  <programme start="20261207100000 +0000" stop="20261207104500 +0000" channel="Voyage">
-    <title lang="fa">در دل شگفتی باستانی ژاپن | کیوتو</title>
-    <title lang="en">Inside Japan’s Ancient Wonder | Kyoto</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=wqC5FdnfKu0</desc>
-    <rating>
-      <value>1.0</value>
-    </rating>
-    <credits>
-      <actor>Brett Conti</actor>
-    </credits>
-    <category lang="fa">مستند</category>
-  </programme>
-  <programme start="20261207104500 +0000" stop="20261207114500 +0000" channel="Voyage">
-    <title lang="fa">لندن، انگلستان</title>
-    <title lang="en">London, England</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=pHhgUA2Zv64</desc>
-    <rating>
-      <value>1.0</value>
-    </rating>
-    <credits>
-      <actor>Tourister</actor>
-    </credits>
-    <country lang="fa">04:00</country>
     <category lang="fa">مستند</category>
   </programme>
   <programme start="20261207020000 +0000" stop="20261207035600 +0000" channel="cinema">
@@ -6470,6 +6505,15 @@ https://www.imdb.com/title/tt3816666/</desc>
     <star-rating system="IMDB">
       <value>8.5/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261207003000 +0000" stop="20261207030700 +0000" channel="fight">
+    <title lang="fa">Bellator MMA</title>
+    <title lang="en">Bellator MMA</title>
+    <icon src="https://image.tmdb.org/t/p/w500/xq6FEEn7FGRZ0S4Rt7YbsFBcSUI.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] https://m.youtube.com/watch?v=UtxXM_3QsdU&amp;ra=m</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
   </programme>
   <programme start="20261207130000 +0000" stop="20261207132500 +0000" channel="junior">
     <title lang="fa">کماندار نوجوان</title>
@@ -7670,6 +7714,180 @@ https://www.imdb.com/title/tt3816666/</desc>
     <star-rating system="IMDB">
       <value>7.7/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261208004500 +0000" stop="20261208030000 +0000" channel="Podcast">
+    <title lang="fa">چرا تیم‌های ورزشی میلیون‌ها دلار ضرر می‌کنند، اما میلیاردها دلار ارزش دارند؟ | پل ربیل</title>
+    <title lang="en">Why Sports Teams Lose Millions But Are Worth Billions | Paul Rabil</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=px3bOkrXYSU</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Open Residency</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261208030000 +0000" stop="20261208040000 +0000" channel="Podcast">
+    <title lang="fa">بی مقدمه</title>
+    <title lang="en">بی مقدمه</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-58782.20261002-015920.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-58782.20261002-015920.png" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] بررسی هفتگی متن و حاشیه مهمترین اتفاقات و رویداد های حوزه های مختلف فرهنگ و هنر</desc>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <date>1405</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">هنری</category>
+    <category lang="fa">فرهنگی</category>
+  </programme>
+  <programme start="20261208043000 +0000" stop="20261208060000 +0000" channel="Podcast">
+    <title lang="fa">گفت‌وگوی فرهنگی</title>
+    <title lang="en">گفت‌وگوی فرهنگی</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-59872.20261004-225150.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-59872.20261004-225150.png" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] بررسی مسائل و چالش های فرهنگ و هنر در گفت‌وگو با چهره های تأثیر گذار فرهنگی</desc>
+    <episode-num system="onscreen">S01E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <date>1405</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">هنری</category>
+    <category lang="fa">فرهنگی</category>
+  </programme>
+  <programme start="20261208060000 +0000" stop="20261208093000 +0000" channel="Podcast">
+    <title lang="fa">پادکست جو روگان | تیلور مک‌ماهون</title>
+    <title lang="en">Joe Rogan Experience | Taylor McMahon</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=DvsrZqYxJBM</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>PowerfulJRE</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261208011500 +0000" stop="20261208020000 +0000" channel="Voyage">
+    <title lang="fa">سفر به 50 ایالت در 50 روز (روز یازدهم)</title>
+    <title lang="en">I Visited 50 States in 50 Days (Day 11)</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=Id3jAi1gV4s</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Ryan Trahan</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208031500 +0000" channel="Voyage">
+    <title lang="fa">اسلاید</title>
+    <title lang="en">اسلاید</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57326.20260920-204509.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57326.20260920-204509.png" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] هر قاب عکس قصه ای دارد ...</desc>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <date>1405</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">اجتماعی</category>
+    <category lang="fa">هنری</category>
+    <category lang="fa">فرهنگی</category>
+  </programme>
+  <programme start="20261208031500 +0000" stop="20261208041500 +0000" channel="Voyage">
+    <title lang="fa">مادرید | حال‌وهوای کریسمس</title>
+    <title lang="en">Madrid | Christmas</title>
+    <desc lang="fa">[زبان اصلی] https://www.youtube.com/watch?v=Sf-QVa3avMk</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Tourister</actor>
+    </credits>
+    <country lang="fa">03:45</country>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261208063000 +0000" stop="20261208073000 +0000" channel="Voyage">
+    <title lang="fa">ماجراجویی در طبیعت با بیر گریلز</title>
+    <title lang="en">Running Wild with Bear Grylls</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/p1J0I7uDaWfwCh21ZEOpk27Wpak.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/Au3cmwMLwmlvqe8a611Z0KYZ0Ho.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] بیر گریلز همراه با چهره های مشهور راهی برخی از دورافتاده ترین و خشن ترین نقاط جهان می شود تا در سفرهایی پرخطر با شرایط سخت، مسیرهای دشوار و چالش های بقا روبه رو شوند و توان جسمی و روحی خود را به آزمون بگذارند ...
+----------
+https://www.imdb.com/title/tt3816666/</desc>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <date>2015</date>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>6.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261208074500 +0000" stop="20261208091500 +0000" channel="Voyage">
+    <title lang="fa">مرتفع‌ترین و خطرناک‌ترین روستاهایی که هنوز مردم در آن‌ها زندگی می‌کنند</title>
+    <title lang="en">Highest and Most Dangerous Villages Where People Still Live</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=bf79QZYgMcs</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Unknown Planet</actor>
+    </credits>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261208091500 +0000" stop="20261208100000 +0000" channel="Voyage">
+    <title lang="fa">سفر به 50 ایالت در 50 روز (روز یازدهم)</title>
+    <title lang="en">I Visited 50 States in 50 Days (Day 11)</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=Id3jAi1gV4s</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Ryan Trahan</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261208100000 +0000" stop="20261208111500 +0000" channel="Voyage">
+    <title lang="fa">اسلاید</title>
+    <title lang="en">اسلاید</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57326.20260920-204509.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57326.20260920-204509.png" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] هر قاب عکس قصه ای دارد ...</desc>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <date>1405</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">اجتماعی</category>
+    <category lang="fa">هنری</category>
+    <category lang="fa">فرهنگی</category>
+  </programme>
+  <programme start="20261208111500 +0000" stop="20261208121500 +0000" channel="Voyage">
+    <title lang="fa">مادرید | حال‌وهوای کریسمس</title>
+    <title lang="en">Madrid | Christmas</title>
+    <desc lang="fa">[زبان اصلی] https://www.youtube.com/watch?v=Sf-QVa3avMk</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Tourister</actor>
+    </credits>
+    <country lang="fa">03:45</country>
+    <category lang="fa">مستند</category>
   </programme>
   <programme start="20261208020000 +0000" stop="20261208034600 +0000" channel="cinema">
     <title lang="fa">سقوط نهنگ</title>
@@ -12438,7 +12656,7 @@ https://www.imdb.com/title/tt3816666/</desc>
     <title lang="en">Hostage</title>
     <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/ghcxxmSLByYyFLAL8TNWmAel1Ym.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] وقتی همسر نخست‌وزیر بریتانیا ربوده می‌شود و رئیس‌جمهور فرانسه تهدید می‌شود، دو رهبر باید میان وظیفه و نجات عزیزانشان انتخابی غیرممکن کنند.</desc>
+    <desc lang="fa">[دوبله] وقتی همسر نخست‌وزیر بریتانیا ربوده می‌شود و رئیس‌جمهور فرانسه تهدید می‌شود، دو رهبر باید میان وظیفه و نجات عزیزانشان انتخابی غیرممکن کنند.</desc>
     <sub-title lang="fa">قسمت اول</sub-title>
     <episode-num system="onscreen">S01E01</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
@@ -13513,7 +13731,7 @@ https://www.imdb.com/title/tt3816666/</desc>
     <title lang="en">Hostage</title>
     <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/ghcxxmSLByYyFLAL8TNWmAel1Ym.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] وقتی همسر نخست‌وزیر بریتانیا ربوده می‌شود و رئیس‌جمهور فرانسه تهدید می‌شود، دو رهبر باید میان وظیفه و نجات عزیزانشان انتخابی غیرممکن کنند.</desc>
+    <desc lang="fa">[دوبله] وقتی همسر نخست‌وزیر بریتانیا ربوده می‌شود و رئیس‌جمهور فرانسه تهدید می‌شود، دو رهبر باید میان وظیفه و نجات عزیزانشان انتخابی غیرممکن کنند.</desc>
     <sub-title lang="fa">قسمت اول</sub-title>
     <episode-num system="onscreen">S01E01</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
@@ -13659,117 +13877,60 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261211141500 +0000" stop="20261211152000 +0000" channel="plus">
-    <title lang="fa">دستورالعمل عشق</title>
-    <title lang="en">Recipe For Love</title>
+  <programme start="20261211141500 +0000" stop="20261211151500 +0000" channel="plus">
+    <title lang="fa">منهای سی</title>
+    <title lang="en">منهای سی</title>
     <icon src="https://image.tmdb.org/t/p/w1280/l1iP4NG6dhEoqooag7btdO807k1.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/u9CoYXucqSrIVvucjvQq6WsgWOU.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] دو خانواده که ۳۰ سال درگیر کینه و سوءتفاهم بودند، با آشتی و التیام زخم‌های هم، سرانجام دوباره به یک خانواده تبدیل می‌شوند.</desc>
-    <sub-title lang="fa">بعضی حقیقت‌ها بهتر است دفن شوند</sub-title>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <icon src="https://image.tmdb.org/t/p/w1280/l1iP4NG6dhEoqooag7btdO807k1.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] سفری به دنیای سینمای کوتاه</desc>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
     <rating>
       <value>+15</value>
     </rating>
-    <credits>
-      <actor>Jin Se-yeon</actor>
-      <actor>Park Ki-woong</actor>
-      <actor>Kim Mi-sook</actor>
-      <actor>Kim Seung-su</actor>
-      <actor>Yoo Ho-jeong</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">کره جنوبی</country>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">ماجراجویی</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
+    <category lang="fa">هنری</category>
   </programme>
-  <programme start="20261211154500 +0000" stop="20261211162800 +0000" channel="plus">
-    <title lang="fa">گروگان</title>
-    <title lang="en">Hostage</title>
+  <programme start="20261211154500 +0000" stop="20261211164500 +0000" channel="plus">
+    <title lang="fa">مصائب شیرین</title>
+    <title lang="en">مصائب شیرین</title>
     <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/ghcxxmSLByYyFLAL8TNWmAel1Ym.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] وقتی همسر نخست‌وزیر بریتانیا ربوده می‌شود و رئیس‌جمهور فرانسه تهدید می‌شود، دو رهبر باید میان وظیفه و نجات عزیزانشان انتخابی غیرممکن کنند.</desc>
-    <sub-title lang="fa">قسمت دوم</sub-title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Matt Charman</director>
-      <actor>Suranne Jones</actor>
-      <actor>Julie Delpy</actor>
-      <actor>Corey Mylchreest</actor>
-      <actor>Ashley Thomas</actor>
-      <actor>Martin McCann</actor>
-    </credits>
-    <date>2025</date>
-    <country lang="fa">بریتانیا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">جنگی</category>
-    <star-rating system="IMDB">
-      <value>6.7/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211175900 +0000" channel="plus">
-    <title lang="fa">مادهٔ تاریک</title>
-    <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
-    <sub-title lang="fa">بی‌جهان</sub-title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Blake Crouch</director>
-      <actor>Joel Edgerton</actor>
-      <actor>Jennifer Connelly</actor>
-      <actor>Alice Braga</actor>
-      <actor>Jimmi Simpson</actor>
-      <actor>Dayo Okeniyi</actor>
-    </credits>
-    <date>2024</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261211181500 +0000" stop="20261211190000 +0000" channel="plus">
-    <title lang="fa">عقرب</title>
-    <title lang="en">Scorpion</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/oWnLQwr9FDRVnqZZMtkYrP0fzKJ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/9KWG2wxaN3kUQVoVhyDlGRuLsZ5.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] پریهان و دخترانش زندگی آرامی دارند تا اینکه فرادا، دختر مشهورش، با برنا، شوهر برنا رابطه پنهانی دارد و فاجعه‌ای رخ می‌دهد. با آمدن دورو برای مراسم خاکسپاری، رازی قدیمی فاش می‌شود و جنگی تلخ میان مادر و دختر، زندگی همه را به هم می‌ریزد.</desc>
-    <sub-title lang="fa">قسمت ۲۶</sub-title>
-    <episode-num system="onscreen">S01E51</episode-num>
-    <episode-num system="xmltv_ns">0.50.</episode-num>
+    <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] پرسش والدین، تجربه کودکان</desc>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
     <rating>
       <value>+15</value>
     </rating>
-    <credits>
-      <director>Erkan Birgören</director>
-      <actor>Demet Akbağ</actor>
-      <actor>Evrim Alasya</actor>
-      <actor>Bekir Aksoy</actor>
-      <actor>Beril Pozam</actor>
-      <actor>Aslı Melisa Uzun</actor>
-    </credits>
-    <date>2020</date>
-    <country lang="fa">ترکیه</country>
-    <category lang="fa">درام</category>
-    <star-rating system="IMDB">
-      <value>3.8/10</value>
-    </star-rating>
+    <category lang="fa">خانوادگی</category>
+    <category lang="fa">روانشناسی</category>
+  </programme>
+  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="plus">
+    <title lang="fa">پشت پرده گزارش</title>
+    <title lang="en">پشت پرده گزارش</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] وقتی رسانه جریان‌ساز می‌شود</desc>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <category lang="fa">اجتماعی</category>
+    <category lang="fa">رسانه</category>
+  </programme>
+  <programme start="20261211181500 +0000" stop="20261211191500 +0000" channel="plus">
+    <title lang="fa">قصه سینما</title>
+    <title lang="en">قصه سینما</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/oWnLQwr9FDRVnqZZMtkYrP0fzKJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/oWnLQwr9FDRVnqZZMtkYrP0fzKJ.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] بازخوانی ناگفته‌هایی از تاریخ سینمای ایران در لابلای مطبوعات و اسناد</desc>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <category lang="fa">اجتماعی</category>
+    <category lang="fa">هنری</category>
   </programme>
   <programme start="20261211190000 +0000" stop="20261211200000 +0000" channel="plus">
     <title lang="fa">برداشت دوم</title>
@@ -16174,117 +16335,60 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212021500 +0000" stop="20261212032000 +0000" channel="plus">
-    <title lang="fa">دستورالعمل عشق</title>
-    <title lang="en">Recipe For Love</title>
+  <programme start="20261212021500 +0000" stop="20261212031500 +0000" channel="plus">
+    <title lang="fa">منهای سی</title>
+    <title lang="en">منهای سی</title>
     <icon src="https://image.tmdb.org/t/p/w1280/l1iP4NG6dhEoqooag7btdO807k1.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/u9CoYXucqSrIVvucjvQq6WsgWOU.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] دو خانواده که ۳۰ سال درگیر کینه و سوءتفاهم بودند، با آشتی و التیام زخم‌های هم، سرانجام دوباره به یک خانواده تبدیل می‌شوند.</desc>
-    <sub-title lang="fa">بعضی حقیقت‌ها بهتر است دفن شوند</sub-title>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <icon src="https://image.tmdb.org/t/p/w1280/l1iP4NG6dhEoqooag7btdO807k1.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] سفری به دنیای سینمای کوتاه</desc>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
     <rating>
       <value>+15</value>
     </rating>
-    <credits>
-      <actor>Jin Se-yeon</actor>
-      <actor>Park Ki-woong</actor>
-      <actor>Kim Mi-sook</actor>
-      <actor>Kim Seung-su</actor>
-      <actor>Yoo Ho-jeong</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">کره جنوبی</country>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">ماجراجویی</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
+    <category lang="fa">هنری</category>
   </programme>
-  <programme start="20261212034500 +0000" stop="20261212042800 +0000" channel="plus">
-    <title lang="fa">گروگان</title>
-    <title lang="en">Hostage</title>
+  <programme start="20261212034500 +0000" stop="20261212044500 +0000" channel="plus">
+    <title lang="fa">مصائب شیرین</title>
+    <title lang="en">مصائب شیرین</title>
     <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/ghcxxmSLByYyFLAL8TNWmAel1Ym.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] وقتی همسر نخست‌وزیر بریتانیا ربوده می‌شود و رئیس‌جمهور فرانسه تهدید می‌شود، دو رهبر باید میان وظیفه و نجات عزیزانشان انتخابی غیرممکن کنند.</desc>
-    <sub-title lang="fa">قسمت دوم</sub-title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Matt Charman</director>
-      <actor>Suranne Jones</actor>
-      <actor>Julie Delpy</actor>
-      <actor>Corey Mylchreest</actor>
-      <actor>Ashley Thomas</actor>
-      <actor>Martin McCann</actor>
-    </credits>
-    <date>2025</date>
-    <country lang="fa">بریتانیا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">جنگی</category>
-    <star-rating system="IMDB">
-      <value>6.7/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261212050000 +0000" stop="20261212055900 +0000" channel="plus">
-    <title lang="fa">مادهٔ تاریک</title>
-    <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
-    <sub-title lang="fa">بی‌جهان</sub-title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Blake Crouch</director>
-      <actor>Joel Edgerton</actor>
-      <actor>Jennifer Connelly</actor>
-      <actor>Alice Braga</actor>
-      <actor>Jimmi Simpson</actor>
-      <actor>Dayo Okeniyi</actor>
-    </credits>
-    <date>2024</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261212061500 +0000" stop="20261212070000 +0000" channel="plus">
-    <title lang="fa">عقرب</title>
-    <title lang="en">Scorpion</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/oWnLQwr9FDRVnqZZMtkYrP0fzKJ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/9KWG2wxaN3kUQVoVhyDlGRuLsZ5.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] پریهان و دخترانش زندگی آرامی دارند تا اینکه فرادا، دختر مشهورش، با برنا، شوهر برنا رابطه پنهانی دارد و فاجعه‌ای رخ می‌دهد. با آمدن دورو برای مراسم خاکسپاری، رازی قدیمی فاش می‌شود و جنگی تلخ میان مادر و دختر، زندگی همه را به هم می‌ریزد.</desc>
-    <sub-title lang="fa">قسمت ۲۶</sub-title>
-    <episode-num system="onscreen">S01E51</episode-num>
-    <episode-num system="xmltv_ns">0.50.</episode-num>
+    <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] پرسش والدین، تجربه کودکان</desc>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
     <rating>
       <value>+15</value>
     </rating>
-    <credits>
-      <director>Erkan Birgören</director>
-      <actor>Demet Akbağ</actor>
-      <actor>Evrim Alasya</actor>
-      <actor>Bekir Aksoy</actor>
-      <actor>Beril Pozam</actor>
-      <actor>Aslı Melisa Uzun</actor>
-    </credits>
-    <date>2020</date>
-    <country lang="fa">ترکیه</country>
-    <category lang="fa">درام</category>
-    <star-rating system="IMDB">
-      <value>3.8/10</value>
-    </star-rating>
+    <category lang="fa">خانوادگی</category>
+    <category lang="fa">روانشناسی</category>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="plus">
+    <title lang="fa">پشت پرده گزارش</title>
+    <title lang="en">پشت پرده گزارش</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] وقتی رسانه جریان‌ساز می‌شود</desc>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <category lang="fa">اجتماعی</category>
+    <category lang="fa">رسانه</category>
+  </programme>
+  <programme start="20261212061500 +0000" stop="20261212071500 +0000" channel="plus">
+    <title lang="fa">قصه سینما</title>
+    <title lang="en">قصه سینما</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/oWnLQwr9FDRVnqZZMtkYrP0fzKJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/oWnLQwr9FDRVnqZZMtkYrP0fzKJ.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] بازخوانی ناگفته‌هایی از تاریخ سینمای ایران در لابلای مطبوعات و اسناد</desc>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <category lang="fa">اجتماعی</category>
+    <category lang="fa">هنری</category>
   </programme>
   <programme start="20261212073000 +0000" stop="20261212094300 +0000" channel="plus">
     <title lang="fa">نوسفراتو</title>
@@ -16309,6 +16413,237 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">فانتزی</category>
     <star-rating system="IMDB">
       <value>6.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212121400 +0000" channel="plus">
+    <title lang="fa">شهر موتور</title>
+    <title lang="en">Motor City</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/l7asYmqOad01F2u0oCMM8nQjoEP.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/ca1kEKtTgMeCPipkcneVSPzj0NC.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در دیترویتِ دهه ۷۰، جان میلر عاشق دختر یک گانگستر محلی می‌شود و به‌خاطر جرمی که مرتکب نشده به زندان می‌افتد. با نابودی زندگی‌اش، برای انتقام از مردی که عشقش را از او گرفت نقشه می‌کشد.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Potsy Ponciroli</director>
+      <actor>Alan Ritchson</actor>
+      <actor>Ben Foster</actor>
+      <actor>Pablo Schreiber</actor>
+      <actor>Lionel Boyce</actor>
+      <actor>Amar Chadha-Patel</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>6.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212134300 +0000" channel="plus">
+    <title lang="fa">تونی و زیوا</title>
+    <title lang="en">Tony &amp; Ziva</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/ub0xUWZUBoAwy1eBG1uwi9ikaVg.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] وقتی شرکت امنیتی تونی و زیوا هدف حمله قرار می‌گیرد، آن‌ها در اروپا فرار می‌کنند تا بفهمند چه کسی پشت ماجراست و شاید دوباره به هم اعتماد کنند و به خوشبختی غیرمعمولشان برسند.</desc>
+    <sub-title lang="fa">هیچ دوستی برای من نیست</sub-title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>John McNamara</director>
+      <actor>Michael Weatherly</actor>
+      <actor>Cote De Pablo</actor>
+      <actor>Isla Gie</actor>
+      <actor>Amita Suman</actor>
+      <actor>Maximilian Osinski</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>7.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212141500 +0000" stop="20261212152000 +0000" channel="plus">
+    <title lang="fa">دستورالعمل عشق</title>
+    <title lang="en">Recipe For Love</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/l1iP4NG6dhEoqooag7btdO807k1.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/u9CoYXucqSrIVvucjvQq6WsgWOU.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] دو خانواده که ۳۰ سال درگیر کینه و سوءتفاهم بودند، با آشتی و التیام زخم‌های هم، سرانجام دوباره به یک خانواده تبدیل می‌شوند.</desc>
+    <sub-title lang="fa">بعضی حقیقت‌ها بهتر است دفن شوند</sub-title>
+    <episode-num system="onscreen">S01E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <actor>Jin Se-yeon</actor>
+      <actor>Park Ki-woong</actor>
+      <actor>Kim Mi-sook</actor>
+      <actor>Kim Seung-su</actor>
+      <actor>Yoo Ho-jeong</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212154500 +0000" stop="20261212164500 +0000" channel="plus">
+    <title lang="fa">گفت وگوی فرهنگ</title>
+    <title lang="en">گفت وگوی فرهنگ</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] بررسی مسائل و چالش های فرهنگ و هنری در گفت وگو با چهره های تأثیر گذار فرهنگی</desc>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <category lang="fa">هنری</category>
+  </programme>
+  <programme start="20261212170000 +0000" stop="20261212175900 +0000" channel="plus">
+    <title lang="fa">مادهٔ تاریک</title>
+    <title lang="en">Dark Matter</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
+    <sub-title lang="fa">بی‌جهان</sub-title>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Blake Crouch</director>
+      <actor>Joel Edgerton</actor>
+      <actor>Jennifer Connelly</actor>
+      <actor>Alice Braga</actor>
+      <actor>Jimmi Simpson</actor>
+      <actor>Dayo Okeniyi</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212181500 +0000" stop="20261212190000 +0000" channel="plus">
+    <title lang="fa">عقرب</title>
+    <title lang="en">Scorpion</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/oWnLQwr9FDRVnqZZMtkYrP0fzKJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/9KWG2wxaN3kUQVoVhyDlGRuLsZ5.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پریهان و دخترانش زندگی آرامی دارند تا اینکه فرادا، دختر مشهورش، با برنا، شوهر برنا رابطه پنهانی دارد و فاجعه‌ای رخ می‌دهد. با آمدن دورو برای مراسم خاکسپاری، رازی قدیمی فاش می‌شود و جنگی تلخ میان مادر و دختر، زندگی همه را به هم می‌ریزد.</desc>
+    <sub-title lang="fa">قسمت ۲۶</sub-title>
+    <episode-num system="onscreen">S01E52</episode-num>
+    <episode-num system="xmltv_ns">0.51.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Erkan Birgören</director>
+      <actor>Demet Akbağ</actor>
+      <actor>Evrim Alasya</actor>
+      <actor>Bekir Aksoy</actor>
+      <actor>Yusuf Çim</actor>
+      <actor>Beril Pozam</actor>
+    </credits>
+    <date>2020</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>3.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212190000 +0000" stop="20261212204400 +0000" channel="plus">
+    <title lang="fa">شهر موتور</title>
+    <title lang="en">Motor City</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/l7asYmqOad01F2u0oCMM8nQjoEP.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/ca1kEKtTgMeCPipkcneVSPzj0NC.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در دیترویتِ دهه ۷۰، جان میلر عاشق دختر یک گانگستر محلی می‌شود و به‌خاطر جرمی که مرتکب نشده به زندان می‌افتد. با نابودی زندگی‌اش، برای انتقام از مردی که عشقش را از او گرفت نقشه می‌کشد.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Potsy Ponciroli</director>
+      <actor>Alan Ritchson</actor>
+      <actor>Ben Foster</actor>
+      <actor>Pablo Schreiber</actor>
+      <actor>Lionel Boyce</actor>
+      <actor>Amar Chadha-Patel</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>6.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212193000 +0000" stop="20261212211600 +0000" channel="plus">
+    <title lang="fa">ترک کره شمالی - هانا کره</title>
+    <title lang="en">Hana Korea</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gXU1At9HJ023Wjm1mHCLnhf80pi.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/26z5HeLFtOOwANHoJUmwMdWLnBR.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] یک پناهندهٔ جوان کرهٔ شمالی در کرهٔ جنوبیِ مدرن و پرشتاب برای ساختن دوبارهٔ زندگی‌اش می‌جنگد و هم‌زمان با بهای آزادی و گذشته‌ای که پشت سر گذاشته روبه‌رو می‌شود.</desc>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Frederik Sølberg</director>
+      <actor>Kim Min-ha</actor>
+      <actor>Kim Joo-ryoung</actor>
+      <actor>An Seo-hyun</actor>
+      <actor>Cho Seung-yeon</actor>
+      <actor>Kim Keum-soon</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <country lang="fa">دانمارک</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>7.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212213000 +0000" stop="20261212221300 +0000" channel="plus">
+    <title lang="fa">تونی و زیوا</title>
+    <title lang="en">Tony &amp; Ziva</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/ub0xUWZUBoAwy1eBG1uwi9ikaVg.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] وقتی شرکت امنیتی تونی و زیوا هدف حمله قرار می‌گیرد، آن‌ها در اروپا فرار می‌کنند تا بفهمند چه کسی پشت ماجراست و شاید دوباره به هم اعتماد کنند و به خوشبختی غیرمعمولشان برسند.</desc>
+    <sub-title lang="fa">هیچ دوستی برای من نیست</sub-title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>John McNamara</director>
+      <actor>Michael Weatherly</actor>
+      <actor>Cote De Pablo</actor>
+      <actor>Isla Gie</actor>
+      <actor>Amita Suman</actor>
+      <actor>Maximilian Osinski</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>7.8/10</value>
     </star-rating>
   </programme>
 </tv>
