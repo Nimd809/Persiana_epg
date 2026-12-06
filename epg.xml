@@ -2521,7 +2521,7 @@ https://www.imdb.com/title/tt3816666/</desc>
     <title lang="en">Georgie &amp; Mandy's First Marriage</title>
     <icon src="https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.</desc>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانواده‌ی جوانشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
     <sub-title lang="fa">پولِ تلویزیون</sub-title>
     <episode-num system="onscreen">S01E18</episode-num>
     <episode-num system="xmltv_ns">0.17.</episode-num>
@@ -2651,7 +2651,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261206163000 +0000" stop="20261206190700 +0000" channel="fight">
     <title lang="fa">Bellator MMA</title>
     <title lang="en">Bellator MMA</title>
-    <icon src="https://image.tmdb.org/t/p/w500/xq6FEEn7FGRZ0S4Rt7YbsFBcSUI.jpg" width="500" height="750"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/syWSM3hqmPBXeaboapdrOqqWWNX.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w500/55CGau78sAiX1mEmCnLqvqRCY6D.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] https://m.youtube.com/watch?v=UtxXM_3QsdU&amp;ra=m</desc>
     <rating>
       <value>1.0</value>
@@ -4313,122 +4314,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261207001000 +0000" stop="20261207002800 +0000" channel="comedy">
-    <title lang="fa">اولین ازدواج جورجی و مندی</title>
-    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
-    <sub-title lang="fa">خبرچین در برابر بیکارِ تنبل</sub-title>
-    <episode-num system="onscreen">S01E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <credits>
-      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
-      <actor>Montana Jordan</actor>
-      <actor>Emily Osment</actor>
-      <actor>Rachel Bay Jones</actor>
-      <actor>Will Sasso</actor>
-      <actor>Dougie Baldwin</actor>
-    </credits>
-    <date>2024</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">کمدی</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261207011500 +0000" stop="20261207020000 +0000" channel="comedy">
-    <title lang="fa">کمربندها را ببندیم</title>
-    <title lang="en">Fasten Our Seatbelt</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
-    <sub-title lang="fa">قسمت سیزدهم</sub-title>
-    <episode-num system="onscreen">S01E54</episode-num>
-    <episode-num system="xmltv_ns">0.53.</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-    <credits>
-      <director>مهدی مظلومی</director>
-    </credits>
-    <date>2009</date>
-    <country lang="fa">ایران</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">خانوادگی</category>
-    <star-rating system="IMDB">
-      <value>5.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261207021500 +0000" stop="20261207024400 +0000" channel="comedy">
-    <title lang="fa">بدترین جادوگر</title>
-    <title lang="en">The Worst Witch</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/eFVdb2W8Ok5iqWHz1i4fGfUi1Em.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/fLhJKgPKeBsQaSe0i7VOnRQl37r.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] دختر جادوگر جوان، میلدرد هابل، هرجا می‌رود دردسر و خرابکاری دنبالش است. اما با کمک دوستانش، همیشه درست به‌موقع از فاجعه نجات پیدا می‌کند.</desc>
-    <sub-title lang="fa">بدترین مدیر مدرسه</sub-title>
-    <episode-num system="onscreen">S01E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-    <rating>
-      <value>+7</value>
-    </rating>
-    <credits>
-      <director>Jill Murphy, Brian Grant</director>
-      <actor>Lydia Page</actor>
-      <actor>Megan Hughes</actor>
-      <actor>Tamara Smart</actor>
-      <actor>Jenny Richardson</actor>
-      <actor>Dagny Rollins</actor>
-    </credits>
-    <date>2017</date>
-    <country lang="fa">آلمان</country>
-    <country lang="fa">بریتانیا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <star-rating system="IMDB">
-      <value>7.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261207033000 +0000" stop="20261207052100 +0000" channel="comedy">
-    <title lang="fa">ایران برگر</title>
-    <title lang="en">Iran Burger</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/lJYniNRM2i9wXnfWVHOB4PxygFZ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/qEz8dtnnXpfFTrFdaJoeUV9M1fc.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] درباره روستایی خیالی در ایران و رقابت دو نامزد برای جلب رأی مردم در یک انتخابات محلی، با تنش‌ها و احساسات انسانی در دل جامعه‌ای کوچک.</desc>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Masoud Jafari Jozani</director>
-      <actor>Ali Nasirian</actor>
-      <actor>Gohar Kheyrandish</actor>
-      <actor>Ahmad Mehranfar</actor>
-      <actor>Mohsen Tanabandeh</actor>
-      <actor>Fardin Samadi</actor>
-    </credits>
-    <date>2015</date>
-    <country lang="fa">ایران</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <star-rating system="IMDB">
-      <value>3.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261207063000 +0000" stop="20261207071500 +0000" channel="comedy">
+  <programme start="20261207223000 +0000" stop="20261207231500 +0000" channel="comedy">
     <title lang="fa">کوچه آقاقیا</title>
     <title lang="en">Kooche Aghaghia</title>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
     <sub-title lang="fa">قسمت ۲۸</sub-title>
-    <episode-num system="onscreen">S01E26</episode-num>
-    <episode-num system="xmltv_ns">0.25.</episode-num>
+    <episode-num system="onscreen">S01E27</episode-num>
+    <episode-num system="xmltv_ns">0.26.</episode-num>
     <rating>
       <value>PG</value>
     </rating>
@@ -4445,15 +4339,15 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">کمدی</category>
     <category lang="fa">خانوادگی</category>
   </programme>
-  <programme start="20261207074500 +0000" stop="20261207080400 +0000" channel="comedy">
+  <programme start="20261207234500 +0000" stop="20261208000300 +0000" channel="comedy">
     <title lang="fa">اولین ازدواج جورجی و مندی</title>
     <title lang="en">Georgie &amp; Mandy's First Marriage</title>
     <icon src="https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.</desc>
-    <sub-title lang="fa">پولِ تلویزیون</sub-title>
-    <episode-num system="onscreen">S01E18</episode-num>
-    <episode-num system="xmltv_ns">0.17.</episode-num>
+    <sub-title lang="fa">خانم‌ها عاشق برانچ‌اند</sub-title>
+    <episode-num system="onscreen">S01E20</episode-num>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
     <rating>
       <value>PG</value>
     </rating>
@@ -4471,113 +4365,6 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">فانتزی</category>
     <star-rating system="IMDB">
       <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261207081000 +0000" stop="20261207082800 +0000" channel="comedy">
-    <title lang="fa">اولین ازدواج جورجی و مندی</title>
-    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
-    <sub-title lang="fa">خبرچین در برابر بیکارِ تنبل</sub-title>
-    <episode-num system="onscreen">S01E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <credits>
-      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
-      <actor>Montana Jordan</actor>
-      <actor>Emily Osment</actor>
-      <actor>Rachel Bay Jones</actor>
-      <actor>Will Sasso</actor>
-      <actor>Dougie Baldwin</actor>
-    </credits>
-    <date>2024</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">کمدی</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261207091500 +0000" stop="20261207100000 +0000" channel="comedy">
-    <title lang="fa">کمربندها را ببندیم</title>
-    <title lang="en">Fasten Our Seatbelt</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
-    <sub-title lang="fa">قسمت سیزدهم</sub-title>
-    <episode-num system="onscreen">S01E54</episode-num>
-    <episode-num system="xmltv_ns">0.53.</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-    <credits>
-      <director>مهدی مظلومی</director>
-    </credits>
-    <date>2009</date>
-    <country lang="fa">ایران</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">خانوادگی</category>
-    <star-rating system="IMDB">
-      <value>5.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261207101500 +0000" stop="20261207104400 +0000" channel="comedy">
-    <title lang="fa">بدترین جادوگر</title>
-    <title lang="en">The Worst Witch</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/eFVdb2W8Ok5iqWHz1i4fGfUi1Em.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/fLhJKgPKeBsQaSe0i7VOnRQl37r.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] دختر جادوگر جوان، میلدرد هابل، هرجا می‌رود دردسر و خرابکاری دنبالش است. اما با کمک دوستانش، همیشه درست به‌موقع از فاجعه نجات پیدا می‌کند.</desc>
-    <sub-title lang="fa">بدترین مدیر مدرسه</sub-title>
-    <episode-num system="onscreen">S01E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-    <rating>
-      <value>+7</value>
-    </rating>
-    <credits>
-      <director>Jill Murphy, Brian Grant</director>
-      <actor>Lydia Page</actor>
-      <actor>Megan Hughes</actor>
-      <actor>Tamara Smart</actor>
-      <actor>Jenny Richardson</actor>
-      <actor>Dagny Rollins</actor>
-    </credits>
-    <date>2017</date>
-    <country lang="fa">آلمان</country>
-    <country lang="fa">بریتانیا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <star-rating system="IMDB">
-      <value>7.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261207113000 +0000" stop="20261207132100 +0000" channel="comedy">
-    <title lang="fa">ایران برگر</title>
-    <title lang="en">Iran Burger</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/lJYniNRM2i9wXnfWVHOB4PxygFZ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/qEz8dtnnXpfFTrFdaJoeUV9M1fc.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] درباره روستایی خیالی در ایران و رقابت دو نامزد برای جلب رأی مردم در یک انتخابات محلی، با تنش‌ها و احساسات انسانی در دل جامعه‌ای کوچک.</desc>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Masoud Jafari Jozani</director>
-      <actor>Ali Nasirian</actor>
-      <actor>Gohar Kheyrandish</actor>
-      <actor>Ahmad Mehranfar</actor>
-      <actor>Mohsen Tanabandeh</actor>
-      <actor>Fardin Samadi</actor>
-    </credits>
-    <date>2015</date>
-    <country lang="fa">ایران</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <star-rating system="IMDB">
-      <value>3.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261207203000 +0000" stop="20261207211700 +0000" channel="docs">
@@ -4693,7 +4480,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261207003000 +0000" stop="20261207030700 +0000" channel="fight">
     <title lang="fa">Bellator MMA</title>
     <title lang="en">Bellator MMA</title>
-    <icon src="https://image.tmdb.org/t/p/w500/xq6FEEn7FGRZ0S4Rt7YbsFBcSUI.jpg" width="500" height="750"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/syWSM3hqmPBXeaboapdrOqqWWNX.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w500/55CGau78sAiX1mEmCnLqvqRCY6D.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] https://m.youtube.com/watch?v=UtxXM_3QsdU&amp;ra=m</desc>
     <rating>
       <value>1.0</value>
@@ -5449,7 +5237,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261207170000 +0000" stop="20261207174800 +0000" channel="plus">
     <title lang="fa">مادهٔ تاریک</title>
     <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBc82qaA05ntzSnrVndw8scv4Bn.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
     <sub-title lang="fa">آیا از زندگی‌ات راضی هستی؟</sub-title>
@@ -6304,6 +6092,273 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>5.8/10</value>
     </star-rating>
   </programme>
+  <programme start="20261208001000 +0000" stop="20261208003000 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">چکمه‌های عذاب وجدان</sub-title>
+    <episode-num system="onscreen">S01E21</episode-num>
+    <episode-num system="xmltv_ns">0.20.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261208011500 +0000" stop="20261208020000 +0000" channel="comedy">
+    <title lang="fa">کمربندها را ببندیم</title>
+    <title lang="en">Fasten Our Seatbelt</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
+    <sub-title lang="fa">قسمت سیزدهم</sub-title>
+    <episode-num system="onscreen">S01E55</episode-num>
+    <episode-num system="xmltv_ns">0.54.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>مهدی مظلومی</director>
+    </credits>
+    <date>2009</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>5.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261208021500 +0000" stop="20261208024400 +0000" channel="comedy">
+    <title lang="fa">بدترین جادوگر</title>
+    <title lang="en">The Worst Witch</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/eFVdb2W8Ok5iqWHz1i4fGfUi1Em.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/fLhJKgPKeBsQaSe0i7VOnRQl37r.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] دختر جادوگر جوان، میلدرد هابل، هرجا می‌رود دردسر و خرابکاری دنبالش است. اما با کمک دوستانش، همیشه درست به‌موقع از فاجعه نجات پیدا می‌کند.</desc>
+    <sub-title lang="fa">بدترین مدیر مدرسه</sub-title>
+    <episode-num system="onscreen">S01E20</episode-num>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
+    <rating>
+      <value>+7</value>
+    </rating>
+    <credits>
+      <director>Jill Murphy, Brian Grant</director>
+      <actor>Lydia Page</actor>
+      <actor>Megan Hughes</actor>
+      <actor>Tamara Smart</actor>
+      <actor>Jenny Richardson</actor>
+      <actor>Dagny Rollins</actor>
+    </credits>
+    <date>2017</date>
+    <country lang="fa">آلمان</country>
+    <country lang="fa">بریتانیا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <star-rating system="IMDB">
+      <value>7.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261208033000 +0000" stop="20261208052200 +0000" channel="comedy">
+    <title lang="fa">مگ مگ</title>
+    <title lang="en">Mag Mag</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/g01fDs0AeLU50yCy92jsxCCkEHN.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/4XqjJ4iobn199K9Ox1rUREjV8lN.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] زنی که معشوقش را یک روح می‌کشد، در مسیر انتقام به‌تدریج هویت واقعی کسی را که باید از او انتقام بگیرد، کشف می‌کند.</desc>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Yuriyan Retriever</director>
+      <actor>Sara Minami</actor>
+      <actor>Aoi Yamada</actor>
+      <actor>Oshirō Maeda</actor>
+      <actor>Akari Takaishi</actor>
+      <actor>Takumi Saitoh</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">ژاپن</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">رمانتیک</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>6.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261208063000 +0000" stop="20261208071500 +0000" channel="comedy">
+    <title lang="fa">کوچه آقاقیا</title>
+    <title lang="en">Kooche Aghaghia</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <sub-title lang="fa">قسمت ۲۸</sub-title>
+    <episode-num system="onscreen">S01E27</episode-num>
+    <episode-num system="xmltv_ns">0.26.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Soroush Sehhat</director>
+      <actor>Reza Attaran</actor>
+      <actor>Ali Sadeghi</actor>
+      <actor>Reza Shafieijam</actor>
+      <actor>Yousef Teymouri</actor>
+      <actor>Majid Salehi</actor>
+    </credits>
+    <date>2016</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">خانوادگی</category>
+  </programme>
+  <programme start="20261208074500 +0000" stop="20261208080300 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.</desc>
+    <sub-title lang="fa">خانم‌ها عاشق برانچ‌اند</sub-title>
+    <episode-num system="onscreen">S01E20</episode-num>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261208081000 +0000" stop="20261208083000 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">چکمه‌های عذاب وجدان</sub-title>
+    <episode-num system="onscreen">S01E21</episode-num>
+    <episode-num system="xmltv_ns">0.20.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261208091500 +0000" stop="20261208100000 +0000" channel="comedy">
+    <title lang="fa">کمربندها را ببندیم</title>
+    <title lang="en">Fasten Our Seatbelt</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
+    <sub-title lang="fa">قسمت سیزدهم</sub-title>
+    <episode-num system="onscreen">S01E55</episode-num>
+    <episode-num system="xmltv_ns">0.54.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>مهدی مظلومی</director>
+    </credits>
+    <date>2009</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>5.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261208101500 +0000" stop="20261208104400 +0000" channel="comedy">
+    <title lang="fa">بدترین جادوگر</title>
+    <title lang="en">The Worst Witch</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/eFVdb2W8Ok5iqWHz1i4fGfUi1Em.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/fLhJKgPKeBsQaSe0i7VOnRQl37r.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] دختر جادوگر جوان، میلدرد هابل، هرجا می‌رود دردسر و خرابکاری دنبالش است. اما با کمک دوستانش، همیشه درست به‌موقع از فاجعه نجات پیدا می‌کند.</desc>
+    <sub-title lang="fa">بدترین مدیر مدرسه</sub-title>
+    <episode-num system="onscreen">S01E20</episode-num>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
+    <rating>
+      <value>+7</value>
+    </rating>
+    <credits>
+      <director>Jill Murphy, Brian Grant</director>
+      <actor>Lydia Page</actor>
+      <actor>Megan Hughes</actor>
+      <actor>Tamara Smart</actor>
+      <actor>Jenny Richardson</actor>
+      <actor>Dagny Rollins</actor>
+    </credits>
+    <date>2017</date>
+    <country lang="fa">آلمان</country>
+    <country lang="fa">بریتانیا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <star-rating system="IMDB">
+      <value>7.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261208113000 +0000" stop="20261208132200 +0000" channel="comedy">
+    <title lang="fa">مگ مگ</title>
+    <title lang="en">Mag Mag</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/g01fDs0AeLU50yCy92jsxCCkEHN.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/4XqjJ4iobn199K9Ox1rUREjV8lN.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] زنی که معشوقش را یک روح می‌کشد، در مسیر انتقام به‌تدریج هویت واقعی کسی را که باید از او انتقام بگیرد، کشف می‌کند.</desc>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Yuriyan Retriever</director>
+      <actor>Sara Minami</actor>
+      <actor>Aoi Yamada</actor>
+      <actor>Oshirō Maeda</actor>
+      <actor>Akari Takaishi</actor>
+      <actor>Takumi Saitoh</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">ژاپن</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">رمانتیک</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>6.8/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261208203000 +0000" stop="20261208211700 +0000" channel="docs">
     <title lang="fa">رازهای اقیانوس‌ها</title>
     <title lang="en">Drain the Oceans</title>
@@ -6980,7 +7035,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261208050000 +0000" stop="20261208054800 +0000" channel="plus">
     <title lang="fa">مادهٔ تاریک</title>
     <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBc82qaA05ntzSnrVndw8scv4Bn.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
     <sub-title lang="fa">آیا از زندگی‌ات راضی هستی؟</sub-title>
@@ -7143,7 +7198,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261208170000 +0000" stop="20261208175900 +0000" channel="plus">
     <title lang="fa">مادهٔ تاریک</title>
     <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBc82qaA05ntzSnrVndw8scv4Bn.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
     <sub-title lang="fa">سفری که یک‌بار در عمر پیش می‌آید</sub-title>
@@ -8515,7 +8570,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261209050000 +0000" stop="20261209055900 +0000" channel="plus">
     <title lang="fa">مادهٔ تاریک</title>
     <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBc82qaA05ntzSnrVndw8scv4Bn.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
     <sub-title lang="fa">سفری که یک‌بار در عمر پیش می‌آید</sub-title>
@@ -8693,7 +8748,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261209170000 +0000" stop="20261209175300 +0000" channel="plus">
     <title lang="fa">مادهٔ تاریک</title>
     <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBc82qaA05ntzSnrVndw8scv4Bn.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
     <sub-title lang="fa">جعبه</sub-title>
@@ -10673,7 +10728,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261210050000 +0000" stop="20261210055300 +0000" channel="plus">
     <title lang="fa">مادهٔ تاریک</title>
     <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBc82qaA05ntzSnrVndw8scv4Bn.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
     <sub-title lang="fa">جعبه</sub-title>
@@ -10867,7 +10922,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261210170000 +0000" stop="20261210180300 +0000" channel="plus">
     <title lang="fa">مادهٔ تاریک</title>
     <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBc82qaA05ntzSnrVndw8scv4Bn.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
     <sub-title lang="fa">راهرو</sub-title>
@@ -11942,7 +11997,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261211050000 +0000" stop="20261211060300 +0000" channel="plus">
     <title lang="fa">مادهٔ تاریک</title>
     <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBc82qaA05ntzSnrVndw8scv4Bn.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
     <sub-title lang="fa">راهرو</sub-title>
@@ -12246,8 +12301,8 @@ https://www.imdb.com/title/tt3816666/</desc>
     <icon src="https://image.tmdb.org/t/p/w300/mGnrjWWi6ZeXlt0U3Ky8gzpOhO3.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] داوغان، جراح موفقی در ازمیر، پس از سال‌ها دوری برای عروسی خواهرش به استانبول برمی‌گردد و با زخم‌های قدیمی، رازهای پنهان و دشمنی‌های خانوادگی روبه‌رو می‌شود. آشنایی با چاگلا، وکیل قوی و مصمم، او را به گذشته‌ای دردناک پیوند می‌زند. با یک سوءقصد در شب عروسی، همه‌چیز به هم می‌ریزد و داوغان باید میان ...</desc>
     <sub-title lang="fa">قسمت ششم</sub-title>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
     <rating>
       <value>+7</value>
     </rating>
@@ -12415,8 +12470,8 @@ https://www.imdb.com/title/tt3816666/</desc>
     <icon src="https://image.tmdb.org/t/p/w300/mGnrjWWi6ZeXlt0U3Ky8gzpOhO3.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] داوغان، جراح موفقی در ازمیر، پس از سال‌ها دوری برای عروسی خواهرش به استانبول برمی‌گردد و با زخم‌های قدیمی، رازهای پنهان و دشمنی‌های خانوادگی روبه‌رو می‌شود. آشنایی با چاگلا، وکیل قوی و مصمم، او را به گذشته‌ای دردناک پیوند می‌زند. با یک سوءقصد در شب عروسی، همه‌چیز به هم می‌ریزد و داوغان باید میان ...</desc>
     <sub-title lang="fa">قسمت ششم</sub-title>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
     <rating>
       <value>+7</value>
     </rating>
@@ -12615,12 +12670,31 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212164500 +0000" stop="20261212174500 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[زیرنویس]</desc>
+  <programme start="20261212164500 +0000" stop="20261212183900 +0000" channel="cinema">
+    <title lang="fa">مرد کیسه‌به‌دست</title>
+    <title lang="en">The Man with the Bag</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] وقتی کیف قرمز نمادین بابانوئل دزدیده می‌شود، کریسمس در آستانه نابودی قرار می‌گیرد. او برای نجات شب بزرگش، یک دزد از فهرست شیطان‌ها را به خدمت می‌گیرد تا با جمعی از خلافکارهای عجیب‌وغریب و کمک الف‌ها و گوزن‌ها، دست به سرقتی غیرمنتظره بزنند.</desc>
     <rating>
-      <value>1.0</value>
+      <value>PG</value>
     </rating>
+    <credits>
+      <director>Adam Shankman</director>
+      <actor>Alan Ritchson</actor>
+      <actor>Arnold Schwarzenegger</actor>
+      <actor>Awkwafina</actor>
+      <actor>Michael Cyril Creighton</actor>
+      <actor>Liza Koshy</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>6.4/10</value>
+    </star-rating>
   </programme>
   <programme start="20261212191500 +0000" stop="20261212203500 +0000" channel="cinema">
     <title lang="fa">جادهٔ هالو</title>
@@ -13597,7 +13671,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261212170000 +0000" stop="20261212175900 +0000" channel="plus">
     <title lang="fa">مادهٔ تاریک</title>
     <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBc82qaA05ntzSnrVndw8scv4Bn.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
     <sub-title lang="fa">بی‌جهان</sub-title>
@@ -13782,12 +13856,31 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213044500 +0000" stop="20261213054500 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[زیرنویس]</desc>
+  <programme start="20261213044500 +0000" stop="20261213063900 +0000" channel="cinema">
+    <title lang="fa">مرد کیسه‌به‌دست</title>
+    <title lang="en">The Man with the Bag</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] وقتی کیف قرمز نمادین بابانوئل دزدیده می‌شود، کریسمس در آستانه نابودی قرار می‌گیرد. او برای نجات شب بزرگش، یک دزد از فهرست شیطان‌ها را به خدمت می‌گیرد تا با جمعی از خلافکارهای عجیب‌وغریب و کمک الف‌ها و گوزن‌ها، دست به سرقتی غیرمنتظره بزنند.</desc>
     <rating>
-      <value>1.0</value>
+      <value>PG</value>
     </rating>
+    <credits>
+      <director>Adam Shankman</director>
+      <actor>Alan Ritchson</actor>
+      <actor>Arnold Schwarzenegger</actor>
+      <actor>Awkwafina</actor>
+      <actor>Michael Cyril Creighton</actor>
+      <actor>Liza Koshy</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>6.4/10</value>
+    </star-rating>
   </programme>
   <programme start="20261213071500 +0000" stop="20261213083500 +0000" channel="cinema">
     <title lang="fa">جادهٔ هالو</title>
@@ -13844,6 +13937,40 @@ https://www.imdb.com/title/tt3816666/</desc>
   </programme>
   <programme start="20261213114500 +0000" stop="20261213124500 +0000" channel="cinema">
     <title lang="fa">—</title>
+    <desc lang="fa">[دوبله]</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213155000 +0000" channel="cinema">
+    <title lang="fa">مَدِن</title>
+    <title lang="en">Madden</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] سفر شگفت‌انگیز جان مدن در کنار دوست صمیمی‌اش آل دیویس؛ از قهرمانی با رایدرز و تبدیل‌شدن به شناخته‌شده‌ترین صدای فوتبال، تا ساخت بازی جهانی Madden NFL.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>David O. Russell</director>
+      <actor>Nicolas Cage</actor>
+      <actor>Christian Bale</actor>
+      <actor>Kathryn Hahn</actor>
+      <actor>Sienna Miller</actor>
+      <actor>John Mulaney</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <star-rating system="IMDB">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213163000 +0000" stop="20261213173000 +0000" channel="cinema">
+    <title lang="fa">—</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/haQfpQpOdVxXgcfwjtdpTvnhskf.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/haQfpQpOdVxXgcfwjtdpTvnhskf.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله]</desc>
     <rating>
       <value>1.0</value>
@@ -15593,7 +15720,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261213050000 +0000" stop="20261213055900 +0000" channel="plus">
     <title lang="fa">مادهٔ تاریک</title>
     <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBc82qaA05ntzSnrVndw8scv4Bn.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
     <sub-title lang="fa">بی‌جهان</sub-title>
@@ -15769,7 +15896,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261213170000 +0000" stop="20261213175800 +0000" channel="plus">
     <title lang="fa">مادهٔ تاریک</title>
     <title lang="en">Dark Matter</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBc82qaA05ntzSnrVndw8scv4Bn.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/2DPmTlv8F0V1TQBPmlsGOVOhtWk.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیسون دسن به نسخه‌ای دیگر از زندگی‌اش ربوده می‌شود و برای بازگشت به خانواده‌اش، سفری هولناک را آغاز می‌کند تا آن‌ها را از ترسناک‌ترین دشمن ممکن نجات دهد: خودش.</desc>
     <sub-title lang="fa">ابرموضعیت</sub-title>
