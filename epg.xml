@@ -4477,12 +4477,10 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261207003000 +0000" stop="20261207030700 +0000" channel="fight">
-    <title lang="fa">Bellator MMA</title>
-    <title lang="en">Bellator MMA</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/syWSM3hqmPBXeaboapdrOqqWWNX.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w500/55CGau78sAiX1mEmCnLqvqRCY6D.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] https://m.youtube.com/watch?v=UtxXM_3QsdU&amp;ra=m</desc>
+  <programme start="20261207163000 +0000" stop="20261207174400 +0000" channel="fight">
+    <title lang="fa">جام جهانی تکواندو روز دوم</title>
+    <title lang="en">جام جهانی تکواندو روز دوم</title>
+    <desc lang="fa">[زبان اصلی] https://m.youtube.com/watch?v=9YBrSkVJM2M&amp;pp=ygURdGVha3dhbmRvIHdvbGRjdXA%3D&amp;ra=m</desc>
     <rating>
       <value>1.0</value>
     </rating>
@@ -5992,7 +5990,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261208141500 +0000" stop="20261208160000 +0000" channel="cinema">
     <title lang="fa">شماره یک</title>
     <title lang="en">Number One</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/or89P4LOBh450EygOzUffbJ9M07.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/jyoDDUjY6h19iMJfqDfxgpiM7en.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/mF4kH35jFW3Mxrm35DcK3uM8lOD.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] ها-مینِ ۱۸ ساله هر بار که غذای دست‌پخت مادرش را می‌خورد، عدد ۳۶۵ را می‌بیند و با هر لقمه این عدد کم می‌شود. او آن را شمارش معکوس مرگ مادرش می‌پندارد و از او و غذاهایش فاصله می‌گیرد. سال‌ها بعد، هنوز درگیر این کابوس است تا اینکه حقیقتی غیرمنتظره همه‌چیز را زیرورو می‌کند.</desc>
     <rating>
@@ -6017,7 +6015,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261208163000 +0000" stop="20261208182500 +0000" channel="cinema">
     <title lang="fa">هیولای مهربان</title>
     <title lang="en">Gentle Monster</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/A8ZP4aE0gq9FrHydF9HU4LCmrtF.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/ozpCKXUhZjhH3mM6GzC5dnvXcSF.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/tZg30lLnTwXFayKbVdgtk69zMim.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] پس از نقل‌مکان با خانواده‌اش به روستا، یک پیانیست مشهور رازی تکان‌دهنده را کشف می‌کند که او را وادار می‌کند با عشق، اعتماد و فریب روبه‌رو شود.</desc>
     <rating>
@@ -6044,7 +6042,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261208190000 +0000" stop="20261208204800 +0000" channel="cinema">
     <title lang="fa">آماده‌ای یا نه ۲: دارم میام</title>
     <title lang="en">Ready or Not 2: Here I Come</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/lE9CIX0NqKppnwopQdnabID6hZ1.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/fx2cEuadZK28VHKkc0F1nFR96i0.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/13ZcJzSGEqVgDSqsS9U5EkQwPkV.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] گریس پس از جان‌به‌در بردن از حمله‌ای مرگبار، می‌فهمد وارد مرحله‌ای تازه از بازی کابوس‌وار شده؛ این‌بار در کنار خواهر دورافتاده‌اش، فیث. او باید هم خودش و هم خواهرش را زنده نگه دارد و برای تصاحب کرسی قدرتی که جهان را کنترل می‌کند بجنگد، در حالی که چهار خاندان رقیب در تعقیب اویند.</desc>
     <rating>
@@ -6092,122 +6090,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261208001000 +0000" stop="20261208003000 +0000" channel="comedy">
-    <title lang="fa">اولین ازدواج جورجی و مندی</title>
-    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
-    <sub-title lang="fa">چکمه‌های عذاب وجدان</sub-title>
-    <episode-num system="onscreen">S01E21</episode-num>
-    <episode-num system="xmltv_ns">0.20.</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <credits>
-      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
-      <actor>Montana Jordan</actor>
-      <actor>Emily Osment</actor>
-      <actor>Rachel Bay Jones</actor>
-      <actor>Will Sasso</actor>
-      <actor>Dougie Baldwin</actor>
-    </credits>
-    <date>2024</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">کمدی</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261208011500 +0000" stop="20261208020000 +0000" channel="comedy">
-    <title lang="fa">کمربندها را ببندیم</title>
-    <title lang="en">Fasten Our Seatbelt</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
-    <sub-title lang="fa">قسمت سیزدهم</sub-title>
-    <episode-num system="onscreen">S01E55</episode-num>
-    <episode-num system="xmltv_ns">0.54.</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-    <credits>
-      <director>مهدی مظلومی</director>
-    </credits>
-    <date>2009</date>
-    <country lang="fa">ایران</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">خانوادگی</category>
-    <star-rating system="IMDB">
-      <value>5.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261208021500 +0000" stop="20261208024400 +0000" channel="comedy">
-    <title lang="fa">بدترین جادوگر</title>
-    <title lang="en">The Worst Witch</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/eFVdb2W8Ok5iqWHz1i4fGfUi1Em.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/fLhJKgPKeBsQaSe0i7VOnRQl37r.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] دختر جادوگر جوان، میلدرد هابل، هرجا می‌رود دردسر و خرابکاری دنبالش است. اما با کمک دوستانش، همیشه درست به‌موقع از فاجعه نجات پیدا می‌کند.</desc>
-    <sub-title lang="fa">بدترین مدیر مدرسه</sub-title>
-    <episode-num system="onscreen">S01E20</episode-num>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
-    <rating>
-      <value>+7</value>
-    </rating>
-    <credits>
-      <director>Jill Murphy, Brian Grant</director>
-      <actor>Lydia Page</actor>
-      <actor>Megan Hughes</actor>
-      <actor>Tamara Smart</actor>
-      <actor>Jenny Richardson</actor>
-      <actor>Dagny Rollins</actor>
-    </credits>
-    <date>2017</date>
-    <country lang="fa">آلمان</country>
-    <country lang="fa">بریتانیا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <star-rating system="IMDB">
-      <value>7.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261208033000 +0000" stop="20261208052200 +0000" channel="comedy">
-    <title lang="fa">مگ مگ</title>
-    <title lang="en">Mag Mag</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/g01fDs0AeLU50yCy92jsxCCkEHN.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/4XqjJ4iobn199K9Ox1rUREjV8lN.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] زنی که معشوقش را یک روح می‌کشد، در مسیر انتقام به‌تدریج هویت واقعی کسی را که باید از او انتقام بگیرد، کشف می‌کند.</desc>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Yuriyan Retriever</director>
-      <actor>Sara Minami</actor>
-      <actor>Aoi Yamada</actor>
-      <actor>Oshirō Maeda</actor>
-      <actor>Akari Takaishi</actor>
-      <actor>Takumi Saitoh</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">ژاپن</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">رمانتیک</category>
-    <category lang="fa">جنایی</category>
-    <star-rating system="IMDB">
-      <value>6.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261208063000 +0000" stop="20261208071500 +0000" channel="comedy">
+  <programme start="20261208223000 +0000" stop="20261208231500 +0000" channel="comedy">
     <title lang="fa">کوچه آقاقیا</title>
     <title lang="en">Kooche Aghaghia</title>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
     <sub-title lang="fa">قسمت ۲۸</sub-title>
-    <episode-num system="onscreen">S01E27</episode-num>
-    <episode-num system="xmltv_ns">0.26.</episode-num>
+    <episode-num system="onscreen">S01E28</episode-num>
+    <episode-num system="xmltv_ns">0.27.</episode-num>
     <rating>
       <value>PG</value>
     </rating>
@@ -6224,15 +6115,15 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">کمدی</category>
     <category lang="fa">خانوادگی</category>
   </programme>
-  <programme start="20261208074500 +0000" stop="20261208080300 +0000" channel="comedy">
+  <programme start="20261208234500 +0000" stop="20261209000600 +0000" channel="comedy">
     <title lang="fa">اولین ازدواج جورجی و مندی</title>
     <title lang="en">Georgie &amp; Mandy's First Marriage</title>
     <icon src="https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.</desc>
-    <sub-title lang="fa">خانم‌ها عاشق برانچ‌اند</sub-title>
-    <episode-num system="onscreen">S01E20</episode-num>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
+    <sub-title lang="fa">تصمیم‌های بزرگ</sub-title>
+    <episode-num system="onscreen">S01E22</episode-num>
+    <episode-num system="xmltv_ns">0.21.</episode-num>
     <rating>
       <value>PG</value>
     </rating>
@@ -6250,113 +6141,6 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">فانتزی</category>
     <star-rating system="IMDB">
       <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261208081000 +0000" stop="20261208083000 +0000" channel="comedy">
-    <title lang="fa">اولین ازدواج جورجی و مندی</title>
-    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
-    <sub-title lang="fa">چکمه‌های عذاب وجدان</sub-title>
-    <episode-num system="onscreen">S01E21</episode-num>
-    <episode-num system="xmltv_ns">0.20.</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <credits>
-      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
-      <actor>Montana Jordan</actor>
-      <actor>Emily Osment</actor>
-      <actor>Rachel Bay Jones</actor>
-      <actor>Will Sasso</actor>
-      <actor>Dougie Baldwin</actor>
-    </credits>
-    <date>2024</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">کمدی</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261208091500 +0000" stop="20261208100000 +0000" channel="comedy">
-    <title lang="fa">کمربندها را ببندیم</title>
-    <title lang="en">Fasten Our Seatbelt</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
-    <sub-title lang="fa">قسمت سیزدهم</sub-title>
-    <episode-num system="onscreen">S01E55</episode-num>
-    <episode-num system="xmltv_ns">0.54.</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-    <credits>
-      <director>مهدی مظلومی</director>
-    </credits>
-    <date>2009</date>
-    <country lang="fa">ایران</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">خانوادگی</category>
-    <star-rating system="IMDB">
-      <value>5.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261208101500 +0000" stop="20261208104400 +0000" channel="comedy">
-    <title lang="fa">بدترین جادوگر</title>
-    <title lang="en">The Worst Witch</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/eFVdb2W8Ok5iqWHz1i4fGfUi1Em.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/fLhJKgPKeBsQaSe0i7VOnRQl37r.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] دختر جادوگر جوان، میلدرد هابل، هرجا می‌رود دردسر و خرابکاری دنبالش است. اما با کمک دوستانش، همیشه درست به‌موقع از فاجعه نجات پیدا می‌کند.</desc>
-    <sub-title lang="fa">بدترین مدیر مدرسه</sub-title>
-    <episode-num system="onscreen">S01E20</episode-num>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
-    <rating>
-      <value>+7</value>
-    </rating>
-    <credits>
-      <director>Jill Murphy, Brian Grant</director>
-      <actor>Lydia Page</actor>
-      <actor>Megan Hughes</actor>
-      <actor>Tamara Smart</actor>
-      <actor>Jenny Richardson</actor>
-      <actor>Dagny Rollins</actor>
-    </credits>
-    <date>2017</date>
-    <country lang="fa">آلمان</country>
-    <country lang="fa">بریتانیا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <star-rating system="IMDB">
-      <value>7.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261208113000 +0000" stop="20261208132200 +0000" channel="comedy">
-    <title lang="fa">مگ مگ</title>
-    <title lang="en">Mag Mag</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/g01fDs0AeLU50yCy92jsxCCkEHN.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/4XqjJ4iobn199K9Ox1rUREjV8lN.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] زنی که معشوقش را یک روح می‌کشد، در مسیر انتقام به‌تدریج هویت واقعی کسی را که باید از او انتقام بگیرد، کشف می‌کند.</desc>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Yuriyan Retriever</director>
-      <actor>Sara Minami</actor>
-      <actor>Aoi Yamada</actor>
-      <actor>Oshirō Maeda</actor>
-      <actor>Akari Takaishi</actor>
-      <actor>Takumi Saitoh</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">ژاپن</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">رمانتیک</category>
-    <category lang="fa">جنایی</category>
-    <star-rating system="IMDB">
-      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261208203000 +0000" stop="20261208211700 +0000" channel="docs">
@@ -6404,8 +6188,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261208233000 +0000" stop="20261209003000 +0000" channel="docs">
     <title lang="fa">پشت پرده گزارش</title>
     <title lang="en">پشت پرده گزارش</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/xjXmJ3f6T9jueeZuzLkOaBVpFzV.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/xjXmJ3f6T9jueeZuzLkOaBVpFzV.jpg" width="500" height="750"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-67479.20261206-203652.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-67479.20261206-203652.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] وقتی رسانه جریان‌ساز می‌شود</desc>
     <episode-num system="onscreen">S01E12</episode-num>
     <episode-num system="xmltv_ns">0.11.</episode-num>
@@ -6461,6 +6245,14 @@ https://www.imdb.com/title/tt3816666/</desc>
     <star-rating system="IMDB">
       <value>8.5/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261208003000 +0000" stop="20261208014400 +0000" channel="fight">
+    <title lang="fa">جام جهانی تکواندو روز دوم</title>
+    <title lang="en">جام جهانی تکواندو روز دوم</title>
+    <desc lang="fa">[زبان اصلی] https://m.youtube.com/watch?v=9YBrSkVJM2M&amp;pp=ygURdGVha3dhbmRvIHdvbGRjdXA%3D&amp;ra=m</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
   </programme>
   <programme start="20261208130000 +0000" stop="20261208132500 +0000" channel="junior">
     <title lang="fa">کماندار نوجوان</title>
@@ -7116,8 +6908,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261208103000 +0000" stop="20261208113000 +0000" channel="plus">
     <title lang="fa">برداشت دوم</title>
     <title lang="en">برداشت دوم</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg" width="500" height="750"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68697.20261206-203908.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68697.20261206-203908.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] وایت پشت صحنه ساخت فیلم از نگاه کارگردان</desc>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="xmltv_ns">0.9.</episode-num>
@@ -7185,8 +6977,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261208154500 +0000" stop="20261208164500 +0000" channel="plus">
     <title lang="fa">منهای سی</title>
     <title lang="en">منهای سی</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/eZRsz5UechsmsWFgZf13lCDLNwd.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/eZRsz5UechsmsWFgZf13lCDLNwd.jpg" width="500" height="750"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68698.20261206-203917.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68698.20261206-203917.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] سفری به دنیای سینمای کوتاه</desc>
     <episode-num system="onscreen">S01E12</episode-num>
     <episode-num system="xmltv_ns">0.11.</episode-num>
@@ -7254,8 +7046,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="plus">
     <title lang="fa">برداشت دوم</title>
     <title lang="en">برداشت دوم</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg" width="500" height="750"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68697.20261206-203908.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68697.20261206-203908.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] وایت پشت صحنه ساخت فیلم از نگاه کارگردان</desc>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="xmltv_ns">0.9.</episode-num>
@@ -7666,7 +7458,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261209021500 +0000" stop="20261209040000 +0000" channel="cinema">
     <title lang="fa">شماره یک</title>
     <title lang="en">Number One</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/or89P4LOBh450EygOzUffbJ9M07.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/jyoDDUjY6h19iMJfqDfxgpiM7en.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/mF4kH35jFW3Mxrm35DcK3uM8lOD.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] ها-مینِ ۱۸ ساله هر بار که غذای دست‌پخت مادرش را می‌خورد، عدد ۳۶۵ را می‌بیند و با هر لقمه این عدد کم می‌شود. او آن را شمارش معکوس مرگ مادرش می‌پندارد و از او و غذاهایش فاصله می‌گیرد. سال‌ها بعد، هنوز درگیر این کابوس است تا اینکه حقیقتی غیرمنتظره همه‌چیز را زیرورو می‌کند.</desc>
     <rating>
@@ -7691,7 +7483,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261209043000 +0000" stop="20261209062500 +0000" channel="cinema">
     <title lang="fa">هیولای مهربان</title>
     <title lang="en">Gentle Monster</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/A8ZP4aE0gq9FrHydF9HU4LCmrtF.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/ozpCKXUhZjhH3mM6GzC5dnvXcSF.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/tZg30lLnTwXFayKbVdgtk69zMim.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] پس از نقل‌مکان با خانواده‌اش به روستا، یک پیانیست مشهور رازی تکان‌دهنده را کشف می‌کند که او را وادار می‌کند با عشق، اعتماد و فریب روبه‌رو شود.</desc>
     <rating>
@@ -7718,7 +7510,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261209070000 +0000" stop="20261209084800 +0000" channel="cinema">
     <title lang="fa">آماده‌ای یا نه ۲: دارم میام</title>
     <title lang="en">Ready or Not 2: Here I Come</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/lE9CIX0NqKppnwopQdnabID6hZ1.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/fx2cEuadZK28VHKkc0F1nFR96i0.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/13ZcJzSGEqVgDSqsS9U5EkQwPkV.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] گریس پس از جان‌به‌در بردن از حمله‌ای مرگبار، می‌فهمد وارد مرحله‌ای تازه از بازی کابوس‌وار شده؛ این‌بار در کنار خواهر دورافتاده‌اش، فیث. او باید هم خودش و هم خواهرش را زنده نگه دارد و برای تصاحب کرسی قدرتی که جهان را کنترل می‌کند بجنگد، در حالی که چهار خاندان رقیب در تعقیب اویند.</desc>
     <rating>
@@ -7889,6 +7681,59 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">درام</category>
     <star-rating system="IMDB">
       <value>6.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261209223000 +0000" stop="20261209231500 +0000" channel="comedy">
+    <title lang="fa">کوچه آقاقیا</title>
+    <title lang="en">Kooche Aghaghia</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <sub-title lang="fa">قسمت ۲۸</sub-title>
+    <episode-num system="onscreen">S01E29</episode-num>
+    <episode-num system="xmltv_ns">0.28.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Soroush Sehhat</director>
+      <actor>Reza Attaran</actor>
+      <actor>Ali Sadeghi</actor>
+      <actor>Reza Shafieijam</actor>
+      <actor>Yousef Teymouri</actor>
+      <actor>Majid Salehi</actor>
+    </credits>
+    <date>2016</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">خانوادگی</category>
+  </programme>
+  <programme start="20261209234500 +0000" stop="20261210000300 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.</desc>
+    <sub-title lang="fa">نامه‌های هواداران و موسیقی ارگ قدیمی</sub-title>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261209203000 +0000" stop="20261209211700 +0000" channel="docs">
@@ -8557,8 +8402,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261209034500 +0000" stop="20261209044500 +0000" channel="plus">
     <title lang="fa">منهای سی</title>
     <title lang="en">منهای سی</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/eZRsz5UechsmsWFgZf13lCDLNwd.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/eZRsz5UechsmsWFgZf13lCDLNwd.jpg" width="500" height="750"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68698.20261206-203917.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68698.20261206-203917.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] سفری به دنیای سینمای کوتاه</desc>
     <episode-num system="onscreen">S01E12</episode-num>
     <episode-num system="xmltv_ns">0.11.</episode-num>
@@ -9109,94 +8954,14 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>9.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261209001500 +0000" stop="20261209011500 +0000" channel="series">
-    <title lang="fa">ردیاب</title>
-    <title lang="en">Tracker</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-63433.20261023-222125.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-63433.20261023-201111.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] کولتر شاو، بقاگری تنها و جستجوگر پاداش، در سفرهایش به حل معماها برای شهروندان و نیروهای انتظامی کمک می‌کند. در این میان، او با چالش‌های خانوادگی‌اش نیز روبروست و تلاش می‌کند تا تعادل میان کار و زندگی شخصی‌اش را حفظ کند.</desc>
-    <episode-num system="onscreen">S03E13</episode-num>
-    <episode-num system="xmltv_ns">2.12.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director> Ben H. Winters</director>
-      <actor>Justin HartleyFiona ReneChris Lee</actor>
-    </credits>
-    <date>2025</date>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">جنایی</category>
-    <star-rating system="IMDB">
-      <value>7.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261209013000 +0000" stop="20261209022000 +0000" channel="series">
-    <title lang="fa">آینه سیاه</title>
-    <title lang="en">Black Mirror</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68339.20261120-134956.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68339.20261120-000926.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] مجموعه‌ای گلچینی که در حال کاوش در چندجهانی پیچیده و پیشرفته است که در آن بزرگ‌ترین نوآوری‌های بشر و تاریک‌ترین غرایز با هم برخورد می‌کنند.</desc>
-    <episode-num system="onscreen">S04E03</episode-num>
-    <episode-num system="xmltv_ns">3.2.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Charlie Brooker</director>
-      <actor>Anjana VasanCristin MiliotiJesse Plemons</actor>
-    </credits>
-    <date>2011</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>8.7/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261209024500 +0000" stop="20261209034500 +0000" channel="series">
-    <title lang="fa">—</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/msz3fpcG44UNUTiTY8pS2NOGsA5.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/original/pO2jWNqVF3DeJh9Dcxxjr74Fiws.png" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس]</desc>
-    <rating>
-      <value>1.0</value>
-    </rating>
-  </programme>
-  <programme start="20261209040000 +0000" stop="20261209045000 +0000" channel="series">
-    <title lang="fa">شیطان</title>
-    <title lang="en">Evil</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-67493.20261115-093815.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68498.20261121-064106.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] یک روانشناس بالینی زن شکاک به یک کشیش در حال آموزش و یک کارگر می‌پیوندد، تا در مورد معجزات، جن‌زدگی و دیگر اتفاقات فراطبیعی تحقیق کنند.</desc>
-    <episode-num system="onscreen">S02E02</episode-num>
-    <episode-num system="xmltv_ns">1.1.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Michelle King</director>
-      <actor>Katja HerbersMike ColterAasif Mandvi</actor>
-    </credits>
-    <date>2024</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">جنایی</category>
-    <category lang="fa">ترسناک</category>
-    <star-rating system="IMDB">
-      <value>7.7/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261209054500 +0000" stop="20261209063000 +0000" channel="series">
+  <programme start="20261209214500 +0000" stop="20261209223000 +0000" channel="series">
     <title lang="fa">۹۱۱</title>
     <title lang="en">9-1-1</title>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-55094.20260911-012045.jpg" width="780" height="439"/>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-52767.20260826-101409.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] داستان نیروهای موقعیت‌های ویژه که سریعاً و به‌عنوان اولین واحد به موقعیت اعزام می‌شوند تا با بدترین و وخیم‌ترین وضعیت‌ها دست و پنجه نرم کنند.</desc>
-    <episode-num system="onscreen">S08E02</episode-num>
-    <episode-num system="xmltv_ns">7.1.</episode-num>
+    <episode-num system="onscreen">S08E03</episode-num>
+    <episode-num system="xmltv_ns">7.2.</episode-num>
     <rating>
       <value>+14</value>
     </rating>
@@ -9209,15 +8974,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261209070000 +0000" stop="20261209074300 +0000" channel="series">
+  <programme start="20261209230000 +0000" stop="20261209234200 +0000" channel="series">
     <title lang="fa">فلش</title>
     <title lang="en">The Flash</title>
     <icon src="https://image.tmdb.org/t/p/w1280/7k9xmm2rxFJ2rsvhWozQQz874NB.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/uDnx0j18nFM4JFLMviF3GK1biTF.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] پس از اصابت صاعقه و بیدار شدن از کمای نه‌ماهه، بری آلن قدرتی خارق‌العاده برای سرعتی فراانسانی به دست می‌آورد و با کمک تیم S.T.A.R. Labs در نقش فلش، برای محافظت از شهرش می‌جنگد.</desc>
-    <sub-title lang="fa">تاریک نگهش دار</sub-title>
-    <episode-num system="onscreen">S08E17</episode-num>
-    <episode-num system="xmltv_ns">7.16.</episode-num>
+    <sub-title lang="fa">مردی با کراوات زرد</sub-title>
+    <episode-num system="onscreen">S08E18</episode-num>
+    <episode-num system="xmltv_ns">7.17.</episode-num>
     <rating>
       <value>+14</value>
     </rating>
@@ -9234,86 +8999,6 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">درام</category>
     <category lang="fa">اکشن</category>
     <category lang="fa">ماجراجویی</category>
-    <star-rating system="IMDB">
-      <value>7.7/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261209081500 +0000" stop="20261209091500 +0000" channel="series">
-    <title lang="fa">ردیاب</title>
-    <title lang="en">Tracker</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-63433.20261023-222125.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-63433.20261023-201111.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] کولتر شاو، بقاگری تنها و جستجوگر پاداش، در سفرهایش به حل معماها برای شهروندان و نیروهای انتظامی کمک می‌کند. در این میان، او با چالش‌های خانوادگی‌اش نیز روبروست و تلاش می‌کند تا تعادل میان کار و زندگی شخصی‌اش را حفظ کند.</desc>
-    <episode-num system="onscreen">S03E13</episode-num>
-    <episode-num system="xmltv_ns">2.12.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director> Ben H. Winters</director>
-      <actor>Justin HartleyFiona ReneChris Lee</actor>
-    </credits>
-    <date>2025</date>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">جنایی</category>
-    <star-rating system="IMDB">
-      <value>7.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261209093000 +0000" stop="20261209102000 +0000" channel="series">
-    <title lang="fa">آینه سیاه</title>
-    <title lang="en">Black Mirror</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68339.20261120-134956.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68339.20261120-000926.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] مجموعه‌ای گلچینی که در حال کاوش در چندجهانی پیچیده و پیشرفته است که در آن بزرگ‌ترین نوآوری‌های بشر و تاریک‌ترین غرایز با هم برخورد می‌کنند.</desc>
-    <episode-num system="onscreen">S04E03</episode-num>
-    <episode-num system="xmltv_ns">3.2.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Charlie Brooker</director>
-      <actor>Anjana VasanCristin MiliotiJesse Plemons</actor>
-    </credits>
-    <date>2011</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>8.7/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261209104500 +0000" stop="20261209114500 +0000" channel="series">
-    <title lang="fa">—</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/msz3fpcG44UNUTiTY8pS2NOGsA5.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/original/pO2jWNqVF3DeJh9Dcxxjr74Fiws.png" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس]</desc>
-    <rating>
-      <value>1.0</value>
-    </rating>
-  </programme>
-  <programme start="20261209120000 +0000" stop="20261209125000 +0000" channel="series">
-    <title lang="fa">شیطان</title>
-    <title lang="en">Evil</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-67493.20261115-093815.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68498.20261121-064106.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] یک روانشناس بالینی زن شکاک به یک کشیش در حال آموزش و یک کارگر می‌پیوندد، تا در مورد معجزات، جن‌زدگی و دیگر اتفاقات فراطبیعی تحقیق کنند.</desc>
-    <episode-num system="onscreen">S02E02</episode-num>
-    <episode-num system="xmltv_ns">1.1.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Michelle King</director>
-      <actor>Katja HerbersMike ColterAasif Mandvi</actor>
-    </credits>
-    <date>2024</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">جنایی</category>
-    <category lang="fa">ترسناک</category>
     <star-rating system="IMDB">
       <value>7.7/10</value>
     </star-rating>
@@ -9989,6 +9674,59 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">تاریخی</category>
     <star-rating system="IMDB">
       <value>6.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261210223000 +0000" stop="20261210231500 +0000" channel="comedy">
+    <title lang="fa">کوچه آقاقیا</title>
+    <title lang="en">Kooche Aghaghia</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <sub-title lang="fa">قسمت ۲۸</sub-title>
+    <episode-num system="onscreen">S01E30</episode-num>
+    <episode-num system="xmltv_ns">0.29.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Soroush Sehhat</director>
+      <actor>Reza Attaran</actor>
+      <actor>Ali Sadeghi</actor>
+      <actor>Reza Shafieijam</actor>
+      <actor>Yousef Teymouri</actor>
+      <actor>Majid Salehi</actor>
+    </credits>
+    <date>2016</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">خانوادگی</category>
+  </programme>
+  <programme start="20261210234500 +0000" stop="20261211000600 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.</desc>
+    <sub-title lang="fa">دست‌های آلوده و حصار سیم‌خاردار</sub-title>
+    <episode-num system="onscreen">S02E04</episode-num>
+    <episode-num system="xmltv_ns">1.3.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261210203000 +0000" stop="20261210211700 +0000" channel="docs">
@@ -11054,6 +10792,55 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.7/10</value>
     </star-rating>
   </programme>
+  <programme start="20261210214500 +0000" stop="20261210223000 +0000" channel="series">
+    <title lang="fa">۹۱۱</title>
+    <title lang="en">9-1-1</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-55094.20260911-012045.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-52767.20260826-101409.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] داستان نیروهای موقعیت‌های ویژه که سریعاً و به‌عنوان اولین واحد به موقعیت اعزام می‌شوند تا با بدترین و وخیم‌ترین وضعیت‌ها دست و پنجه نرم کنند.</desc>
+    <episode-num system="onscreen">S08E04</episode-num>
+    <episode-num system="xmltv_ns">7.3.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <date>2018</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <star-rating system="IMDB">
+      <value>7.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261210234200 +0000" channel="series">
+    <title lang="fa">فلش</title>
+    <title lang="en">The Flash</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7k9xmm2rxFJ2rsvhWozQQz874NB.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/uDnx0j18nFM4JFLMviF3GK1biTF.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پس از اصابت صاعقه و بیدار شدن از کمای نه‌ماهه، بری آلن قدرتی خارق‌العاده برای سرعتی فراانسانی به دست می‌آورد و با کمک تیم S.T.A.R. Labs در نقش فلش، برای محافظت از شهرش می‌جنگد.</desc>
+    <sub-title lang="fa">منفی (۱)</sub-title>
+    <episode-num system="onscreen">S08E19</episode-num>
+    <episode-num system="xmltv_ns">7.18.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Geoff Johns, Greg Berlanti, Andrew Kreisberg</director>
+      <actor>Grant Gustin</actor>
+      <actor>Candice Patton</actor>
+      <actor>Danielle Panabaker</actor>
+      <actor>Danielle Nicolet</actor>
+      <actor>Kayla Compton</actor>
+    </credits>
+    <date>2021</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>7.7/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261210203000 +0000" stop="20261210214000 +0000" channel="turkey">
     <title lang="fa">ولیعهد</title>
     <title lang="en">Crown Prince</title>
@@ -11389,6 +11176,273 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">نوستالژی</category>
     <star-rating system="IMDB">
       <value>7.1/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211001000 +0000" stop="20261211002900 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">تست بارداری و پروستات یک پیرمرد</sub-title>
+    <episode-num system="onscreen">S02E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211011500 +0000" stop="20261211020000 +0000" channel="comedy">
+    <title lang="fa">کمربندها را ببندیم</title>
+    <title lang="en">Fasten Our Seatbelt</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
+    <sub-title lang="fa">قسمت سیزدهم</sub-title>
+    <episode-num system="onscreen">S01E58</episode-num>
+    <episode-num system="xmltv_ns">0.57.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>مهدی مظلومی</director>
+    </credits>
+    <date>2009</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>5.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211021500 +0000" stop="20261211024100 +0000" channel="comedy">
+    <title lang="fa">باشگاه پرستاران بچه</title>
+    <title lang="en">The Baby-Sitters Club</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/s0VgsN6iWdQGfc7lO1JT5Y9Ei6P.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/afyG6cPl0jeV3SwNwyZxRG0Q9wd.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در این اقتباس امروزی از مجموعه کتاب محبوب، پنج دوست صمیمی یک کسب‌وکار پرهیجان و ماجراجویانه برای نگهداری از بچه‌ها راه می‌اندازند.</desc>
+    <sub-title lang="fa">حقیقت دربارهٔ استیسی</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>Rachel Shukert</director>
+      <actor>Sophie Grace</actor>
+      <actor>Momona Tamada</actor>
+      <actor>Shay Rudolph</actor>
+      <actor>Malia Baker</actor>
+    </credits>
+    <date>2020</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211033000 +0000" stop="20261211051000 +0000" channel="comedy">
+    <title lang="fa">فداکاری</title>
+    <title lang="en">Sacrifice</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/12kgv64tdeBHGCtTsZAb7nNaJX5.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/aq09lGYP1rK0tzse4dJRvYK87od.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در یک مراسم خیریه پرزرق‌وبرق در جزیره‌ای یونانی، یک ستارهٔ سینمای بداقبال ناگهان در نقش قهرمان زندگی‌اش قرار می‌گیرد، وقتی یک فرقهٔ آخرالزمانی آتشفشانی او را گروگان می‌گیرد.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Romain Gavras</director>
+      <actor>Chris Evans</actor>
+      <actor>Anya Taylor-Joy</actor>
+      <actor>Vincent Cassel</actor>
+      <actor>Salma Hayek Pinault</actor>
+      <actor>John Malkovich</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">فرانسه</country>
+    <country lang="fa">یونان</country>
+    <country lang="fa">قبرس</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">رمانتیک</category>
+    <category lang="fa">ترسناک</category>
+    <star-rating system="IMDB">
+      <value>5.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211063000 +0000" stop="20261211071500 +0000" channel="comedy">
+    <title lang="fa">کوچه آقاقیا</title>
+    <title lang="en">Kooche Aghaghia</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <sub-title lang="fa">قسمت ۲۸</sub-title>
+    <episode-num system="onscreen">S01E30</episode-num>
+    <episode-num system="xmltv_ns">0.29.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Soroush Sehhat</director>
+      <actor>Reza Attaran</actor>
+      <actor>Ali Sadeghi</actor>
+      <actor>Reza Shafieijam</actor>
+      <actor>Yousef Teymouri</actor>
+      <actor>Majid Salehi</actor>
+    </credits>
+    <date>2016</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">خانوادگی</category>
+  </programme>
+  <programme start="20261211074500 +0000" stop="20261211080600 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.</desc>
+    <sub-title lang="fa">دست‌های آلوده و حصار سیم‌خاردار</sub-title>
+    <episode-num system="onscreen">S02E04</episode-num>
+    <episode-num system="xmltv_ns">1.3.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211081000 +0000" stop="20261211082900 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">تست بارداری و پروستات یک پیرمرد</sub-title>
+    <episode-num system="onscreen">S02E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211091500 +0000" stop="20261211100000 +0000" channel="comedy">
+    <title lang="fa">کمربندها را ببندیم</title>
+    <title lang="en">Fasten Our Seatbelt</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
+    <sub-title lang="fa">قسمت سیزدهم</sub-title>
+    <episode-num system="onscreen">S01E58</episode-num>
+    <episode-num system="xmltv_ns">0.57.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>مهدی مظلومی</director>
+    </credits>
+    <date>2009</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>5.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211101500 +0000" stop="20261211104100 +0000" channel="comedy">
+    <title lang="fa">باشگاه پرستاران بچه</title>
+    <title lang="en">The Baby-Sitters Club</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/s0VgsN6iWdQGfc7lO1JT5Y9Ei6P.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/afyG6cPl0jeV3SwNwyZxRG0Q9wd.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در این اقتباس امروزی از مجموعه کتاب محبوب، پنج دوست صمیمی یک کسب‌وکار پرهیجان و ماجراجویانه برای نگهداری از بچه‌ها راه می‌اندازند.</desc>
+    <sub-title lang="fa">حقیقت دربارهٔ استیسی</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>Rachel Shukert</director>
+      <actor>Sophie Grace</actor>
+      <actor>Momona Tamada</actor>
+      <actor>Shay Rudolph</actor>
+      <actor>Malia Baker</actor>
+    </credits>
+    <date>2020</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211113000 +0000" stop="20261211131000 +0000" channel="comedy">
+    <title lang="fa">فداکاری</title>
+    <title lang="en">Sacrifice</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/12kgv64tdeBHGCtTsZAb7nNaJX5.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/aq09lGYP1rK0tzse4dJRvYK87od.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در یک مراسم خیریه پرزرق‌وبرق در جزیره‌ای یونانی، یک ستارهٔ سینمای بداقبال ناگهان در نقش قهرمان زندگی‌اش قرار می‌گیرد، وقتی یک فرقهٔ آخرالزمانی آتشفشانی او را گروگان می‌گیرد.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Romain Gavras</director>
+      <actor>Chris Evans</actor>
+      <actor>Anya Taylor-Joy</actor>
+      <actor>Vincent Cassel</actor>
+      <actor>Salma Hayek Pinault</actor>
+      <actor>John Malkovich</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">فرانسه</country>
+    <country lang="fa">یونان</country>
+    <country lang="fa">قبرس</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">رمانتیک</category>
+    <category lang="fa">ترسناک</category>
+    <star-rating system="IMDB">
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261211203000 +0000" stop="20261211211700 +0000" channel="docs">
@@ -12234,6 +12288,55 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">درام</category>
     <category lang="fa">اکشن</category>
     <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>7.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211214500 +0000" stop="20261211223000 +0000" channel="series">
+    <title lang="fa">۹۱۱</title>
+    <title lang="en">9-1-1</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-55094.20260911-012045.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-52767.20260826-101409.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] داستان نیروهای موقعیت‌های ویژه که سریعاً و به‌عنوان اولین واحد به موقعیت اعزام می‌شوند تا با بدترین و وخیم‌ترین وضعیت‌ها دست و پنجه نرم کنند.</desc>
+    <episode-num system="onscreen">S08E05</episode-num>
+    <episode-num system="xmltv_ns">7.4.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <date>2018</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <star-rating system="IMDB">
+      <value>7.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211230000 +0000" stop="20261211234300 +0000" channel="series">
+    <title lang="fa">فلش</title>
+    <title lang="en">The Flash</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7k9xmm2rxFJ2rsvhWozQQz874NB.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/uDnx0j18nFM4JFLMviF3GK1biTF.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پس از اصابت صاعقه و بیدار شدن از کمای نه‌ماهه، بری آلن قدرتی خارق‌العاده برای سرعتی فراانسانی به دست می‌آورد و با کمک تیم S.T.A.R. Labs در نقش فلش، برای محافظت از شهرش می‌جنگد.</desc>
+    <sub-title lang="fa">منفی (۲)</sub-title>
+    <episode-num system="onscreen">S08E20</episode-num>
+    <episode-num system="xmltv_ns">7.19.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Geoff Johns, Greg Berlanti, Andrew Kreisberg</director>
+      <actor>Grant Gustin</actor>
+      <actor>Candice Patton</actor>
+      <actor>Danielle Panabaker</actor>
+      <actor>Danielle Nicolet</actor>
+      <actor>Kayla Compton</actor>
+    </credits>
+    <date>2021</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
     <star-rating system="IMDB">
       <value>7.7/10</value>
     </star-rating>
@@ -13802,6 +13905,243 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">جنایی</category>
     <star-rating system="IMDB">
       <value>7.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212001500 +0000" stop="20261212011500 +0000" channel="series">
+    <title lang="fa">ردیاب</title>
+    <title lang="en">Tracker</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-63433.20261023-222125.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-63433.20261023-201111.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] کولتر شاو، بقاگری تنها و جستجوگر پاداش، در سفرهایش به حل معماها برای شهروندان و نیروهای انتظامی کمک می‌کند. در این میان، او با چالش‌های خانوادگی‌اش نیز روبروست و تلاش می‌کند تا تعادل میان کار و زندگی شخصی‌اش را حفظ کند.</desc>
+    <episode-num system="onscreen">S03E16</episode-num>
+    <episode-num system="xmltv_ns">2.15.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director> Ben H. Winters</director>
+      <actor>Justin HartleyFiona ReneChris Lee</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>7.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212013000 +0000" stop="20261212022000 +0000" channel="series">
+    <title lang="fa">آینه سیاه</title>
+    <title lang="en">Black Mirror</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68339.20261120-134956.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68339.20261120-000926.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] مجموعه‌ای گلچینی که در حال کاوش در چندجهانی پیچیده و پیشرفته است که در آن بزرگ‌ترین نوآوری‌های بشر و تاریک‌ترین غرایز با هم برخورد می‌کنند.</desc>
+    <episode-num system="onscreen">S04E06</episode-num>
+    <episode-num system="xmltv_ns">3.5.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Charlie Brooker</director>
+      <actor>Anjana VasanCristin MiliotiJesse Plemons</actor>
+    </credits>
+    <date>2011</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>8.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212024500 +0000" stop="20261212033500 +0000" channel="series">
+    <title lang="fa">سازمان</title>
+    <title lang="en">The Agency</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/msz3fpcG44UNUTiTY8pS2NOGsA5.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-70712.20261206-184018.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس]  دنیایی از دسیسه‌های عمیق‌تر را دنبال می‌کند، با شخصیت‌هایی که در حال مبارزه با تهدیدات وجودی برای ملت و جهان هستند.</desc>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <actor>Michael FassbenderJeffrey WrightJodie Turner-Smith</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <star-rating system="IMDB">
+      <value>7.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212045000 +0000" channel="series">
+    <title lang="fa">شیطان</title>
+    <title lang="en">Evil</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-67493.20261115-093815.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68498.20261121-064106.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] یک روانشناس بالینی زن شکاک به یک کشیش در حال آموزش و یک کارگر می‌پیوندد، تا در مورد معجزات، جن‌زدگی و دیگر اتفاقات فراطبیعی تحقیق کنند.</desc>
+    <episode-num system="onscreen">S02E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Michelle King</director>
+      <actor>Katja HerbersMike ColterAasif Mandvi</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ترسناک</category>
+    <star-rating system="IMDB">
+      <value>7.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212054500 +0000" stop="20261212063000 +0000" channel="series">
+    <title lang="fa">۹۱۱</title>
+    <title lang="en">9-1-1</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-55094.20260911-012045.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-52767.20260826-101409.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] داستان نیروهای موقعیت‌های ویژه که سریعاً و به‌عنوان اولین واحد به موقعیت اعزام می‌شوند تا با بدترین و وخیم‌ترین وضعیت‌ها دست و پنجه نرم کنند.</desc>
+    <episode-num system="onscreen">S08E05</episode-num>
+    <episode-num system="xmltv_ns">7.4.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <date>2018</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <star-rating system="IMDB">
+      <value>7.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212074300 +0000" channel="series">
+    <title lang="fa">فلش</title>
+    <title lang="en">The Flash</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7k9xmm2rxFJ2rsvhWozQQz874NB.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/uDnx0j18nFM4JFLMviF3GK1biTF.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پس از اصابت صاعقه و بیدار شدن از کمای نه‌ماهه، بری آلن قدرتی خارق‌العاده برای سرعتی فراانسانی به دست می‌آورد و با کمک تیم S.T.A.R. Labs در نقش فلش، برای محافظت از شهرش می‌جنگد.</desc>
+    <sub-title lang="fa">منفی (۲)</sub-title>
+    <episode-num system="onscreen">S08E20</episode-num>
+    <episode-num system="xmltv_ns">7.19.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Geoff Johns, Greg Berlanti, Andrew Kreisberg</director>
+      <actor>Grant Gustin</actor>
+      <actor>Candice Patton</actor>
+      <actor>Danielle Panabaker</actor>
+      <actor>Danielle Nicolet</actor>
+      <actor>Kayla Compton</actor>
+    </credits>
+    <date>2021</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>7.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212081500 +0000" stop="20261212091500 +0000" channel="series">
+    <title lang="fa">ردیاب</title>
+    <title lang="en">Tracker</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-63433.20261023-222125.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-63433.20261023-201111.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] کولتر شاو، بقاگری تنها و جستجوگر پاداش، در سفرهایش به حل معماها برای شهروندان و نیروهای انتظامی کمک می‌کند. در این میان، او با چالش‌های خانوادگی‌اش نیز روبروست و تلاش می‌کند تا تعادل میان کار و زندگی شخصی‌اش را حفظ کند.</desc>
+    <episode-num system="onscreen">S03E16</episode-num>
+    <episode-num system="xmltv_ns">2.15.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director> Ben H. Winters</director>
+      <actor>Justin HartleyFiona ReneChris Lee</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>7.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212102000 +0000" channel="series">
+    <title lang="fa">آینه سیاه</title>
+    <title lang="en">Black Mirror</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-68339.20261120-134956.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68339.20261120-000926.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] مجموعه‌ای گلچینی که در حال کاوش در چندجهانی پیچیده و پیشرفته است که در آن بزرگ‌ترین نوآوری‌های بشر و تاریک‌ترین غرایز با هم برخورد می‌کنند.</desc>
+    <episode-num system="onscreen">S04E06</episode-num>
+    <episode-num system="xmltv_ns">3.5.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Charlie Brooker</director>
+      <actor>Anjana VasanCristin MiliotiJesse Plemons</actor>
+    </credits>
+    <date>2011</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>8.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212104500 +0000" stop="20261212113500 +0000" channel="series">
+    <title lang="fa">سازمان</title>
+    <title lang="en">The Agency</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/msz3fpcG44UNUTiTY8pS2NOGsA5.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-70712.20261206-184018.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس]  دنیایی از دسیسه‌های عمیق‌تر را دنبال می‌کند، با شخصیت‌هایی که در حال مبارزه با تهدیدات وجودی برای ملت و جهان هستند.</desc>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <actor>Michael FassbenderJeffrey WrightJodie Turner-Smith</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <star-rating system="IMDB">
+      <value>7.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212125000 +0000" channel="series">
+    <title lang="fa">شیطان</title>
+    <title lang="en">Evil</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-67493.20261115-093815.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-68498.20261121-064106.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] یک روانشناس بالینی زن شکاک به یک کشیش در حال آموزش و یک کارگر می‌پیوندد، تا در مورد معجزات، جن‌زدگی و دیگر اتفاقات فراطبیعی تحقیق کنند.</desc>
+    <episode-num system="onscreen">S02E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Michelle King</director>
+      <actor>Katja HerbersMike ColterAasif Mandvi</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ترسناک</category>
+    <star-rating system="IMDB">
+      <value>7.7/10</value>
     </star-rating>
   </programme>
   <programme start="20261213000000 +0000" stop="20261213013000 +0000" channel="cinema">
