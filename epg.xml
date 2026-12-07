@@ -2540,7 +2540,7 @@ https://www.imdb.com/title/tt3816666/</desc>
     <title lang="en">Georgie &amp; Mandy's First Marriage</title>
     <icon src="https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.</desc>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانواده‌ی جوانشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
     <sub-title lang="fa">خانم‌ها عاشق برانچ‌اند</sub-title>
     <episode-num system="onscreen">S01E20</episode-num>
     <episode-num system="xmltv_ns">0.19.</episode-num>
@@ -9563,7 +9563,7 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261211011500 +0000" stop="20261211020000 +0000" channel="comedy">
+  <programme start="20261211010000 +0000" stop="20261211014500 +0000" channel="comedy">
     <title lang="fa">کمربندها را ببندیم</title>
     <title lang="en">Fasten Our Seatbelt</title>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
@@ -9723,7 +9723,7 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261211091500 +0000" stop="20261211100000 +0000" channel="comedy">
+  <programme start="20261211090000 +0000" stop="20261211094500 +0000" channel="comedy">
     <title lang="fa">کمربندها را ببندیم</title>
     <title lang="en">Fasten Our Seatbelt</title>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
@@ -12633,14 +12633,32 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213114500 +0000" stop="20261213124500 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[دوبله]</desc>
+  <programme start="20261213114500 +0000" stop="20261213133900 +0000" channel="cinema">
+    <title lang="fa">تله</title>
+    <title lang="en">The Snare</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/fi93gir8BfQnxCuapAOlcloRYGl.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/vfRfUcRbqqUBntpuJD9q4B4iZtY.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] وقتی یک دانش‌آموز دبیرستانی با مقدار کمی مواد دستگیر می‌شود، پلیس او را تحت فشار می‌گذارد تا خبرچین شود و او باید میان عزیزترین آدم‌های زندگی‌اش و آینده‌ای که برایش جنگیده، یکی را انتخاب کند.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+13</value>
     </rating>
+    <credits>
+      <director>Merlin Camozzi</director>
+      <actor>Cassady McClincy-Zhang</actor>
+      <actor>Dempsey Bryk</actor>
+      <actor>Dominic Bogart</actor>
+      <actor>Lucy Walters</actor>
+      <actor>Royce Johnson</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <star-rating system="IMDB">
+      <value>6.1/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261213140000 +0000" stop="20261213155000 +0000" channel="cinema">
+  <programme start="20261213141500 +0000" stop="20261213160500 +0000" channel="cinema">
     <title lang="fa">مَدِن</title>
     <title lang="en">Madden</title>
     <icon src="https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg" width="780" height="439"/>
@@ -12724,12 +12742,30 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213234500 +0000" stop="20261214004500 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[دوبله]</desc>
+  <programme start="20261213234500 +0000" stop="20261214013900 +0000" channel="cinema">
+    <title lang="fa">تله</title>
+    <title lang="en">The Snare</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/fi93gir8BfQnxCuapAOlcloRYGl.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/vfRfUcRbqqUBntpuJD9q4B4iZtY.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] وقتی یک دانش‌آموز دبیرستانی با مقدار کمی مواد دستگیر می‌شود، پلیس او را تحت فشار می‌گذارد تا خبرچین شود و او باید میان عزیزترین آدم‌های زندگی‌اش و آینده‌ای که برایش جنگیده، یکی را انتخاب کند.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+13</value>
     </rating>
+    <credits>
+      <director>Merlin Camozzi</director>
+      <actor>Cassady McClincy-Zhang</actor>
+      <actor>Dempsey Bryk</actor>
+      <actor>Dominic Bogart</actor>
+      <actor>Lucy Walters</actor>
+      <actor>Royce Johnson</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <star-rating system="IMDB">
+      <value>6.1/10</value>
+    </star-rating>
   </programme>
   <programme start="20261213203000 +0000" stop="20261213211700 +0000" channel="docs">
     <title lang="fa">رازهای اقیانوس‌ها</title>
@@ -13585,7 +13621,7 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261214020000 +0000" stop="20261214035000 +0000" channel="cinema">
+  <programme start="20261214021500 +0000" stop="20261214040500 +0000" channel="cinema">
     <title lang="fa">مَدِن</title>
     <title lang="en">Madden</title>
     <icon src="https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg" width="780" height="439"/>
@@ -13710,7 +13746,7 @@ https://www.imdb.com/title/tt3816666/</desc>
     <title lang="en">Clayface</title>
     <icon src="https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/9l1NuFjel2j89hiuiJbsxfblqjy.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] داستان صعود سریع مت هِیگن از پسربچه‌ای خیابانی در گاتهام تا ستاره هالیوود، با زخمی شدن وحشتناک به دست یک تبهکار محلی به تراژدی می‌کشد. رهاشده و درمانده، او درمانی پیشرفته را می‌پذیرد که ظاهرش را برمی‌گرداند، اما ذهنش را هم به‌هم می‌ریزد و او را به انتقامی ویرانگر می‌کشاند.</desc>
+    <desc lang="fa">[دوبله] داستان صعود سریع مت هِیگن از پسربچه‌ای خیابانی در گاتهام تا ستاره هالیوود، با زخمی شدن وحشتناک به دست یک تبهکار محلی به تراژدی می‌کشد. رهاشده و درمانده، او درمانی پیشرفته را می‌پذیرد که ظاهرش را برمی‌گرداند، اما ذهنش را هم به‌هم می‌ریزد و او را به انتقامی ویرانگر می‌کشاند.</desc>
     <rating>
       <value>+17</value>
     </rating>
