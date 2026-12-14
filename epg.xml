@@ -2674,8 +2674,8 @@ https://www.imdb.com/title/tt3816666/</desc>
     </star-rating>
   </programme>
   <programme start="20261214163000 +0000" stop="20261214201700 +0000" channel="fight">
-    <title lang="fa">PGF گرپلینگ</title>
-    <title lang="en">PGF گرپلینگ</title>
+    <title lang="fa">PGF جودو</title>
+    <title lang="en">PGF جودو</title>
     <desc lang="fa">[زبان اصلی]</desc>
     <rating>
       <value>1.0</value>
@@ -4413,8 +4413,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261215233000 +0000" stop="20261216003000 +0000" channel="docs">
     <title lang="fa">پشت پرده گزارش</title>
     <title lang="en">پشت پرده گزارش</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/xjXmJ3f6T9jueeZuzLkOaBVpFzV.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/xjXmJ3f6T9jueeZuzLkOaBVpFzV.jpg" width="500" height="750"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-70373.20261214-062628.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-70373.20261214-062628.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] وقتی رسانه جریان‌ساز می‌شود</desc>
     <episode-num system="onscreen">S01E13</episode-num>
     <episode-num system="xmltv_ns">0.12.</episode-num>
@@ -4426,7 +4426,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261215214500 +0000" stop="20261215223500 +0000" channel="family">
     <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
     <title lang="en">Percy Jackson and the Olympians</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/bQ5ilXsExPAgf1KpLZb98dDlvbX.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
     <episode-num system="onscreen">S01E01</episode-num>
@@ -4475,9 +4475,9 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261215003000 +0000" stop="20261215041700 +0000" channel="fight">
-    <title lang="fa">PGF گرپلینگ</title>
-    <title lang="en">PGF گرپلینگ</title>
+  <programme start="20261215163000 +0000" stop="20261215202000 +0000" channel="fight">
+    <title lang="fa">جودو گرند اسلم توکیو</title>
+    <title lang="en">جودو گرند اسلم توکیو</title>
     <desc lang="fa">[زبان اصلی]</desc>
     <rating>
       <value>1.0</value>
@@ -5131,8 +5131,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261215103000 +0000" stop="20261215113000 +0000" channel="plus">
     <title lang="fa">برداشت دوم</title>
     <title lang="en">برداشت دوم</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/lSd6nEnlaeQkswLLUgHC5gyuXyU.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/lSd6nEnlaeQkswLLUgHC5gyuXyU.jpg" width="500" height="750"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-71610.20261214-062938.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-71610.20261214-062938.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] وایت پشت صحنه ساخت فیلم از نگاه کارگردان</desc>
     <episode-num system="onscreen">S01E11</episode-num>
     <episode-num system="xmltv_ns">0.10.</episode-num>
@@ -5200,8 +5200,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261215154500 +0000" stop="20261215164500 +0000" channel="plus">
     <title lang="fa">منهای سی</title>
     <title lang="en">منهای سی</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="500" height="750"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-71609.20261214-062948.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-71609.20261214-062948.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] سفری به دنیای سینمای کوتاه</desc>
     <episode-num system="onscreen">S01E13</episode-num>
     <episode-num system="xmltv_ns">0.12.</episode-num>
@@ -5269,8 +5269,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261215190000 +0000" stop="20261215200000 +0000" channel="plus">
     <title lang="fa">برداشت دوم</title>
     <title lang="en">برداشت دوم</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/lSd6nEnlaeQkswLLUgHC5gyuXyU.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/lSd6nEnlaeQkswLLUgHC5gyuXyU.jpg" width="500" height="750"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-71610.20261214-062938.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-71610.20261214-062938.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] وایت پشت صحنه ساخت فیلم از نگاه کارگردان</desc>
     <episode-num system="onscreen">S01E11</episode-num>
     <episode-num system="xmltv_ns">0.10.</episode-num>
@@ -6368,7 +6368,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261216214500 +0000" stop="20261216222900 +0000" channel="family">
     <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
     <title lang="en">Percy Jackson and the Olympians</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/bQ5ilXsExPAgf1KpLZb98dDlvbX.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
     <sub-title lang="fa">من ارباب مطلق حمام می‌شوم</sub-title>
@@ -6417,6 +6417,14 @@ https://www.imdb.com/title/tt3816666/</desc>
     <star-rating system="IMDB">
       <value>8.5/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261216003000 +0000" stop="20261216042000 +0000" channel="fight">
+    <title lang="fa">جودو گرند اسلم توکیو</title>
+    <title lang="en">جودو گرند اسلم توکیو</title>
+    <desc lang="fa">[زبان اصلی]</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
   </programme>
   <programme start="20261216130000 +0000" stop="20261216132500 +0000" channel="junior">
     <title lang="fa">کماندار نوجوان</title>
@@ -6972,8 +6980,8 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261216034500 +0000" stop="20261216044500 +0000" channel="plus">
     <title lang="fa">منهای سی</title>
     <title lang="en">منهای سی</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/mPsf0GVm115YOrNn0EyLnqPRpcv.jpg" width="500" height="750"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-71609.20261214-062948.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-71609.20261214-062948.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] سفری به دنیای سینمای کوتاه</desc>
     <episode-num system="onscreen">S01E13</episode-num>
     <episode-num system="xmltv_ns">0.12.</episode-num>
@@ -8093,7 +8101,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261217214500 +0000" stop="20261217223000 +0000" channel="family">
     <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
     <title lang="en">Percy Jackson and the Olympians</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/bQ5ilXsExPAgf1KpLZb98dDlvbX.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
     <sub-title lang="fa">ما به فروشگاه کوتوله‌های باغی سر می‌زنیم</sub-title>
@@ -9394,12 +9402,30 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>9.3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261218123000 +0000" stop="20261218133000 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[دوبله]</desc>
+  <programme start="20261218123000 +0000" stop="20261218140500 +0000" channel="cinema">
+    <title lang="fa">هنوز هم ورق‌های زمان می‌چرخند</title>
+    <title lang="en">Time Still Turns the Pages</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/xmElSXQKGBbBKucYqe8cmRpanxB.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/aEfOZDdnn2R2JVPgm5Dra9EOiOW.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] معلم دبیرستان، چنگ، با پیدا شدن یادداشت خودکشی ناشناسی در کلاس، به خاطرات سرکوب‌شده کودکی‌اش برمی‌گردد و برای جلوگیری از فاجعه‌ای دیگر می‌جنگد؛ هم‌زمان با فروپاشی زندگی شخصی‌اش، از طلاق همسر و مرگ پدرش رنج می‌برد.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+15</value>
     </rating>
+    <credits>
+      <director>Nick Cheuk Yik-Him</director>
+      <actor>Lo Chun-yip</actor>
+      <actor>Ronald Cheng Chung-kei</actor>
+      <actor>Sean Wong Tsz-Lok</actor>
+      <actor>Hanna Chan</actor>
+      <actor>Rosa Maria Velasco</actor>
+    </credits>
+    <date>2023</date>
+    <country lang="fa">Hong Kong SAR China</country>
+    <country lang="fa">سنگاپور</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20261218144500 +0000" stop="20261218164700 +0000" channel="cinema">
     <title lang="fa">چطور از بانک سرقت کنیم</title>
@@ -9452,12 +9478,32 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261218191500 +0000" stop="20261218201500 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[زیرنویس]</desc>
+  <programme start="20261218191500 +0000" stop="20261218205100 +0000" channel="cinema">
+    <title lang="fa">دیگر نخواب</title>
+    <title lang="en">Sleep No More</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/m7pUxa1AaXjuvpFJsb4hvB25Lv.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/l403J4tkqgAhEVdK8KgNnTlnzkj.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] دو خواهر بر سر این‌که مرگ ناگهانی مادرشان در کارخانه کلاه‌گیس خودکشی بوده یا تسخیر شیطانی، به جان هم می‌افتند؛ در این میان، برادرشان با توانایی عجیب ترمیم بدن، توجه روحی سرگردان را جلب می‌کند که به دنبال میزبانی انسانی است.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+16</value>
     </rating>
+    <credits>
+      <director>Edwin</director>
+      <actor>Rachel Amanda</actor>
+      <actor>Lutesha</actor>
+      <actor>Iqbaal Ramadhan</actor>
+      <actor>Didik Nini Thowok</actor>
+      <actor>Sal Priadi</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">اندونزی</country>
+    <country lang="fa">ژاپن</country>
+    <country lang="fa">سنگاپور</country>
+    <category lang="fa">ترسناک</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>7.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261218213000 +0000" stop="20261218235200 +0000" channel="cinema">
     <title lang="fa">رستگاری در شاوشنک</title>
@@ -9539,7 +9585,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261218214500 +0000" stop="20261218221900 +0000" channel="family">
     <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
     <title lang="en">Percy Jackson and the Olympians</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/bQ5ilXsExPAgf1KpLZb98dDlvbX.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
     <sub-title lang="fa">به سوی مرگ می‌افتم</sub-title>
@@ -10647,12 +10693,30 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219003000 +0000" stop="20261219013000 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[دوبله]</desc>
+  <programme start="20261219003000 +0000" stop="20261219020500 +0000" channel="cinema">
+    <title lang="fa">هنوز هم ورق‌های زمان می‌چرخند</title>
+    <title lang="en">Time Still Turns the Pages</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/xmElSXQKGBbBKucYqe8cmRpanxB.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/aEfOZDdnn2R2JVPgm5Dra9EOiOW.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] معلم دبیرستان، چنگ، با پیدا شدن یادداشت خودکشی ناشناسی در کلاس، به خاطرات سرکوب‌شده کودکی‌اش برمی‌گردد و برای جلوگیری از فاجعه‌ای دیگر می‌جنگد؛ هم‌زمان با فروپاشی زندگی شخصی‌اش، از طلاق همسر و مرگ پدرش رنج می‌برد.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+15</value>
     </rating>
+    <credits>
+      <director>Nick Cheuk Yik-Him</director>
+      <actor>Lo Chun-yip</actor>
+      <actor>Ronald Cheng Chung-kei</actor>
+      <actor>Sean Wong Tsz-Lok</actor>
+      <actor>Hanna Chan</actor>
+      <actor>Rosa Maria Velasco</actor>
+    </credits>
+    <date>2023</date>
+    <country lang="fa">Hong Kong SAR China</country>
+    <country lang="fa">سنگاپور</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20261219024500 +0000" stop="20261219044700 +0000" channel="cinema">
     <title lang="fa">چطور از بانک سرقت کنیم</title>
@@ -10705,12 +10769,32 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219071500 +0000" stop="20261219081500 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[زیرنویس]</desc>
+  <programme start="20261219071500 +0000" stop="20261219085100 +0000" channel="cinema">
+    <title lang="fa">دیگر نخواب</title>
+    <title lang="en">Sleep No More</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/m7pUxa1AaXjuvpFJsb4hvB25Lv.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/l403J4tkqgAhEVdK8KgNnTlnzkj.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] دو خواهر بر سر این‌که مرگ ناگهانی مادرشان در کارخانه کلاه‌گیس خودکشی بوده یا تسخیر شیطانی، به جان هم می‌افتند؛ در این میان، برادرشان با توانایی عجیب ترمیم بدن، توجه روحی سرگردان را جلب می‌کند که به دنبال میزبانی انسانی است.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+16</value>
     </rating>
+    <credits>
+      <director>Edwin</director>
+      <actor>Rachel Amanda</actor>
+      <actor>Lutesha</actor>
+      <actor>Iqbaal Ramadhan</actor>
+      <actor>Didik Nini Thowok</actor>
+      <actor>Sal Priadi</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">اندونزی</country>
+    <country lang="fa">ژاپن</country>
+    <country lang="fa">سنگاپور</country>
+    <category lang="fa">ترسناک</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>7.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261219093000 +0000" stop="20261219113900 +0000" channel="cinema">
     <title lang="fa">شیوع</title>
@@ -10738,12 +10822,30 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219121500 +0000" stop="20261219131500 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[دوبله]</desc>
+  <programme start="20261219121500 +0000" stop="20261219135100 +0000" channel="cinema">
+    <title lang="fa">۱۲ قرار عاشقانهٔ کریسمس</title>
+    <title lang="en">The 12 Dates of Christmas</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] کریستینا واکر، صاحب موفق یک فروشگاه، که به‌خاطر تمرکز بر کارش از زندگی عاشقانه‌اش گذشته، در ۱۲ هفته مانده به کریسمس ۱۲ قرار می‌گذارد تا مرد ایده‌آلش را پیدا کند.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+15</value>
     </rating>
+    <credits>
+      <director>David Lipper</director>
+      <actor>Lucy Hale</actor>
+      <actor>Ian Harding</actor>
+      <actor>Greer Grammer</actor>
+      <actor>Paul Ben-Victor</actor>
+      <actor>Kahyun Kim</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">رمانتیک</category>
+    <star-rating system="IMDB">
+      <value>5.5/10</value>
+    </star-rating>
   </programme>
   <programme start="20261219143000 +0000" stop="20261219161300 +0000" channel="cinema">
     <title lang="fa">روز بد</title>
@@ -10795,12 +10897,31 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[زیرنویس]</desc>
+  <programme start="20261219190000 +0000" stop="20261219204300 +0000" channel="cinema">
+    <title lang="fa">زوزهٔ مرگ</title>
+    <title lang="en">Dead Howling</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/bL2mZNrVdeNNOICyuFfPJq7YA4s.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/i1vpLPnHVAZq1CyJlpVS8YI7a93.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] یک گرگینه پس از از دست دادن خانواده‌اش به شکار زامبی‌ها می‌پردازد. او با دو انسانِ پناه‌جو همراه می‌شود و در سفر خطرناکشان با قدرت‌هایش از آن‌ها محافظت می‌کند، اما با تکامل زامبی‌ها، مسیرشان هر لحظه مرگبارتر می‌شود.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+15</value>
     </rating>
+    <credits>
+      <director>John V. Soto</director>
+      <actor>Joel Jackson</actor>
+      <actor>Téa Heathcote-Marks</actor>
+      <actor>Riley Stiles</actor>
+      <actor>Laura Maitland</actor>
+      <actor>Ryan Kwanten</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">استرالیا</country>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ترسناک</category>
+    <star-rating system="IMDB">
+      <value>6.6/10</value>
+    </star-rating>
   </programme>
   <programme start="20261219213000 +0000" stop="20261219233900 +0000" channel="cinema">
     <title lang="fa">شیوع</title>
@@ -10892,7 +11013,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261219214500 +0000" stop="20261219222500 +0000" channel="family">
     <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
     <title lang="en">Percy Jackson and the Olympians</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/bQ5ilXsExPAgf1KpLZb98dDlvbX.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
     <episode-num system="onscreen">S01E05</episode-num>
@@ -12235,12 +12356,30 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>1.0</value>
     </rating>
   </programme>
-  <programme start="20261220001500 +0000" stop="20261220011500 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[دوبله]</desc>
+  <programme start="20261220001500 +0000" stop="20261220015100 +0000" channel="cinema">
+    <title lang="fa">۱۲ قرار عاشقانهٔ کریسمس</title>
+    <title lang="en">The 12 Dates of Christmas</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] کریستینا واکر، صاحب موفق یک فروشگاه، که به‌خاطر تمرکز بر کارش از زندگی عاشقانه‌اش گذشته، در ۱۲ هفته مانده به کریسمس ۱۲ قرار می‌گذارد تا مرد ایده‌آلش را پیدا کند.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+15</value>
     </rating>
+    <credits>
+      <director>David Lipper</director>
+      <actor>Lucy Hale</actor>
+      <actor>Ian Harding</actor>
+      <actor>Greer Grammer</actor>
+      <actor>Paul Ben-Victor</actor>
+      <actor>Kahyun Kim</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">رمانتیک</category>
+    <star-rating system="IMDB">
+      <value>5.5/10</value>
+    </star-rating>
   </programme>
   <programme start="20261220023000 +0000" stop="20261220041300 +0000" channel="cinema">
     <title lang="fa">روز بد</title>
@@ -12292,12 +12431,31 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220070000 +0000" stop="20261220080000 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[زیرنویس]</desc>
+  <programme start="20261220070000 +0000" stop="20261220084300 +0000" channel="cinema">
+    <title lang="fa">زوزهٔ مرگ</title>
+    <title lang="en">Dead Howling</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/bL2mZNrVdeNNOICyuFfPJq7YA4s.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/i1vpLPnHVAZq1CyJlpVS8YI7a93.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] یک گرگینه پس از از دست دادن خانواده‌اش به شکار زامبی‌ها می‌پردازد. او با دو انسانِ پناه‌جو همراه می‌شود و در سفر خطرناکشان با قدرت‌هایش از آن‌ها محافظت می‌کند، اما با تکامل زامبی‌ها، مسیرشان هر لحظه مرگبارتر می‌شود.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+15</value>
     </rating>
+    <credits>
+      <director>John V. Soto</director>
+      <actor>Joel Jackson</actor>
+      <actor>Téa Heathcote-Marks</actor>
+      <actor>Riley Stiles</actor>
+      <actor>Laura Maitland</actor>
+      <actor>Ryan Kwanten</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">استرالیا</country>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ترسناک</category>
+    <star-rating system="IMDB">
+      <value>6.6/10</value>
+    </star-rating>
   </programme>
   <programme start="20261220093000 +0000" stop="20261220111700 +0000" channel="cinema">
     <title lang="fa">واکنش زنجیره‌ای</title>
@@ -12324,14 +12482,58 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220114500 +0000" stop="20261220124500 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[دوبله]</desc>
+  <programme start="20261220120000 +0000" stop="20261220133700 +0000" channel="cinema">
+    <title lang="fa">افسانه اژدهای سفید</title>
+    <title lang="en">Legend of the White Dragon</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBfpVJCn2nKSkuWjv1Wp4GTiqoG.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] اریک رید، قهرمانی فراری، ناچار است در سایه‌ها پنهان شود تا بی‌گناهی‌اش را ثابت کند و دوباره به خانواده‌اش برسد؛ اما یک شرور مرموز که می‌خواهد «اژدهای سفید» را برای همیشه نابود کند، سد راه اوست.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+17</value>
     </rating>
+    <credits>
+      <director>Aaron Schoenke</director>
+      <actor>Jason David Frank</actor>
+      <actor>Aaron Schoenke</actor>
+      <actor>Jason Faunt</actor>
+      <actor>Rachele Brooke Smith</actor>
+      <actor>Michael Madsen</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>5.5/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261220141500 +0000" stop="20261220162100 +0000" channel="cinema">
+  <programme start="20261220141500 +0000" stop="20261220160100 +0000" channel="cinema">
+    <title lang="fa">فرار از کره شمالی</title>
+    <title lang="en">Hana Korea</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gXU1At9HJ023Wjm1mHCLnhf80pi.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/26z5HeLFtOOwANHoJUmwMdWLnBR.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] یک پناهنده جوان کره شمالی در کره‌جنوبیِ مدرن و پرشتاب برای ساختن دوباره زندگی‌اش می‌جنگد و هم‌زمان با بهای آزادی و گذشته‌ای که پشت سر گذاشته روبه‌رو می‌شود.</desc>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Frederik Sølberg</director>
+      <actor>Kim Min-ha</actor>
+      <actor>Kim Joo-ryoung</actor>
+      <actor>An Seo-hyun</actor>
+      <actor>Cho Seung-yeon</actor>
+      <actor>Kim Keum-soon</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <country lang="fa">دانمارک</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>7.1/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220164500 +0000" stop="20261220185100 +0000" channel="cinema">
     <title lang="fa">نمایندگان</title>
     <title lang="en">Proxies</title>
     <icon src="https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg" width="780" height="439"/>
@@ -12355,6 +12557,30 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">رازآلود</category>
     <star-rating system="IMDB">
       <value>7.5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220193000 +0000" stop="20261220210300 +0000" channel="cinema">
+    <title lang="fa">طعمهٔ خشم</title>
+    <title lang="en">RAGEBAIT</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/4D7rf8XqGsKXebUKgT2jidGstKp.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/lcUufwF6o3n6VF6PMLt0uUZLTOM.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] در شب هالووین، یک لایو‌استریمر انگل‌صفت پس از نفرین شدن استریمش توسط بیننده‌ای مرموز، هدف موجودی شوم قرار می‌گیرد و مجبور می‌شود ویدیوهای نفرین‌شده‌ی چند تولیدکننده محتوای ناپدیدشده را تماشا کند.</desc>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Joe Martinez-Weinberger, David James Clark, Dean Smith, Taylor Weiss</director>
+      <actor>Jack Arden Garrett</actor>
+      <actor>Jaesan Emeret</actor>
+      <actor>Bali Wilder</actor>
+      <actor>Clement Bowen</actor>
+      <actor>Ben Sasportas</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">ترسناک</category>
+    <star-rating system="IMDB">
+      <value>5.5/10</value>
     </star-rating>
   </programme>
   <programme start="20261220213000 +0000" stop="20261220231700 +0000" channel="cinema">
@@ -12381,13 +12607,6 @@ https://www.imdb.com/title/tt3816666/</desc>
     <star-rating system="IMDB">
       <value>5.8/10</value>
     </star-rating>
-  </programme>
-  <programme start="20261220234500 +0000" stop="20261221004500 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[دوبله]</desc>
-    <rating>
-      <value>1.0</value>
-    </rating>
   </programme>
   <programme start="20261220203000 +0000" stop="20261220211700 +0000" channel="docs">
     <title lang="fa">رازهای اقیانوس‌ها</title>
@@ -12554,7 +12773,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261220054500 +0000" stop="20261220062500 +0000" channel="family">
     <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
     <title lang="en">Percy Jackson and the Olympians</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/bQ5ilXsExPAgf1KpLZb98dDlvbX.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
     <episode-num system="onscreen">S01E05</episode-num>
@@ -13611,8 +13830,8 @@ https://www.imdb.com/title/tt3816666/</desc>
     <icon src="https://image.tmdb.org/t/p/w300/oP47JcqMrab8gbRqWfDiMes1urS.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس اختصاصی] یک مسابقهٔ سلبریتی متفاوت که همه‌چیز را برعکس می‌کند؛ اینجا برنده شدن مهم نیست، بلکه کسی که آخر می‌شود می‌بازد. جک وایت‌هال با طنز و هرج‌ومرج، شرکت‌کنندگان را به روزهای مدرسه برمی‌گرداند؛ از امتحان و کارنامه تا زنگ تفریح و جلسهٔ اولیا و مربیان.</desc>
     <sub-title lang="fa">بهشت راک مونتانا</sub-title>
-    <episode-num system="onscreen">E4</episode-num>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
     <rating>
       <value>G</value>
     </rating>
@@ -13760,8 +13979,8 @@ https://www.imdb.com/title/tt3816666/</desc>
     <icon src="https://image.tmdb.org/t/p/w300/oP47JcqMrab8gbRqWfDiMes1urS.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس اختصاصی] یک مسابقهٔ سلبریتی متفاوت که همه‌چیز را برعکس می‌کند؛ اینجا برنده شدن مهم نیست، بلکه کسی که آخر می‌شود می‌بازد. جک وایت‌هال با طنز و هرج‌ومرج، شرکت‌کنندگان را به روزهای مدرسه برمی‌گرداند؛ از امتحان و کارنامه تا زنگ تفریح و جلسهٔ اولیا و مربیان.</desc>
     <sub-title lang="fa">بهشت راک مونتانا</sub-title>
-    <episode-num system="onscreen">E4</episode-num>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
     <rating>
       <value>G</value>
     </rating>
@@ -13863,7 +14082,58 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>1.0</value>
     </rating>
   </programme>
-  <programme start="20261221021500 +0000" stop="20261221042100 +0000" channel="cinema">
+  <programme start="20261221000000 +0000" stop="20261221013700 +0000" channel="cinema">
+    <title lang="fa">افسانه اژدهای سفید</title>
+    <title lang="en">Legend of the White Dragon</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/iBfpVJCn2nKSkuWjv1Wp4GTiqoG.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] اریک رید، قهرمانی فراری، ناچار است در سایه‌ها پنهان شود تا بی‌گناهی‌اش را ثابت کند و دوباره به خانواده‌اش برسد؛ اما یک شرور مرموز که می‌خواهد «اژدهای سفید» را برای همیشه نابود کند، سد راه اوست.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Aaron Schoenke</director>
+      <actor>Jason David Frank</actor>
+      <actor>Aaron Schoenke</actor>
+      <actor>Jason Faunt</actor>
+      <actor>Rachele Brooke Smith</actor>
+      <actor>Michael Madsen</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>5.5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221021500 +0000" stop="20261221040100 +0000" channel="cinema">
+    <title lang="fa">فرار از کره شمالی</title>
+    <title lang="en">Hana Korea</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gXU1At9HJ023Wjm1mHCLnhf80pi.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/26z5HeLFtOOwANHoJUmwMdWLnBR.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] یک پناهنده جوان کره شمالی در کره‌جنوبیِ مدرن و پرشتاب برای ساختن دوباره زندگی‌اش می‌جنگد و هم‌زمان با بهای آزادی و گذشته‌ای که پشت سر گذاشته روبه‌رو می‌شود.</desc>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Frederik Sølberg</director>
+      <actor>Kim Min-ha</actor>
+      <actor>Kim Joo-ryoung</actor>
+      <actor>An Seo-hyun</actor>
+      <actor>Cho Seung-yeon</actor>
+      <actor>Kim Keum-soon</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <country lang="fa">دانمارک</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>7.1/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221044500 +0000" stop="20261221065100 +0000" channel="cinema">
     <title lang="fa">نمایندگان</title>
     <title lang="en">Proxies</title>
     <icon src="https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg" width="780" height="439"/>
@@ -13887,6 +14157,30 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">رازآلود</category>
     <star-rating system="IMDB">
       <value>7.5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221073000 +0000" stop="20261221090300 +0000" channel="cinema">
+    <title lang="fa">طعمهٔ خشم</title>
+    <title lang="en">RAGEBAIT</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/4D7rf8XqGsKXebUKgT2jidGstKp.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/lcUufwF6o3n6VF6PMLt0uUZLTOM.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] در شب هالووین، یک لایو‌استریمر انگل‌صفت پس از نفرین شدن استریمش توسط بیننده‌ای مرموز، هدف موجودی شوم قرار می‌گیرد و مجبور می‌شود ویدیوهای نفرین‌شده‌ی چند تولیدکننده محتوای ناپدیدشده را تماشا کند.</desc>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Joe Martinez-Weinberger, David James Clark, Dean Smith, Taylor Weiss</director>
+      <actor>Jack Arden Garrett</actor>
+      <actor>Jaesan Emeret</actor>
+      <actor>Bali Wilder</actor>
+      <actor>Clement Bowen</actor>
+      <actor>Ben Sasportas</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">ترسناک</category>
+    <star-rating system="IMDB">
+      <value>5.5/10</value>
     </star-rating>
   </programme>
   <programme start="20261221093000 +0000" stop="20261221112500 +0000" channel="cinema">
@@ -13918,6 +14212,66 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="cinema">
     <title lang="fa">—</title>
     <desc lang="fa">[زیرنویس]</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+  </programme>
+  <programme start="20261221143000 +0000" stop="20261221155400 +0000" channel="cinema">
+    <title lang="fa">جعبه آبی</title>
+    <title lang="en">The Blue Box</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9NyHabsIT6aVdLKw7ZYsBn7Vw6R.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/dkIzjzfv7TbXqjbJKM51CZYORaR.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پابلو، مردی جوان و ثروتمند اما تنها، پس از تصادف مرگبار گذشته‌اش را با خود حمل می‌کند. آشنایی با لارا از طریق یک اپ، او را به رابطه‌ای صمیمی می‌کشاند؛ اما هشدارهای ناشناس همه‌چیز را به بازی‌ای روانی و پرتنش بدل می‌کند، جایی که پابلو باید با گذشته و حقیقت لارا روبه‌رو شود.</desc>
+    <rating>
+      <value>+16</value>
+    </rating>
+    <credits>
+      <director>Martín Hodara</director>
+      <actor>Luisana Lopilato</actor>
+      <actor>Gustavo Bassani</actor>
+      <actor>Jean Pierre Noher</actor>
+      <actor>Pedro Merlo</actor>
+      <actor>Fabian Novell</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">اسپانیا</country>
+    <country lang="fa">آرژانتین</country>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">هیجان‌انگیز</category>
+    <category lang="fa">رمانتیک</category>
+    <star-rating system="IMDB">
+      <value>7.1/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221164500 +0000" stop="20261221185400 +0000" channel="cinema">
+    <title lang="fa">پسر طبل‌زن</title>
+    <title lang="en">Drummer Boy</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] با آغاز نبرد استقلال آمریکا، یک پسرک طبل‌زن، زنی برده و خانواده‌ای ازهم‌گسیخته در جست‌وجوی آزادی‌اند. در میان جنگ و فقدان، موسیقی امید را زنده نگه می‌دارد؛ روایتی انسانی از ایمان و بخشش.</desc>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Ben Smallbone, Joel David Smallbone</director>
+      <actor>Joel David Smallbone</actor>
+      <actor>Lucas Leach</actor>
+      <actor>India Brown</actor>
+      <actor>Melora Hardin</actor>
+      <actor>Charles Esten</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">رمانتیک</category>
+    <category lang="fa">جنگی</category>
+    <category lang="fa">موزیکال</category>
+    <star-rating system="IMDB">
+      <value>7.5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221193000 +0000" stop="20261221203000 +0000" channel="cinema">
+    <title lang="fa">—</title>
+    <desc lang="fa">[دوبله]</desc>
     <rating>
       <value>1.0</value>
     </rating>
