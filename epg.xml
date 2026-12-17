@@ -12496,7 +12496,7 @@ https://www.imdb.com/title/tt3816666/</desc>
     <title lang="en">The Only Living Pickpocket in New York</title>
     <icon src="https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] هری لمان، جیب‌بری سالخورده در نیویورکِ دگرگون‌شده، دیگر مثل قبل از دزدی نان نمی‌خورد و از همسر معلولش، رزی، مراقبت می‌کند. وقتی ناخواسته یک فلش USB ارزشمند را می‌دزدد، باید هرچه زودتر آن را پس بدهد وگرنه با خشم یک خانواده جنایتکار روبه‌رو می‌شود.</desc>
+    <desc lang="fa">[دوبله] هری لمان، جیب‌بری سالخورده در نیویورکِ دگرگون‌شده، دیگر مثل قبل از دزدی نان نمی‌خورد و از همسر معلولش، رزی، مراقبت می‌کند. وقتی ناخواسته یک فلش USB ارزشمند را می‌دزدد، باید هرچه زودتر آن را پس بدهد وگرنه با خشم یک خانواده جنایتکار روبه‌رو می‌شود.</desc>
     <rating>
       <value>+17</value>
     </rating>
@@ -13531,7 +13531,7 @@ https://www.imdb.com/title/tt3816666/</desc>
     <title lang="en">The Only Living Pickpocket in New York</title>
     <icon src="https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] هری لمان، جیب‌بری سالخورده در نیویورکِ دگرگون‌شده، دیگر مثل قبل از دزدی نان نمی‌خورد و از همسر معلولش، رزی، مراقبت می‌کند. وقتی ناخواسته یک فلش USB ارزشمند را می‌دزدد، باید هرچه زودتر آن را پس بدهد وگرنه با خشم یک خانواده جنایتکار روبه‌رو می‌شود.</desc>
+    <desc lang="fa">[دوبله] هری لمان، جیب‌بری سالخورده در نیویورکِ دگرگون‌شده، دیگر مثل قبل از دزدی نان نمی‌خورد و از همسر معلولش، رزی، مراقبت می‌کند. وقتی ناخواسته یک فلش USB ارزشمند را می‌دزدد، باید هرچه زودتر آن را پس بدهد وگرنه با خشم یک خانواده جنایتکار روبه‌رو می‌شود.</desc>
     <rating>
       <value>+17</value>
     </rating>
@@ -13629,7 +13629,32 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224141500 +0000" stop="20261224154300 +0000" channel="cinema">
+  <programme start="20261224141500 +0000" stop="20261224160500 +0000" channel="cinema">
+    <title lang="fa">دلباختگی در برف</title>
+    <title lang="en">Clashing Through the Snow</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] دو ویراستار رقیب، رایان و هانا، در طوفان برف تعطیلات گیر می‌افتند و مجبور می‌شوند برای رسیدن به نیویورک و یک معامله سرنوشت‌ساز، یک ماشین را شریک شوند. در مسیر پر از دردسر، رقابت تندشان کم‌کم به احساسی غیرمنتظره بدل می‌شود.</desc>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Carlson Young</director>
+      <actor>Christopher Briney</actor>
+      <actor>Michelle Randolph</actor>
+      <actor>Lukas Gage</actor>
+      <actor>Julia Fox</actor>
+      <actor>Paris Hilton</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">رمانتیک</category>
+    <star-rating system="IMDB">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261224164500 +0000" stop="20261224181300 +0000" channel="cinema">
     <title lang="fa">رجب ایودیک 8 بخش اول: نسیه</title>
     <title lang="en">Recep Ivedik 8: Part 1: On Tab</title>
     <icon src="https://image.tmdb.org/t/p/w1280/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg" width="780" height="439"/>
@@ -13653,12 +13678,31 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>5.1/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224163000 +0000" stop="20261224173000 +0000" channel="cinema">
-    <title lang="fa">—</title>
-    <desc lang="fa">[زیرنویس]</desc>
+  <programme start="20261224190000 +0000" stop="20261224204200 +0000" channel="cinema">
+    <title lang="fa">روانی ویکتوریایی</title>
+    <title lang="en">Victorian Psycho</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] با ورود وینیفرد ناتی، دایه‌ای عجیب، به عمارتی دورافتاده و گوتیک، حوادثی هولناک آغاز می‌شود و اهل خانه به او مشکوک می‌شوند؛ اما حقیقت شاید بسیار خطرناک‌تر از چیزی باشد که تصور می‌کنند.</desc>
     <rating>
-      <value>1.0</value>
+      <value>+17</value>
     </rating>
+    <credits>
+      <director>Zachary Wigon</director>
+      <actor>Maika Monroe</actor>
+      <actor>Thomasin McKenzie</actor>
+      <actor>Ruth Wilson</actor>
+      <actor>Jason Isaacs</actor>
+      <actor>Evie Templeton</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <country lang="fa">بریتانیا</country>
+    <category lang="fa">هیجان‌انگیز</category>
+    <category lang="fa">ترسناک</category>
+    <star-rating system="IMDB">
+      <value>6.8/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224213000 +0000" stop="20261224232000 +0000" channel="cinema">
     <title lang="fa">در مظانِ اتهام</title>
