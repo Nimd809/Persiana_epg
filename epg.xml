@@ -5212,29 +5212,32 @@ https://www.imdb.com/title/tt3816666/</desc>
     </star-rating>
   </programme>
   <programme start="20261219233000 +0000" stop="20261220001500 +0000" channel="turkey">
-    <title lang="fa">—</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/pGNjkVKZ6icRj3WsceB5Nd4i6fI.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/o1FRgsUSD0mqrmwZtCDtGmZbCh3.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله]</desc>
-    <sub-title lang="fa">Episode 13</sub-title>
+    <title lang="fa">تازه عروس</title>
+    <title lang="en">New Bride</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/eRtsvJGthZ87KjTrorearGljI1a.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/eEK4UQB8q3O9pcSb1Gbzigv9ess.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] بلا، دختر مدرن و تحصیل‌کرده اسپانیایی-ترکی، عاشق هازارِ وارث یک قبیله سنتی آناتولی می‌شود. ازدواجشان برخلاف میل خانواده‌هاست، اما بلا خیلی زود می‌فهمد باید در دل سنت‌های سخت این خانواده، میان سرکشی خودش و نقش عروس مطیع، راهی پیدا کند؛ ماجرایی پر از کمدی و درام.</desc>
+    <sub-title lang="fa">قسمت ۱۳</sub-title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
     <rating>
       <value>+7</value>
     </rating>
     <credits>
-      <director>Hakan Bonomo</director>
-      <actor>Kıvanç Tatlıtuğ</actor>
-      <actor>Serenay Sarıkaya</actor>
-      <actor>Nur Sürer</actor>
-      <actor>Nejat İşler</actor>
-      <actor>Canan Ergüder</actor>
+      <director>Ersoy Güler</director>
+      <actor>Jessica May</actor>
+      <actor>Tolga Mendi</actor>
+      <actor>Mustafa Avkıran</actor>
+      <actor>Sema Keçik</actor>
+      <actor>Dağhan Külegeç</actor>
     </credits>
-    <date>2023</date>
+    <date>2017</date>
     <country lang="fa">ترکیه</country>
     <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
     <category lang="fa">اکشن</category>
-    <category lang="fa">رمانتیک</category>
     <star-rating system="IMDB">
-      <value>7.5/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261220004500 +0000" stop="20261220030000 +0000" channel="Podcast">
@@ -5546,7 +5549,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261220093000 +0000" stop="20261220111700 +0000" channel="cinema">
     <title lang="fa">واکنش زنجیره‌ای</title>
     <title lang="en">Chain Reaction</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/8coSVxxbsV69T81nMILkiPdUKrP.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/kXjwbaYseNCYhsYv6htJZ1xItvF.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/4ahjVHwXXsq5zK57ds8FwWY73MS.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] در دانشگاه شیکاگو، ایدی کاسالیویچ و دکتر لیلی سینکلر به یک پیشرفت بزرگ در همجوشی هسته‌ای می‌رسند؛ انرژی پاکی که می‌تواند دنیا را تغییر دهد. اما وقتی یک شرکت خصوصی برای تصاحب آن وارد می‌شود، آن‌ها به قتل متهم می‌شوند و دستگاه دزدیده می‌شود. حالا باید در فرار از اف‌بی‌آی، فناوری را پس بگیرند و بی‌گ...</desc>
     <rating>
@@ -5597,7 +5600,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261220141500 +0000" stop="20261220160100 +0000" channel="cinema">
     <title lang="fa">فرار از کره شمالی</title>
     <title lang="en">Hana Korea</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/gXU1At9HJ023Wjm1mHCLnhf80pi.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/lmWdWqKp8enEp7zYtdem17keimI.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/26z5HeLFtOOwANHoJUmwMdWLnBR.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] یک پناهنده جوان کره شمالی در کره‌جنوبیِ مدرن و پرشتاب برای ساختن دوباره زندگی‌اش می‌جنگد و هم‌زمان با بهای آزادی و گذشته‌ای که پشت سر گذاشته روبه‌رو می‌شود.</desc>
     <rating>
@@ -5648,7 +5651,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261220193000 +0000" stop="20261220210300 +0000" channel="cinema">
     <title lang="fa">طعمهٔ خشم</title>
     <title lang="en">RAGEBAIT</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/4D7rf8XqGsKXebUKgT2jidGstKp.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/csrNxHAz11vzHvCtepIVkTajO3.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/lcUufwF6o3n6VF6PMLt0uUZLTOM.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس اختصاصی] در شب هالووین، یک لایو‌استریمر انگل‌صفت پس از نفرین شدن استریمش توسط بیننده‌ای مرموز، هدف موجودی شوم قرار می‌گیرد و مجبور می‌شود ویدیوهای نفرین‌شده‌ی چند تولیدکننده محتوای ناپدیدشده را تماشا کند.</desc>
     <rating>
@@ -5672,7 +5675,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261220213000 +0000" stop="20261220231700 +0000" channel="cinema">
     <title lang="fa">واکنش زنجیره‌ای</title>
     <title lang="en">Chain Reaction</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/8coSVxxbsV69T81nMILkiPdUKrP.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/kXjwbaYseNCYhsYv6htJZ1xItvF.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/4ahjVHwXXsq5zK57ds8FwWY73MS.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] در دانشگاه شیکاگو، ایدی کاسالیویچ و دکتر لیلی سینکلر به یک پیشرفت بزرگ در همجوشی هسته‌ای می‌رسند؛ انرژی پاکی که می‌تواند دنیا را تغییر دهد. اما وقتی یک شرکت خصوصی برای تصاحب آن وارد می‌شود، آن‌ها به قتل متهم می‌شوند و دستگاه دزدیده می‌شود. حالا باید در فرار از اف‌بی‌آی، فناوری را پس بگیرند و بی‌گ...</desc>
     <rating>
@@ -5694,121 +5697,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220001000 +0000" stop="20261220002900 +0000" channel="comedy">
-    <title lang="fa">اولین ازدواج جورجی و مندی</title>
-    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
-    <sub-title lang="fa">نیرنگ‌های زنانه و یک چیزِ لاستیکی در لوباک</sub-title>
-    <episode-num system="onscreen">S03E01</episode-num>
-    <episode-num system="xmltv_ns">2.0.</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <credits>
-      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
-      <actor>Montana Jordan</actor>
-      <actor>Emily Osment</actor>
-      <actor>Rachel Bay Jones</actor>
-      <actor>Will Sasso</actor>
-      <actor>Dougie Baldwin</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">کمدی</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220010000 +0000" stop="20261220014500 +0000" channel="comedy">
-    <title lang="fa">کمربندها را ببندیم</title>
-    <title lang="en">Fasten Our Seatbelt</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
-    <sub-title lang="fa">قسمت سیزدهم</sub-title>
-    <episode-num system="onscreen">S01E67</episode-num>
-    <episode-num system="xmltv_ns">0.66.</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-    <credits>
-      <director>مهدی مظلومی</director>
-    </credits>
-    <date>2009</date>
-    <country lang="fa">ایران</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">خانوادگی</category>
-    <star-rating system="IMDB">
-      <value>5.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220021500 +0000" stop="20261220022500 +0000" channel="comedy">
-    <title lang="fa">یک بار دیگر</title>
-    <title lang="en">Love Once Again</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/845nOZJxOiSft2mHU6LqPUHHvQe.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/78zcll2KVUELv19HVHRVF3owvQx.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] پس از شکست عشقی، لین نوان‌نوان همه‌چیز را روی کارش می‌گذارد و عشق را کنار می‌زند. شی گوانگ، دوست کودکی‌اش، از رؤیایش حمایت می‌کند اما باید راه خودش را برود، حتی اگر به جدایی از او بینجامد. در کنار دو دوست دیگر، با عشق، هویت و رؤیاهایشان روبه‌رو می‌شوند و در دل رنج و امید، خودشان را پیدا می‌کنند.</desc>
-    <sub-title lang="fa">قسمت ۳</sub-title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-    <credits>
-      <director>Rachel Shukert</director>
-      <actor>You Jingru</actor>
-      <actor>Ryan Zhao</actor>
-      <actor>Ariel Ann</actor>
-      <actor>Hong Yike</actor>
-      <actor>Xu Xiaohan</actor>
-    </credits>
-    <date>2021</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <star-rating system="IMDB">
-      <value>7.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220034500 +0000" stop="20261220051200 +0000" channel="comedy">
-    <title lang="fa">تاکسی 3</title>
-    <title lang="en">Taxi 3</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/bubZ2cNoCiRo6kibQl8N0Sb6Ywd.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/6Yk3O5mNIYpIKIKaB2l4TJBDdlS.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] گروهی از دزدها با نام «باند بابانوئل» شهر را به‌هم ریخته‌اند و پلیس از مهارشان عاجز است. در این میان، کاپیتان گیلبرت حواسش به خبرنگاری چینی پرت شده و دنیل، راننده تاکسی، هم با بحران عاطفی دست‌وپنجه نرم می‌کند. اما وقتی پلیس مدام شکست می‌خورد، دنیل و تاکسی فوق‌العاده‌اش وارد ماجرا می‌شوند.</desc>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Gérard Krawczyk</director>
-      <actor>Samy Naceri</actor>
-      <actor>Frédéric Diefenthal</actor>
-      <actor>Bernard Farcy</actor>
-      <actor>Emma Wiklund</actor>
-      <actor>Marion Cotillard</actor>
-    </credits>
-    <date>2003</date>
-    <country lang="fa">فرانسه</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">جنایی</category>
-    <star-rating system="IMDB">
-      <value>5.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220063000 +0000" stop="20261220071500 +0000" channel="comedy">
+  <programme start="20261220223000 +0000" stop="20261220231500 +0000" channel="comedy">
     <title lang="fa">کوچه آقاقیا</title>
     <title lang="en">Kooche Aghaghia</title>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
     <sub-title lang="fa">قسمت ۲۸</sub-title>
-    <episode-num system="onscreen">S01E39</episode-num>
-    <episode-num system="xmltv_ns">0.38.</episode-num>
+    <episode-num system="onscreen">S01E40</episode-num>
+    <episode-num system="xmltv_ns">0.39.</episode-num>
     <rating>
       <value>PG</value>
     </rating>
@@ -5825,43 +5722,15 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">کمدی</category>
     <category lang="fa">خانوادگی</category>
   </programme>
-  <programme start="20261220074500 +0000" stop="20261220080500 +0000" channel="comedy">
+  <programme start="20261220234500 +0000" stop="20261221000500 +0000" channel="comedy">
     <title lang="fa">اولین ازدواج جورجی و مندی</title>
     <title lang="en">Georgie &amp; Mandy's First Marriage</title>
     <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانواده‌ی کوچکشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
-    <sub-title lang="fa">یک خواستگار تازه و خانهٔ مادرِ یکی دیگر</sub-title>
-    <episode-num system="onscreen">S02E22</episode-num>
-    <episode-num system="xmltv_ns">1.21.</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <credits>
-      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
-      <actor>Montana Jordan</actor>
-      <actor>Emily Osment</actor>
-      <actor>Rachel Bay Jones</actor>
-      <actor>Will Sasso</actor>
-      <actor>Dougie Baldwin</actor>
-    </credits>
-    <date>2025</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">فانتزی</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220081000 +0000" stop="20261220082900 +0000" channel="comedy">
-    <title lang="fa">اولین ازدواج جورجی و مندی</title>
-    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
-    <sub-title lang="fa">نیرنگ‌های زنانه و یک چیزِ لاستیکی در لوباک</sub-title>
-    <episode-num system="onscreen">S03E01</episode-num>
-    <episode-num system="xmltv_ns">2.0.</episode-num>
+    <sub-title lang="fa">یک روزنامه‌نگار جدی و مغزت زیرِ تأثیر مواد</sub-title>
+    <episode-num system="onscreen">S03E02</episode-num>
+    <episode-num system="xmltv_ns">2.1.</episode-num>
     <rating>
       <value>PG</value>
     </rating>
@@ -5876,87 +5745,9 @@ https://www.imdb.com/title/tt3816666/</desc>
     <date>2026</date>
     <country lang="fa">آمریکا</country>
     <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
     <star-rating system="IMDB">
       <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220090000 +0000" stop="20261220094500 +0000" channel="comedy">
-    <title lang="fa">کمربندها را ببندیم</title>
-    <title lang="en">Fasten Our Seatbelt</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
-    <sub-title lang="fa">قسمت سیزدهم</sub-title>
-    <episode-num system="onscreen">S01E67</episode-num>
-    <episode-num system="xmltv_ns">0.66.</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-    <credits>
-      <director>مهدی مظلومی</director>
-    </credits>
-    <date>2009</date>
-    <country lang="fa">ایران</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">خانوادگی</category>
-    <star-rating system="IMDB">
-      <value>5.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220101500 +0000" stop="20261220102500 +0000" channel="comedy">
-    <title lang="fa">یک بار دیگر</title>
-    <title lang="en">Love Once Again</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/845nOZJxOiSft2mHU6LqPUHHvQe.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/78zcll2KVUELv19HVHRVF3owvQx.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] پس از شکست عشقی، لین نوان‌نوان همه‌چیز را روی کارش می‌گذارد و عشق را کنار می‌زند. شی گوانگ، دوست کودکی‌اش، از رؤیایش حمایت می‌کند اما باید راه خودش را برود، حتی اگر به جدایی از او بینجامد. در کنار دو دوست دیگر، با عشق، هویت و رؤیاهایشان روبه‌رو می‌شوند و در دل رنج و امید، خودشان را پیدا می‌کنند.</desc>
-    <sub-title lang="fa">قسمت ۳</sub-title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-    <credits>
-      <director>Rachel Shukert</director>
-      <actor>You Jingru</actor>
-      <actor>Ryan Zhao</actor>
-      <actor>Ariel Ann</actor>
-      <actor>Hong Yike</actor>
-      <actor>Xu Xiaohan</actor>
-    </credits>
-    <date>2021</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <star-rating system="IMDB">
-      <value>7.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220114500 +0000" stop="20261220131200 +0000" channel="comedy">
-    <title lang="fa">تاکسی 3</title>
-    <title lang="en">Taxi 3</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/bubZ2cNoCiRo6kibQl8N0Sb6Ywd.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/6Yk3O5mNIYpIKIKaB2l4TJBDdlS.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] گروهی از دزدها با نام «باند بابانوئل» شهر را به‌هم ریخته‌اند و پلیس از مهارشان عاجز است. در این میان، کاپیتان گیلبرت حواسش به خبرنگاری چینی پرت شده و دنیل، راننده تاکسی، هم با بحران عاطفی دست‌وپنجه نرم می‌کند. اما وقتی پلیس مدام شکست می‌خورد، دنیل و تاکسی فوق‌العاده‌اش وارد ماجرا می‌شوند.</desc>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Gérard Krawczyk</director>
-      <actor>Samy Naceri</actor>
-      <actor>Frédéric Diefenthal</actor>
-      <actor>Bernard Farcy</actor>
-      <actor>Emma Wiklund</actor>
-      <actor>Marion Cotillard</actor>
-    </credits>
-    <date>2003</date>
-    <country lang="fa">فرانسه</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">جنایی</category>
-    <star-rating system="IMDB">
-      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261220203000 +0000" stop="20261220211700 +0000" channel="docs">
@@ -7074,100 +6865,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220004500 +0000" stop="20261220013000 +0000" channel="turkey">
-    <title lang="fa">گل های وحشی</title>
-    <title lang="en">Wild heart</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/897uYgM4gtY0MdPRszIJngRJrIp.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/897uYgM4gtY0MdPRszIJngRJrIp.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] پسری که از خانواده‌ای ثروتمند ربوده شده، در خیابان بزرگ می‌شود و با کودکان بی‌خانمان پیوندی عمیق می‌سازد. سال‌ها بعد به‌طور غیرمنتظره‌ای به خانواده واقعی‌اش برمی‌گردد و میان دو جهان متفاوت گرفتار می‌شود؛ میان گذشته، هویت تازه و زخم‌های خیانت و شکاف طبقاتی برای جایگاهش می‌جنگد.</desc>
-    <sub-title lang="fa">قسمت ۳۶</sub-title>
-    <episode-num system="onscreen">S01E162</episode-num>
-    <episode-num system="xmltv_ns">0.161.</episode-num>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Çağatay Tosun</director>
-      <actor>Halit Özgür Sarı</actor>
-      <actor>Yurdaer Okur</actor>
-      <actor>Dolunay Soysert</actor>
-      <actor>Bertan Asllani</actor>
-      <actor>Bertan Aslani</actor>
-    </credits>
-    <date>2023</date>
-    <country lang="fa">ترکیه</country>
-    <category lang="fa">درام</category>
-    <star-rating system="IMDB">
-      <value>8.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220020000 +0000" stop="20261220023800 +0000" channel="turkey">
-    <title lang="fa">آلپ ارسلان: سلجوقیان بزرگ</title>
-    <title lang="en">Alparslan: The Great Seljuks</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/hOxTHKWxKM69OOg4C3WIfMqaOt6.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/hOxTHKWxKM69OOg4C3WIfMqaOt6.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] این اثر به ساختار حکومتی، رویدادهای سیاسی، جنگ‌ها و زندگی سلطان آلپ ارسلان در امپراتوری بزرگ سلجوقی می‌پردازد.</desc>
-    <sub-title lang="fa">قسمت ۲۷</sub-title>
-    <episode-num system="onscreen">S01E113</episode-num>
-    <episode-num system="xmltv_ns">0.112.</episode-num>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Emre Konuk</director>
-      <actor>Barış Arduç</actor>
-      <actor>Fahriye Evcen</actor>
-      <actor>Mehmet Özgür</actor>
-      <actor>Sarp Levendoğlu</actor>
-      <actor>Gizem Karaca</actor>
-    </credits>
-    <date>2021</date>
-    <country lang="fa">ترکیه</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">هیجان‌انگیز</category>
-    <star-rating system="IMDB">
-      <value>8.6/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220031500 +0000" stop="20261220040000 +0000" channel="turkey">
-    <title lang="fa">خانواده یک آزمون است</title>
-    <title lang="en">A.B.I.: A Broken Inheritance</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/ind1CVfCpb4JDY4soHHSqwoIUIy.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/mGnrjWWi6ZeXlt0U3Ky8gzpOhO3.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] داوغان، جراح موفقی در ازمیر، پس از سال‌ها دوری برای عروسی خواهرش به استانبول برمی‌گردد و با زخم‌های قدیمی، رازهای پنهان و دشمنی‌های خانوادگی روبه‌رو می‌شود. آشنایی با چاگلا، وکیل قوی و مصمم، او را به گذشته‌ای دردناک پیوند می‌زند. با یک سوءقصد در شب عروسی، همه‌چیز به هم می‌ریزد و داوغان باید میان ...</desc>
-    <sub-title lang="fa">قسمت ۸</sub-title>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <rating>
-      <value>+7</value>
-    </rating>
-    <credits>
-      <director>Gülseren Budayıcıoğlu</director>
-      <actor>Kenan İmirzalıoğlu</actor>
-      <actor>Bergüzar Korel</actor>
-      <actor>Asude Kalebek</actor>
-      <actor>Sinan Tuzcu</actor>
-      <actor>Diren Polatoğulları</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">ترکیه</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <star-rating system="IMDB">
-      <value>6.7/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220043000 +0000" stop="20261220054800 +0000" channel="turkey">
+  <programme start="20261220203000 +0000" stop="20261220214800 +0000" channel="turkey">
     <title lang="fa">ولیعهد</title>
     <title lang="en">Crown Prince</title>
     <icon src="https://image.tmdb.org/t/p/w1280/jLPGF6vJOfZ45Uh4YhKJe6rwSjI.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/7kc0Mr2bRCpzIexZqq0ALnamvvY.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] زلفیکار کارسلی که قدرتش در ترمینال رو به افول است، به‌دنبال وارثی به‌جای پسرش می‌گردد و با تیمور، تعمیرکاری آواره و بدهکار، روبه‌رو می‌شود. این دیدار زندگی همه را زیرورو می‌کند؛ تیمور با هویت زافر وارد می‌شود و ناچار نقش همسر ریحان را هم بازی می‌کند، اما این بازی کم‌کم به عشقی واقعی در دل دروغ‌ها...</desc>
     <sub-title lang="fa">قسمت ۲۶</sub-title>
-    <episode-num system="onscreen">S01E26</episode-num>
-    <episode-num system="xmltv_ns">0.25.</episode-num>
+    <episode-num system="onscreen">S01E27</episode-num>
+    <episode-num system="xmltv_ns">0.26.</episode-num>
     <rating>
       <value>+13</value>
     </rating>
@@ -7186,15 +6892,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220060000 +0000" stop="20261220071500 +0000" channel="turkey">
+  <programme start="20261220220000 +0000" stop="20261220231500 +0000" channel="turkey">
     <title lang="fa">بهار</title>
     <title lang="en">Bahar</title>
     <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] بهار برای همسر و فرزندانش از حرفه پزشکی‌اش گذشت، اما سال‌ها نادیده گرفته شد. وقتی بیماری ناگهانی او را تا مرز مرگ می‌برد، می‌فهمد خانواده‌اش چقدر کم قدرش را می‌دانند. پس از نجات، به زندگی برمی‌گردد، دوباره پزشک می‌شود، با رازهای شوهرش روبه‌رو می‌شود و خودش را از نو پیدا می‌کند.</desc>
     <sub-title lang="fa">قسمت ۳۲</sub-title>
-    <episode-num system="onscreen">S02E58</episode-num>
-    <episode-num system="xmltv_ns">1.57.</episode-num>
+    <episode-num system="onscreen">S02E59</episode-num>
+    <episode-num system="xmltv_ns">1.58.</episode-num>
     <rating>
       <value>+16</value>
     </rating>
@@ -7214,115 +6920,33 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220073000 +0000" stop="20261220081500 +0000" channel="turkey">
-    <title lang="fa">—</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/pGNjkVKZ6icRj3WsceB5Nd4i6fI.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/o1FRgsUSD0mqrmwZtCDtGmZbCh3.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله]</desc>
-    <sub-title lang="fa">Episode 13</sub-title>
+  <programme start="20261220233000 +0000" stop="20261221001500 +0000" channel="turkey">
+    <title lang="fa">تازه عروس</title>
+    <title lang="en">New Bride</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/eRtsvJGthZ87KjTrorearGljI1a.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/eEK4UQB8q3O9pcSb1Gbzigv9ess.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] بلا، دختر مدرن و تحصیل‌کرده اسپانیایی-ترکی، عاشق هازارِ وارث یک قبیله سنتی آناتولی می‌شود. ازدواجشان برخلاف میل خانواده‌هاست، اما بلا خیلی زود می‌فهمد باید در دل سنت‌های سخت این خانواده، میان سرکشی خودش و نقش عروس مطیع، راهی پیدا کند؛ ماجرایی پر از کمدی و درام.</desc>
+    <sub-title lang="fa">قسمت ۲</sub-title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
     <rating>
       <value>+7</value>
     </rating>
     <credits>
-      <director>Hakan Bonomo</director>
-      <actor>Kıvanç Tatlıtuğ</actor>
-      <actor>Serenay Sarıkaya</actor>
-      <actor>Nur Sürer</actor>
-      <actor>Nejat İşler</actor>
-      <actor>Canan Ergüder</actor>
+      <director>Ersoy Güler</director>
+      <actor>Jessica May</actor>
+      <actor>Tolga Mendi</actor>
+      <actor>Mustafa Avkıran</actor>
+      <actor>Sema Keçik</actor>
+      <actor>Dağhan Külegeç</actor>
     </credits>
-    <date>2023</date>
-    <country lang="fa">ترکیه</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">رمانتیک</category>
-    <star-rating system="IMDB">
-      <value>7.5/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220084500 +0000" stop="20261220093000 +0000" channel="turkey">
-    <title lang="fa">گل های وحشی</title>
-    <title lang="en">Wild heart</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/897uYgM4gtY0MdPRszIJngRJrIp.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/897uYgM4gtY0MdPRszIJngRJrIp.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] پسری که از خانواده‌ای ثروتمند ربوده شده، در خیابان بزرگ می‌شود و با کودکان بی‌خانمان پیوندی عمیق می‌سازد. سال‌ها بعد به‌طور غیرمنتظره‌ای به خانواده واقعی‌اش برمی‌گردد و میان دو جهان متفاوت گرفتار می‌شود؛ میان گذشته، هویت تازه و زخم‌های خیانت و شکاف طبقاتی برای جایگاهش می‌جنگد.</desc>
-    <sub-title lang="fa">قسمت ۳۶</sub-title>
-    <episode-num system="onscreen">S01E162</episode-num>
-    <episode-num system="xmltv_ns">0.161.</episode-num>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Çağatay Tosun</director>
-      <actor>Halit Özgür Sarı</actor>
-      <actor>Yurdaer Okur</actor>
-      <actor>Dolunay Soysert</actor>
-      <actor>Bertan Asllani</actor>
-      <actor>Bertan Aslani</actor>
-    </credits>
-    <date>2023</date>
-    <country lang="fa">ترکیه</country>
-    <category lang="fa">درام</category>
-    <star-rating system="IMDB">
-      <value>8.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220100000 +0000" stop="20261220103800 +0000" channel="turkey">
-    <title lang="fa">آلپ ارسلان: سلجوقیان بزرگ</title>
-    <title lang="en">Alparslan: The Great Seljuks</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/hOxTHKWxKM69OOg4C3WIfMqaOt6.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w1280/hOxTHKWxKM69OOg4C3WIfMqaOt6.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] این اثر به ساختار حکومتی، رویدادهای سیاسی، جنگ‌ها و زندگی سلطان آلپ ارسلان در امپراتوری بزرگ سلجوقی می‌پردازد.</desc>
-    <sub-title lang="fa">قسمت ۲۷</sub-title>
-    <episode-num system="onscreen">S01E113</episode-num>
-    <episode-num system="xmltv_ns">0.112.</episode-num>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Emre Konuk</director>
-      <actor>Barış Arduç</actor>
-      <actor>Fahriye Evcen</actor>
-      <actor>Mehmet Özgür</actor>
-      <actor>Sarp Levendoğlu</actor>
-      <actor>Gizem Karaca</actor>
-    </credits>
-    <date>2021</date>
-    <country lang="fa">ترکیه</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">هیجان‌انگیز</category>
-    <star-rating system="IMDB">
-      <value>8.6/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220111500 +0000" stop="20261220120000 +0000" channel="turkey">
-    <title lang="fa">خانواده یک آزمون است</title>
-    <title lang="en">A.B.I.: A Broken Inheritance</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/ind1CVfCpb4JDY4soHHSqwoIUIy.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/mGnrjWWi6ZeXlt0U3Ky8gzpOhO3.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] داوغان، جراح موفقی در ازمیر، پس از سال‌ها دوری برای عروسی خواهرش به استانبول برمی‌گردد و با زخم‌های قدیمی، رازهای پنهان و دشمنی‌های خانوادگی روبه‌رو می‌شود. آشنایی با چاگلا، وکیل قوی و مصمم، او را به گذشته‌ای دردناک پیوند می‌زند. با یک سوءقصد در شب عروسی، همه‌چیز به هم می‌ریزد و داوغان باید میان ...</desc>
-    <sub-title lang="fa">قسمت ۸</sub-title>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <rating>
-      <value>+7</value>
-    </rating>
-    <credits>
-      <director>Gülseren Budayıcıoğlu</director>
-      <actor>Kenan İmirzalıoğlu</actor>
-      <actor>Bergüzar Korel</actor>
-      <actor>Asude Kalebek</actor>
-      <actor>Sinan Tuzcu</actor>
-      <actor>Diren Polatoğulları</actor>
-    </credits>
-    <date>2026</date>
+    <date>2017</date>
     <country lang="fa">ترکیه</country>
     <category lang="fa">درام</category>
     <category lang="fa">کمدی</category>
     <category lang="fa">اکشن</category>
     <star-rating system="IMDB">
-      <value>6.7/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261221003000 +0000" stop="20261221030000 +0000" channel="Podcast">
@@ -7483,7 +7107,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261221021500 +0000" stop="20261221040100 +0000" channel="cinema">
     <title lang="fa">فرار از کره شمالی</title>
     <title lang="en">Hana Korea</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/gXU1At9HJ023Wjm1mHCLnhf80pi.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/lmWdWqKp8enEp7zYtdem17keimI.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/26z5HeLFtOOwANHoJUmwMdWLnBR.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] یک پناهنده جوان کره شمالی در کره‌جنوبیِ مدرن و پرشتاب برای ساختن دوباره زندگی‌اش می‌جنگد و هم‌زمان با بهای آزادی و گذشته‌ای که پشت سر گذاشته روبه‌رو می‌شود.</desc>
     <rating>
@@ -7534,7 +7158,7 @@ https://www.imdb.com/title/tt3816666/</desc>
   <programme start="20261221073000 +0000" stop="20261221090300 +0000" channel="cinema">
     <title lang="fa">طعمهٔ خشم</title>
     <title lang="en">RAGEBAIT</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/4D7rf8XqGsKXebUKgT2jidGstKp.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/csrNxHAz11vzHvCtepIVkTajO3.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/lcUufwF6o3n6VF6PMLt0uUZLTOM.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس اختصاصی] در شب هالووین، یک لایو‌استریمر انگل‌صفت پس از نفرین شدن استریمش توسط بیننده‌ای مرموز، هدف موجودی شوم قرار می‌گیرد و مجبور می‌شود ویدیوهای نفرین‌شده‌ی چند تولیدکننده محتوای ناپدیدشده را تماشا کند.</desc>
     <rating>
@@ -7682,6 +7306,59 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">رازآلود</category>
     <star-rating system="IMDB">
       <value>6.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221223000 +0000" stop="20261221231500 +0000" channel="comedy">
+    <title lang="fa">کوچه آقاقیا</title>
+    <title lang="en">Kooche Aghaghia</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <sub-title lang="fa">قسمت ۲۸</sub-title>
+    <episode-num system="onscreen">S01E41</episode-num>
+    <episode-num system="xmltv_ns">0.40.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Soroush Sehhat</director>
+      <actor>Reza Attaran</actor>
+      <actor>Ali Sadeghi</actor>
+      <actor>Reza Shafieijam</actor>
+      <actor>Yousef Teymouri</actor>
+      <actor>Majid Salehi</actor>
+    </credits>
+    <date>2016</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">خانوادگی</category>
+  </programme>
+  <programme start="20261221234500 +0000" stop="20261222000500 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانواده‌ی کوچکشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">فاصلهٔ شیطان و یک استریپر بریتانیایی</sub-title>
+    <episode-num system="onscreen">S03E04</episode-num>
+    <episode-num system="xmltv_ns">2.3.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261221203000 +0000" stop="20261221211700 +0000" channel="docs">
@@ -8794,6 +8471,90 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.7/10</value>
     </star-rating>
   </programme>
+  <programme start="20261221203000 +0000" stop="20261221214800 +0000" channel="turkey">
+    <title lang="fa">ولیعهد</title>
+    <title lang="en">Crown Prince</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/jLPGF6vJOfZ45Uh4YhKJe6rwSjI.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/7kc0Mr2bRCpzIexZqq0ALnamvvY.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] زلفیکار کارسلی که قدرتش در ترمینال رو به افول است، به‌دنبال وارثی به‌جای پسرش می‌گردد و با تیمور، تعمیرکاری آواره و بدهکار، روبه‌رو می‌شود. این دیدار زندگی همه را زیرورو می‌کند؛ تیمور با هویت زافر وارد می‌شود و ناچار نقش همسر ریحان را هم بازی می‌کند، اما این بازی کم‌کم به عشقی واقعی در دل دروغ‌ها...</desc>
+    <sub-title lang="fa">قسمت ۲۶</sub-title>
+    <episode-num system="onscreen">S01E28</episode-num>
+    <episode-num system="xmltv_ns">0.27.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Tunahan Kurt</director>
+      <actor>Akin Akinözü</actor>
+      <actor>Serra Arıtürk</actor>
+      <actor>Ercan Kesal</actor>
+      <actor>Erkan Kolçak Köstendil</actor>
+      <actor>Hazal Türesan</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261221231500 +0000" channel="turkey">
+    <title lang="fa">بهار</title>
+    <title lang="en">Bahar</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] بهار برای همسر و فرزندانش از حرفه پزشکی‌اش گذشت، اما سال‌ها نادیده گرفته شد. وقتی بیماری ناگهانی او را تا مرز مرگ می‌برد، می‌فهمد خانواده‌اش چقدر کم قدرش را می‌دانند. پس از نجات، به زندگی برمی‌گردد، دوباره پزشک می‌شود، با رازهای شوهرش روبه‌رو می‌شود و خودش را از نو پیدا می‌کند.</desc>
+    <sub-title lang="fa">قسمت ۳۲</sub-title>
+    <episode-num system="onscreen">S02E60</episode-num>
+    <episode-num system="xmltv_ns">1.59.</episode-num>
+    <rating>
+      <value>+16</value>
+    </rating>
+    <credits>
+      <director>Neslihan Yeşilyurt</director>
+      <actor>Demet Evgar</actor>
+      <actor>Buğra Gülsoy</actor>
+      <actor>Elit Andaç Çam</actor>
+      <actor>Ecem Özkaya</actor>
+      <actor>Demirhan Demircioğlu</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>6.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221233000 +0000" stop="20261222001500 +0000" channel="turkey">
+    <title lang="fa">تازه عروس</title>
+    <title lang="en">New Bride</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/eRtsvJGthZ87KjTrorearGljI1a.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/eEK4UQB8q3O9pcSb1Gbzigv9ess.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] بلا، دختر مدرن و تحصیل‌کرده اسپانیایی-ترکی، عاشق هازارِ وارث یک قبیله سنتی آناتولی می‌شود. ازدواجشان برخلاف میل خانواده‌هاست، اما بلا خیلی زود می‌فهمد باید در دل سنت‌های سخت این خانواده، میان سرکشی خودش و نقش عروس مطیع، راهی پیدا کند؛ ماجرایی پر از کمدی و درام.</desc>
+    <sub-title lang="fa">قسمت ۳</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating>
+      <value>+7</value>
+    </rating>
+    <credits>
+      <director>Ersoy Güler</director>
+      <actor>Jessica May</actor>
+      <actor>Tolga Mendi</actor>
+      <actor>Mustafa Avkıran</actor>
+      <actor>Sema Keçik</actor>
+      <actor>Dağhan Külegeç</actor>
+    </credits>
+    <date>2017</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <star-rating system="IMDB">
+      <value>7.0/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261222000000 +0000" stop="20261222020400 +0000" channel="cinema">
     <title lang="fa">مثلِ خانه</title>
     <title lang="en">Feels Like Home</title>
@@ -9059,6 +8820,59 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">رمانتیک</category>
     <star-rating system="IMDB">
       <value>6.5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261222223000 +0000" stop="20261222231500 +0000" channel="comedy">
+    <title lang="fa">کوچه آقاقیا</title>
+    <title lang="en">Kooche Aghaghia</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <sub-title lang="fa">قسمت ۲۸</sub-title>
+    <episode-num system="onscreen">S01E42</episode-num>
+    <episode-num system="xmltv_ns">0.41.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Soroush Sehhat</director>
+      <actor>Reza Attaran</actor>
+      <actor>Ali Sadeghi</actor>
+      <actor>Reza Shafieijam</actor>
+      <actor>Yousef Teymouri</actor>
+      <actor>Majid Salehi</actor>
+    </credits>
+    <date>2016</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">خانوادگی</category>
+  </programme>
+  <programme start="20261222234500 +0000" stop="20261223000500 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانواده‌ی کوچکشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">دیدار ده‌ساله و یک متفکر خارج از چارچوب</sub-title>
+    <episode-num system="onscreen">S03E06</episode-num>
+    <episode-num system="xmltv_ns">2.5.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261222203000 +0000" stop="20261222211700 +0000" channel="docs">
@@ -10142,6 +9956,90 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.7/10</value>
     </star-rating>
   </programme>
+  <programme start="20261222203000 +0000" stop="20261222214800 +0000" channel="turkey">
+    <title lang="fa">ولیعهد</title>
+    <title lang="en">Crown Prince</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/jLPGF6vJOfZ45Uh4YhKJe6rwSjI.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/7kc0Mr2bRCpzIexZqq0ALnamvvY.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] زلفیکار کارسلی که قدرتش در ترمینال رو به افول است، به‌دنبال وارثی به‌جای پسرش می‌گردد و با تیمور، تعمیرکاری آواره و بدهکار، روبه‌رو می‌شود. این دیدار زندگی همه را زیرورو می‌کند؛ تیمور با هویت زافر وارد می‌شود و ناچار نقش همسر ریحان را هم بازی می‌کند، اما این بازی کم‌کم به عشقی واقعی در دل دروغ‌ها...</desc>
+    <sub-title lang="fa">قسمت ۲۶</sub-title>
+    <episode-num system="onscreen">S01E29</episode-num>
+    <episode-num system="xmltv_ns">0.28.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Tunahan Kurt</director>
+      <actor>Akin Akinözü</actor>
+      <actor>Serra Arıtürk</actor>
+      <actor>Ercan Kesal</actor>
+      <actor>Erkan Kolçak Köstendil</actor>
+      <actor>Hazal Türesan</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222231500 +0000" channel="turkey">
+    <title lang="fa">بهار</title>
+    <title lang="en">Bahar</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] بهار برای همسر و فرزندانش از حرفه پزشکی‌اش گذشت، اما سال‌ها نادیده گرفته شد. وقتی بیماری ناگهانی او را تا مرز مرگ می‌برد، می‌فهمد خانواده‌اش چقدر کم قدرش را می‌دانند. پس از نجات، به زندگی برمی‌گردد، دوباره پزشک می‌شود، با رازهای شوهرش روبه‌رو می‌شود و خودش را از نو پیدا می‌کند.</desc>
+    <sub-title lang="fa">قسمت ۳۲</sub-title>
+    <episode-num system="onscreen">S02E61</episode-num>
+    <episode-num system="xmltv_ns">1.60.</episode-num>
+    <rating>
+      <value>+16</value>
+    </rating>
+    <credits>
+      <director>Neslihan Yeşilyurt</director>
+      <actor>Demet Evgar</actor>
+      <actor>Buğra Gülsoy</actor>
+      <actor>Elit Andaç Çam</actor>
+      <actor>Ecem Özkaya</actor>
+      <actor>Demirhan Demircioğlu</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>6.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261222233000 +0000" stop="20261223001500 +0000" channel="turkey">
+    <title lang="fa">تازه عروس</title>
+    <title lang="en">New Bride</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/eRtsvJGthZ87KjTrorearGljI1a.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/eEK4UQB8q3O9pcSb1Gbzigv9ess.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] بلا، دختر مدرن و تحصیل‌کرده اسپانیایی-ترکی، عاشق هازارِ وارث یک قبیله سنتی آناتولی می‌شود. ازدواجشان برخلاف میل خانواده‌هاست، اما بلا خیلی زود می‌فهمد باید در دل سنت‌های سخت این خانواده، میان سرکشی خودش و نقش عروس مطیع، راهی پیدا کند؛ ماجرایی پر از کمدی و درام.</desc>
+    <sub-title lang="fa">قسمت ۴</sub-title>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating>
+      <value>+7</value>
+    </rating>
+    <credits>
+      <director>Ersoy Güler</director>
+      <actor>Jessica May</actor>
+      <actor>Tolga Mendi</actor>
+      <actor>Mustafa Avkıran</actor>
+      <actor>Sema Keçik</actor>
+      <actor>Dağhan Külegeç</actor>
+    </credits>
+    <date>2017</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <star-rating system="IMDB">
+      <value>7.0/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261223014500 +0000" stop="20261223035700 +0000" channel="cinema">
     <title lang="fa">کارآموز</title>
     <title lang="en">The Intern</title>
@@ -10379,6 +10277,59 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">علمی-تخیلی</category>
     <star-rating system="IMDB">
       <value>6.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223223000 +0000" stop="20261223231500 +0000" channel="comedy">
+    <title lang="fa">کوچه آقاقیا</title>
+    <title lang="en">Kooche Aghaghia</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <sub-title lang="fa">قسمت ۲۸</sub-title>
+    <episode-num system="onscreen">S01E43</episode-num>
+    <episode-num system="xmltv_ns">0.42.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Soroush Sehhat</director>
+      <actor>Reza Attaran</actor>
+      <actor>Ali Sadeghi</actor>
+      <actor>Reza Shafieijam</actor>
+      <actor>Yousef Teymouri</actor>
+      <actor>Majid Salehi</actor>
+    </credits>
+    <date>2016</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">خانوادگی</category>
+  </programme>
+  <programme start="20261223234500 +0000" stop="20261224000600 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانواده‌ی کوچکشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">یک ارگ‌نواز تازه و آپارتمانی با استخر</sub-title>
+    <episode-num system="onscreen">S03E08</episode-num>
+    <episode-num system="xmltv_ns">2.7.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261223203000 +0000" stop="20261223211700 +0000" channel="docs">
@@ -11649,6 +11600,260 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.7/10</value>
     </star-rating>
   </programme>
+  <programme start="20261223004500 +0000" stop="20261223013000 +0000" channel="turkey">
+    <title lang="fa">گل های وحشی</title>
+    <title lang="en">Wild heart</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/897uYgM4gtY0MdPRszIJngRJrIp.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/897uYgM4gtY0MdPRszIJngRJrIp.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پسری که از خانواده‌ای ثروتمند ربوده شده، در خیابان بزرگ می‌شود و با کودکان بی‌خانمان پیوندی عمیق می‌سازد. سال‌ها بعد به‌طور غیرمنتظره‌ای به خانواده واقعی‌اش برمی‌گردد و میان دو جهان متفاوت گرفتار می‌شود؛ میان گذشته، هویت تازه و زخم‌های خیانت و شکاف طبقاتی برای جایگاهش می‌جنگد.</desc>
+    <sub-title lang="fa">قسمت ۳۶</sub-title>
+    <episode-num system="onscreen">S01E165</episode-num>
+    <episode-num system="xmltv_ns">0.164.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Çağatay Tosun</director>
+      <actor>Halit Özgür Sarı</actor>
+      <actor>Yurdaer Okur</actor>
+      <actor>Dolunay Soysert</actor>
+      <actor>Bertan Asllani</actor>
+      <actor>Bertan Aslani</actor>
+    </credits>
+    <date>2023</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223024500 +0000" channel="turkey">
+    <title lang="fa">آلپ ارسلان: سلجوقیان بزرگ</title>
+    <title lang="en">Alparslan: The Great Seljuks</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/hOxTHKWxKM69OOg4C3WIfMqaOt6.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/hOxTHKWxKM69OOg4C3WIfMqaOt6.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] این اثر به ساختار حکومتی، رویدادهای سیاسی، جنگ‌ها و زندگی سلطان آلپ ارسلان در امپراتوری بزرگ سلجوقی می‌پردازد.</desc>
+    <sub-title lang="fa">قسمت ۲۷</sub-title>
+    <episode-num system="onscreen">S01E116</episode-num>
+    <episode-num system="xmltv_ns">0.115.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Emre Konuk</director>
+      <actor>Barış Arduç</actor>
+      <actor>Fahriye Evcen</actor>
+      <actor>Mehmet Özgür</actor>
+      <actor>Sarp Levendoğlu</actor>
+      <actor>Gizem Karaca</actor>
+    </credits>
+    <date>2021</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <star-rating system="IMDB">
+      <value>8.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223031500 +0000" stop="20261223040000 +0000" channel="turkey">
+    <title lang="fa">خانواده یک آزمون است</title>
+    <title lang="en">A.B.I.: A Broken Inheritance</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/ind1CVfCpb4JDY4soHHSqwoIUIy.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/mGnrjWWi6ZeXlt0U3Ky8gzpOhO3.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] داوغان، جراح موفقی در ازمیر، پس از سال‌ها دوری برای عروسی خواهرش به استانبول برمی‌گردد و با زخم‌های قدیمی، رازهای پنهان و دشمنی‌های خانوادگی روبه‌رو می‌شود. آشنایی با چاگلا، وکیل قوی و مصمم، او را به گذشته‌ای دردناک پیوند می‌زند. با یک سوءقصد در شب عروسی، همه‌چیز به هم می‌ریزد و داوغان باید میان ...</desc>
+    <sub-title lang="fa">قسمت یازدهم</sub-title>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <rating>
+      <value>+7</value>
+    </rating>
+    <credits>
+      <director>Gülseren Budayıcıoğlu</director>
+      <actor>Kenan İmirzalıoğlu</actor>
+      <actor>Bergüzar Korel</actor>
+      <actor>Asude Kalebek</actor>
+      <actor>Sinan Tuzcu</actor>
+      <actor>Diren Polatoğulları</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <star-rating system="IMDB">
+      <value>6.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223043000 +0000" stop="20261223054800 +0000" channel="turkey">
+    <title lang="fa">ولیعهد</title>
+    <title lang="en">Crown Prince</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/jLPGF6vJOfZ45Uh4YhKJe6rwSjI.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/7kc0Mr2bRCpzIexZqq0ALnamvvY.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] زلفیکار کارسلی که قدرتش در ترمینال رو به افول است، به‌دنبال وارثی به‌جای پسرش می‌گردد و با تیمور، تعمیرکاری آواره و بدهکار، روبه‌رو می‌شود. این دیدار زندگی همه را زیرورو می‌کند؛ تیمور با هویت زافر وارد می‌شود و ناچار نقش همسر ریحان را هم بازی می‌کند، اما این بازی کم‌کم به عشقی واقعی در دل دروغ‌ها...</desc>
+    <sub-title lang="fa">قسمت ۲۶</sub-title>
+    <episode-num system="onscreen">S01E29</episode-num>
+    <episode-num system="xmltv_ns">0.28.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Tunahan Kurt</director>
+      <actor>Akin Akinözü</actor>
+      <actor>Serra Arıtürk</actor>
+      <actor>Ercan Kesal</actor>
+      <actor>Erkan Kolçak Köstendil</actor>
+      <actor>Hazal Türesan</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223071500 +0000" channel="turkey">
+    <title lang="fa">بهار</title>
+    <title lang="en">Bahar</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/6dXyUXZ4HsY6M3Tae9e0KZsFCo1.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] بهار برای همسر و فرزندانش از حرفه پزشکی‌اش گذشت، اما سال‌ها نادیده گرفته شد. وقتی بیماری ناگهانی او را تا مرز مرگ می‌برد، می‌فهمد خانواده‌اش چقدر کم قدرش را می‌دانند. پس از نجات، به زندگی برمی‌گردد، دوباره پزشک می‌شود، با رازهای شوهرش روبه‌رو می‌شود و خودش را از نو پیدا می‌کند.</desc>
+    <sub-title lang="fa">قسمت ۳۲</sub-title>
+    <episode-num system="onscreen">S02E61</episode-num>
+    <episode-num system="xmltv_ns">1.60.</episode-num>
+    <rating>
+      <value>+16</value>
+    </rating>
+    <credits>
+      <director>Neslihan Yeşilyurt</director>
+      <actor>Demet Evgar</actor>
+      <actor>Buğra Gülsoy</actor>
+      <actor>Elit Andaç Çam</actor>
+      <actor>Ecem Özkaya</actor>
+      <actor>Demirhan Demircioğlu</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>6.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223073000 +0000" stop="20261223081500 +0000" channel="turkey">
+    <title lang="fa">تازه عروس</title>
+    <title lang="en">New Bride</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/eRtsvJGthZ87KjTrorearGljI1a.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/eEK4UQB8q3O9pcSb1Gbzigv9ess.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] بلا، دختر مدرن و تحصیل‌کرده اسپانیایی-ترکی، عاشق هازارِ وارث یک قبیله سنتی آناتولی می‌شود. ازدواجشان برخلاف میل خانواده‌هاست، اما بلا خیلی زود می‌فهمد باید در دل سنت‌های سخت این خانواده، میان سرکشی خودش و نقش عروس مطیع، راهی پیدا کند؛ ماجرایی پر از کمدی و درام.</desc>
+    <sub-title lang="fa">قسمت ۴</sub-title>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating>
+      <value>+7</value>
+    </rating>
+    <credits>
+      <director>Ersoy Güler</director>
+      <actor>Jessica May</actor>
+      <actor>Tolga Mendi</actor>
+      <actor>Mustafa Avkıran</actor>
+      <actor>Sema Keçik</actor>
+      <actor>Dağhan Külegeç</actor>
+    </credits>
+    <date>2017</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <star-rating system="IMDB">
+      <value>7.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223084500 +0000" stop="20261223093000 +0000" channel="turkey">
+    <title lang="fa">گل های وحشی</title>
+    <title lang="en">Wild heart</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/897uYgM4gtY0MdPRszIJngRJrIp.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/897uYgM4gtY0MdPRszIJngRJrIp.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پسری که از خانواده‌ای ثروتمند ربوده شده، در خیابان بزرگ می‌شود و با کودکان بی‌خانمان پیوندی عمیق می‌سازد. سال‌ها بعد به‌طور غیرمنتظره‌ای به خانواده واقعی‌اش برمی‌گردد و میان دو جهان متفاوت گرفتار می‌شود؛ میان گذشته، هویت تازه و زخم‌های خیانت و شکاف طبقاتی برای جایگاهش می‌جنگد.</desc>
+    <sub-title lang="fa">قسمت ۳۶</sub-title>
+    <episode-num system="onscreen">S01E165</episode-num>
+    <episode-num system="xmltv_ns">0.164.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Çağatay Tosun</director>
+      <actor>Halit Özgür Sarı</actor>
+      <actor>Yurdaer Okur</actor>
+      <actor>Dolunay Soysert</actor>
+      <actor>Bertan Asllani</actor>
+      <actor>Bertan Aslani</actor>
+    </credits>
+    <date>2023</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223104500 +0000" channel="turkey">
+    <title lang="fa">آلپ ارسلان: سلجوقیان بزرگ</title>
+    <title lang="en">Alparslan: The Great Seljuks</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/hOxTHKWxKM69OOg4C3WIfMqaOt6.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w1280/hOxTHKWxKM69OOg4C3WIfMqaOt6.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] این اثر به ساختار حکومتی، رویدادهای سیاسی، جنگ‌ها و زندگی سلطان آلپ ارسلان در امپراتوری بزرگ سلجوقی می‌پردازد.</desc>
+    <sub-title lang="fa">قسمت ۲۷</sub-title>
+    <episode-num system="onscreen">S01E116</episode-num>
+    <episode-num system="xmltv_ns">0.115.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Emre Konuk</director>
+      <actor>Barış Arduç</actor>
+      <actor>Fahriye Evcen</actor>
+      <actor>Mehmet Özgür</actor>
+      <actor>Sarp Levendoğlu</actor>
+      <actor>Gizem Karaca</actor>
+    </credits>
+    <date>2021</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">هیجان‌انگیز</category>
+    <star-rating system="IMDB">
+      <value>8.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223111500 +0000" stop="20261223120000 +0000" channel="turkey">
+    <title lang="fa">خانواده یک آزمون است</title>
+    <title lang="en">A.B.I.: A Broken Inheritance</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/ind1CVfCpb4JDY4soHHSqwoIUIy.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/mGnrjWWi6ZeXlt0U3Ky8gzpOhO3.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] داوغان، جراح موفقی در ازمیر، پس از سال‌ها دوری برای عروسی خواهرش به استانبول برمی‌گردد و با زخم‌های قدیمی، رازهای پنهان و دشمنی‌های خانوادگی روبه‌رو می‌شود. آشنایی با چاگلا، وکیل قوی و مصمم، او را به گذشته‌ای دردناک پیوند می‌زند. با یک سوءقصد در شب عروسی، همه‌چیز به هم می‌ریزد و داوغان باید میان ...</desc>
+    <sub-title lang="fa">قسمت یازدهم</sub-title>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <rating>
+      <value>+7</value>
+    </rating>
+    <credits>
+      <director>Gülseren Budayıcıoğlu</director>
+      <actor>Kenan İmirzalıoğlu</actor>
+      <actor>Bergüzar Korel</actor>
+      <actor>Asude Kalebek</actor>
+      <actor>Sinan Tuzcu</actor>
+      <actor>Diren Polatoğulları</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">ترکیه</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <star-rating system="IMDB">
+      <value>6.7/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261224001500 +0000" stop="20261224020300 +0000" channel="cinema">
     <title lang="fa">دایرهٔ مستقیم</title>
     <title lang="en">Straight Circle</title>
@@ -11905,6 +12110,59 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">جنایی</category>
     <star-rating system="IMDB">
       <value>6.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261224223000 +0000" stop="20261224231500 +0000" channel="comedy">
+    <title lang="fa">کوچه آقاقیا</title>
+    <title lang="en">Kooche Aghaghia</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <sub-title lang="fa">قسمت ۲۸</sub-title>
+    <episode-num system="onscreen">S01E44</episode-num>
+    <episode-num system="xmltv_ns">0.43.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Soroush Sehhat</director>
+      <actor>Reza Attaran</actor>
+      <actor>Ali Sadeghi</actor>
+      <actor>Reza Shafieijam</actor>
+      <actor>Yousef Teymouri</actor>
+      <actor>Majid Salehi</actor>
+    </credits>
+    <date>2016</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">خانوادگی</category>
+  </programme>
+  <programme start="20261224234500 +0000" stop="20261225000600 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانواده‌ی کوچکشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">قسمت دهم</sub-title>
+    <episode-num system="onscreen">S03E10</episode-num>
+    <episode-num system="xmltv_ns">2.9.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261224203000 +0000" stop="20261224211700 +0000" channel="docs">
@@ -13183,6 +13441,483 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">تاریخی</category>
     <star-rating system="IMDB">
       <value>7.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225001000 +0000" stop="20261225003100 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">قسمت یازدهم</sub-title>
+    <episode-num system="onscreen">S03E11</episode-num>
+    <episode-num system="xmltv_ns">2.10.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225010000 +0000" stop="20261225014500 +0000" channel="comedy">
+    <title lang="fa">کمربندها را ببندیم</title>
+    <title lang="en">Fasten Our Seatbelt</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
+    <sub-title lang="fa">قسمت سیزدهم</sub-title>
+    <episode-num system="onscreen">S01E72</episode-num>
+    <episode-num system="xmltv_ns">0.71.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>مهدی مظلومی</director>
+    </credits>
+    <date>2009</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>5.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225021500 +0000" stop="20261225022500 +0000" channel="comedy">
+    <title lang="fa">یک بار دیگر</title>
+    <title lang="en">Love Once Again</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/845nOZJxOiSft2mHU6LqPUHHvQe.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/78zcll2KVUELv19HVHRVF3owvQx.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پس از شکست عشقی، لین نوان‌نوان همه‌چیز را روی کارش می‌گذارد و عشق را کنار می‌زند. شی گوانگ، دوست کودکی‌اش، از رؤیایش حمایت می‌کند اما باید راه خودش را برود، حتی اگر به جدایی از او بینجامد. در کنار دو دوست دیگر، با عشق، هویت و رؤیاهایشان روبه‌رو می‌شوند و در دل رنج و امید، خودشان را پیدا می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۸</sub-title>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>Rachel Shukert</director>
+      <actor>You Jingru</actor>
+      <actor>Ryan Zhao</actor>
+      <actor>Ariel Ann</actor>
+      <actor>Hong Yike</actor>
+      <actor>Xu Xiaohan</actor>
+    </credits>
+    <date>2021</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <star-rating system="IMDB">
+      <value>7.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225034500 +0000" stop="20261225053200 +0000" channel="comedy">
+    <title lang="fa">تو، من، ما</title>
+    <title lang="en">You, Me, Us</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9uU3523A14KJ90Jr8pQx0NGGIgb.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/4Gw8ukw5aAUP1uzNtYZ0CNTUy5A.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] یک زوج با وجود آسیب‌پذیری‌ها و پیچیدگی‌هایشان، برای فرزندخواندگی و رسیدن به آرزوی پدر و مادر شدن، راهی دشوار را با امید و پایداری طی می‌کنند.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Daniele Luchetti</director>
+      <actor>Elio Germano</actor>
+      <actor>Maria Chiara Giannetta</actor>
+      <actor>Lidia Vitale</actor>
+      <actor>Anna Bonaiuto</actor>
+      <actor>Diop Virginia</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">ایتالیا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <star-rating system="IMDB">
+      <value>6.1/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225063000 +0000" stop="20261225071500 +0000" channel="comedy">
+    <title lang="fa">کوچه آقاقیا</title>
+    <title lang="en">Kooche Aghaghia</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <sub-title lang="fa">قسمت ۲۸</sub-title>
+    <episode-num system="onscreen">S01E44</episode-num>
+    <episode-num system="xmltv_ns">0.43.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Soroush Sehhat</director>
+      <actor>Reza Attaran</actor>
+      <actor>Ali Sadeghi</actor>
+      <actor>Reza Shafieijam</actor>
+      <actor>Yousef Teymouri</actor>
+      <actor>Majid Salehi</actor>
+    </credits>
+    <date>2016</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">خانوادگی</category>
+  </programme>
+  <programme start="20261225074500 +0000" stop="20261225080600 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانواده‌ی کوچکشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">قسمت دهم</sub-title>
+    <episode-num system="onscreen">S03E10</episode-num>
+    <episode-num system="xmltv_ns">2.9.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225081000 +0000" stop="20261225083100 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">قسمت یازدهم</sub-title>
+    <episode-num system="onscreen">S03E11</episode-num>
+    <episode-num system="xmltv_ns">2.10.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225090000 +0000" stop="20261225094500 +0000" channel="comedy">
+    <title lang="fa">کمربندها را ببندیم</title>
+    <title lang="en">Fasten Our Seatbelt</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
+    <sub-title lang="fa">قسمت سیزدهم</sub-title>
+    <episode-num system="onscreen">S01E72</episode-num>
+    <episode-num system="xmltv_ns">0.71.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>مهدی مظلومی</director>
+    </credits>
+    <date>2009</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>5.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225101500 +0000" stop="20261225102500 +0000" channel="comedy">
+    <title lang="fa">یک بار دیگر</title>
+    <title lang="en">Love Once Again</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/845nOZJxOiSft2mHU6LqPUHHvQe.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/78zcll2KVUELv19HVHRVF3owvQx.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پس از شکست عشقی، لین نوان‌نوان همه‌چیز را روی کارش می‌گذارد و عشق را کنار می‌زند. شی گوانگ، دوست کودکی‌اش، از رؤیایش حمایت می‌کند اما باید راه خودش را برود، حتی اگر به جدایی از او بینجامد. در کنار دو دوست دیگر، با عشق، هویت و رؤیاهایشان روبه‌رو می‌شوند و در دل رنج و امید، خودشان را پیدا می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۸</sub-title>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>Rachel Shukert</director>
+      <actor>You Jingru</actor>
+      <actor>Ryan Zhao</actor>
+      <actor>Ariel Ann</actor>
+      <actor>Hong Yike</actor>
+      <actor>Xu Xiaohan</actor>
+    </credits>
+    <date>2021</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <star-rating system="IMDB">
+      <value>7.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225114500 +0000" stop="20261225133200 +0000" channel="comedy">
+    <title lang="fa">تو، من، ما</title>
+    <title lang="en">You, Me, Us</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9uU3523A14KJ90Jr8pQx0NGGIgb.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/4Gw8ukw5aAUP1uzNtYZ0CNTUy5A.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] یک زوج با وجود آسیب‌پذیری‌ها و پیچیدگی‌هایشان، برای فرزندخواندگی و رسیدن به آرزوی پدر و مادر شدن، راهی دشوار را با امید و پایداری طی می‌کنند.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Daniele Luchetti</director>
+      <actor>Elio Germano</actor>
+      <actor>Maria Chiara Giannetta</actor>
+      <actor>Lidia Vitale</actor>
+      <actor>Anna Bonaiuto</actor>
+      <actor>Diop Virginia</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">ایتالیا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <star-rating system="IMDB">
+      <value>6.1/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225143000 +0000" stop="20261225151500 +0000" channel="comedy">
+    <title lang="fa">کوچه آقاقیا</title>
+    <title lang="en">Kooche Aghaghia</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <sub-title lang="fa">قسمت ۲۸</sub-title>
+    <episode-num system="onscreen">S01E45</episode-num>
+    <episode-num system="xmltv_ns">0.44.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Soroush Sehhat</director>
+      <actor>Reza Attaran</actor>
+      <actor>Ali Sadeghi</actor>
+      <actor>Reza Shafieijam</actor>
+      <actor>Yousef Teymouri</actor>
+      <actor>Majid Salehi</actor>
+    </credits>
+    <date>2016</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">خانوادگی</category>
+  </programme>
+  <programme start="20261225154500 +0000" stop="20261225160600 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانواده‌ی کوچکشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">قسمت دهم</sub-title>
+    <episode-num system="onscreen">S03E12</episode-num>
+    <episode-num system="xmltv_ns">2.11.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225161000 +0000" stop="20261225163100 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانوادهٔ کوچکشان را بزرگ می‌کنند و هم‌زمان با چالش‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">قسمت یازدهم</sub-title>
+    <episode-num system="onscreen">S03E13</episode-num>
+    <episode-num system="xmltv_ns">2.12.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225174500 +0000" channel="comedy">
+    <title lang="fa">کمربندها را ببندیم</title>
+    <title lang="en">Fasten Our Seatbelt</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-32457.20261016-075007.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] منصور ملکی (فتحعلی اویسی) که صاحب یک آژانس هواپیمایی است، بعد از آن‌که ارثیه هنگفتی از سوی عمه‌اش به او ارث می‌رسد، تصمیم به راه اندازی خطوط هوایی ملکی ایرلاین (مال) و اولین فرودگاه خصوصی کشور می کند. ماجراهای این فرودگاه و اتفاقات عجیب و غریب آن، داستان سریال را شکل می‌دهد</desc>
+    <sub-title lang="fa">قسمت سیزدهم</sub-title>
+    <episode-num system="onscreen">S01E73</episode-num>
+    <episode-num system="xmltv_ns">0.72.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>مهدی مظلومی</director>
+    </credits>
+    <date>2009</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">خانوادگی</category>
+    <star-rating system="IMDB">
+      <value>5.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225181500 +0000" stop="20261225182500 +0000" channel="comedy">
+    <title lang="fa">یک بار دیگر</title>
+    <title lang="en">Love Once Again</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/845nOZJxOiSft2mHU6LqPUHHvQe.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/78zcll2KVUELv19HVHRVF3owvQx.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پس از شکست عشقی، لین نوان‌نوان همه‌چیز را روی کارش می‌گذارد و عشق را کنار می‌زند. شی گوانگ، دوست کودکی‌اش، از رؤیایش حمایت می‌کند اما باید راه خودش را برود، حتی اگر به جدایی از او بینجامد. در کنار دو دوست دیگر، با عشق، هویت و رؤیاهایشان روبه‌رو می‌شوند و در دل رنج و امید، خودشان را پیدا می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۹</sub-title>
+    <episode-num system="onscreen">S01E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>Rachel Shukert</director>
+      <actor>You Jingru</actor>
+      <actor>Ryan Zhao</actor>
+      <actor>Ariel Ann</actor>
+      <actor>Hong Yike</actor>
+      <actor>Xu Xiaohan</actor>
+    </credits>
+    <date>2021</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <star-rating system="IMDB">
+      <value>7.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225194500 +0000" stop="20261225212200 +0000" channel="comedy">
+    <title lang="fa">درمانِ درست</title>
+    <title lang="en">Therapy Done Right</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/2gJiHJYhPXQy4ovDD5ZvSjwYfMZ.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] یک روان‌کاو که به درمان سنتی بی‌اعتماد شده، برای کمک به رمان‌نویسی که در بن‌بست خلاقه گیر کرده، از هر مرزی عبور می‌کند؛ کمدی سیاه آرژانتینی‌ای تند و تلخ.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Hernán Goldfrid</director>
+      <actor>Ricardo Darín</actor>
+      <actor>Diego Peretti</actor>
+      <actor>Inés Efrón</actor>
+      <actor>Carlos Santamaría</actor>
+      <actor>Miriam Odorico</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آرژانتین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <star-rating system="IMDB">
+      <value>7.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225223000 +0000" stop="20261225231500 +0000" channel="comedy">
+    <title lang="fa">کوچه آقاقیا</title>
+    <title lang="en">Kooche Aghaghia</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-311771.20261110-183436.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-218558.20261110-064836.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] این سریال داستان پیرمردی را روایت می‌کند که روح همسرش را می‌بیند و رابطه‌اش با فرزندان و دیگر اعضای خانواده، ماجراهای جالب و خنده‌داری رقم می‌زند.</desc>
+    <sub-title lang="fa">قسمت ۲۸</sub-title>
+    <episode-num system="onscreen">S01E45</episode-num>
+    <episode-num system="xmltv_ns">0.44.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Soroush Sehhat</director>
+      <actor>Reza Attaran</actor>
+      <actor>Ali Sadeghi</actor>
+      <actor>Reza Shafieijam</actor>
+      <actor>Yousef Teymouri</actor>
+      <actor>Majid Salehi</actor>
+    </credits>
+    <date>2016</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">خانوادگی</category>
+  </programme>
+  <programme start="20261225234500 +0000" stop="20261226000600 +0000" channel="comedy">
+    <title lang="fa">اولین ازدواج جورجی و مندی</title>
+    <title lang="en">Georgie &amp; Mandy's First Marriage</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7N8IOvg0psV4yOGR5yQmBGhmoqE.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] جورجی و مندی در تگزاس خانواده‌ی کوچکشان را بزرگ می‌کنند و هم‌زمان با سختی‌های بزرگسالی، فرزندپروری و زندگی مشترک دست‌وپنجه نرم می‌کنند.</desc>
+    <sub-title lang="fa">قسمت دهم</sub-title>
+    <episode-num system="onscreen">S03E12</episode-num>
+    <episode-num system="xmltv_ns">2.11.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Chuck Lorre, Steve Holland, Steven Molaro</director>
+      <actor>Montana Jordan</actor>
+      <actor>Emily Osment</actor>
+      <actor>Rachel Bay Jones</actor>
+      <actor>Will Sasso</actor>
+      <actor>Dougie Baldwin</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261225004500 +0000" stop="20261225013500 +0000" channel="docs">
