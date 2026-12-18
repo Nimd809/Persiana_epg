@@ -105,114 +105,6 @@
     <display-name lang="en">Voyage</display-name>
     <icon src="https://www.persianagroup.tv/assets/logos/voyage.png"/>
   </channel>
-  <programme start="20261217203000 +0000" stop="20261217211600 +0000" channel="China">
-    <title lang="fa">نظارت طولانی</title>
-    <title lang="en">The Long Watch</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/lYDwHYOR8PROQfSJGZ8LqvwUVcW.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] در پرونده‌ای از دوران هزارساله که بر روابط دو سوی تنگه اثر می‌گذارد، نبردی پنهان میان نیروهای خارجی و مأموران چینی جریان دارد. اواخر دهه ۹۰، چون‌شیاو تازه‌کار و مأمور برجسته ما چی با هم توطئه‌ها را خنثی می‌کنند، اما گذر زمان سرنوشت همه را دگرگون می‌کند.</desc>
-    <sub-title lang="fa">قسمت ۱۸</sub-title>
-    <episode-num system="onscreen">S01E18</episode-num>
-    <episode-num system="xmltv_ns">0.17.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Priest</director>
-      <actor>Wang Kai</actor>
-      <actor>Peng Yuchang</actor>
-      <actor>Ou Hao</actor>
-      <actor>Zhou Yiran</actor>
-      <actor>Zu Feng</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>6.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261217213000 +0000" stop="20261217214300 +0000" channel="China">
-    <title lang="fa">تجدید دیدار در گذر زمان</title>
-    <title lang="en">Reunion Across Time</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/paT5tPcLd1ukkgIi1HH3n4aoiyQ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] پس از کشتار ۳۰۰ هزار نفر در حمله بای‌چی به یینگ، چو لی برای بازگرداندن زمان می‌جنگد اما کشته می‌شود. او و سونگ زی‌یوان ۴۹ روز به گذشته برمی‌گردند و برای جلوگیری از فاجعه و کشف پیوندشان در زندگی پیشین، ناچارند با هم متحد شوند.</desc>
-    <sub-title lang="fa">قسمت ۲۰</sub-title>
-    <episode-num system="onscreen">S01E20</episode-num>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Mikael Salomon</director>
-      <actor>Xu Xiaonuo</actor>
-      <actor>Yu Xuanchen</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">ماجراجویی</category>
-    <star-rating system="IMDB">
-      <value>10.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261217223000 +0000" stop="20261217231100 +0000" channel="China">
-    <title lang="fa">سرعت و عشق</title>
-    <title lang="en">Speed and Love</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] پس از طلاق والدینش، جیانگ مو دوباره با برادرخوانده‌اش جین چائو روبه‌رو می‌شود؛ جوانی سرد و زخم‌خورده که در تایلند زندگی خطرناکی دارد. با وجود فاصله و رنج‌ها، عشق و پایداری او آن‌ها را به سوی ترمیم، رستگاری و بازسازی پیوندشان می‌برد.</desc>
-    <sub-title lang="fa">قسمت ۴</sub-title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <actor>Yu Shuxin</actor>
-      <actor>He Yu</actor>
-    </credits>
-    <date>2025</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <star-rating system="IMDB">
-      <value>8.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261217233000 +0000" stop="20261218000800 +0000" channel="China">
-    <title lang="fa">ملاقات با شما</title>
-    <title lang="en">Meeting You</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/chIMbVzcXIBDdS47LB3UdGcBJFe.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] عشق غیرمنتظره‌ای میان نابغه‌ای گوشه‌گیر و دختری پرشور و اجتماعی شکل می‌گیرد و مرزهای ارتباط و رفاقت را به چالش می‌کشد.</desc>
-    <sub-title lang="fa">قسمت ۱۶</sub-title>
-    <episode-num system="onscreen">S01E16</episode-num>
-    <episode-num system="xmltv_ns">0.15.</episode-num>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Zheng Yi</director>
-      <actor>Guo Junchen</actor>
-      <actor>Wan Peng</actor>
-      <actor>Jin Shikang</actor>
-      <actor>Li Ao</actor>
-      <actor>Lu Yongzhuo</actor>
-    </credits>
-    <date>2020</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.7/10</value>
-    </star-rating>
-  </programme>
   <programme start="20261217013000 +0000" stop="20261217030000 +0000" channel="Podcast">
     <title lang="fa">مشهورترین جنگ دوران باستان</title>
     <title lang="en">صد و دوازده سال جنگ هخامنشیان و یونانیان</title>
@@ -3641,114 +3533,6 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219203000 +0000" stop="20261219211600 +0000" channel="China">
-    <title lang="fa">نظارت طولانی</title>
-    <title lang="en">The Long Watch</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/lYDwHYOR8PROQfSJGZ8LqvwUVcW.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] در پرونده‌ای از دوران هزارساله که بر روابط دو سوی تنگه اثر می‌گذارد، نبردی پنهان میان نیروهای خارجی و مأموران چینی جریان دارد. اواخر دهه ۹۰، چون‌شیاو تازه‌کار و مأمور برجسته ما چی با هم توطئه‌ها را خنثی می‌کنند، اما گذر زمان سرنوشت همه را دگرگون می‌کند.</desc>
-    <sub-title lang="fa">قسمت ۲۰</sub-title>
-    <episode-num system="onscreen">S01E20</episode-num>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Priest</director>
-      <actor>Wang Kai</actor>
-      <actor>Peng Yuchang</actor>
-      <actor>Ou Hao</actor>
-      <actor>Zhou Yiran</actor>
-      <actor>Zu Feng</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>6.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219213000 +0000" stop="20261219214300 +0000" channel="China">
-    <title lang="fa">تجدید دیدار در گذر زمان</title>
-    <title lang="en">Reunion Across Time</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/paT5tPcLd1ukkgIi1HH3n4aoiyQ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] پس از کشتار ۳۰۰ هزار نفر در حمله بای‌چی به یینگ، چو لی برای بازگرداندن زمان می‌جنگد اما کشته می‌شود. او و سونگ زی‌یوان ۴۹ روز به گذشته برمی‌گردند و برای جلوگیری از فاجعه و کشف پیوندشان در زندگی پیشین، ناچارند با هم متحد شوند.</desc>
-    <sub-title lang="fa">قسمت ۲۲</sub-title>
-    <episode-num system="onscreen">S01E22</episode-num>
-    <episode-num system="xmltv_ns">0.21.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Mikael Salomon</director>
-      <actor>Xu Xiaonuo</actor>
-      <actor>Yu Xuanchen</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">ماجراجویی</category>
-    <star-rating system="IMDB">
-      <value>10.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219223000 +0000" stop="20261219231400 +0000" channel="China">
-    <title lang="fa">سرعت و عشق</title>
-    <title lang="en">Speed and Love</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] پس از طلاق والدینش، جیانگ مو دوباره با برادرخوانده‌اش جین چائو روبه‌رو می‌شود؛ جوانی سرد و زخم‌خورده که در تایلند زندگی خطرناکی دارد. با وجود فاصله و رنج‌ها، عشق و پایداری او آن‌ها را به سوی ترمیم، رستگاری و بازسازی پیوندشان می‌برد.</desc>
-    <sub-title lang="fa">قسمت ششم</sub-title>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <actor>Yu Shuxin</actor>
-      <actor>He Yu</actor>
-    </credits>
-    <date>2025</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <star-rating system="IMDB">
-      <value>8.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219233000 +0000" stop="20261220001100 +0000" channel="China">
-    <title lang="fa">ملاقات با شما</title>
-    <title lang="en">Meeting You</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/chIMbVzcXIBDdS47LB3UdGcBJFe.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] عشق غیرمنتظره‌ای میان نابغه‌ای گوشه‌گیر و دختری پرشور و اجتماعی شکل می‌گیرد و مرزهای ارتباط و رفاقت را به چالش می‌کشد.</desc>
-    <sub-title lang="fa">قسمت ۱۸</sub-title>
-    <episode-num system="onscreen">S01E18</episode-num>
-    <episode-num system="xmltv_ns">0.17.</episode-num>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Zheng Yi</director>
-      <actor>Guo Junchen</actor>
-      <actor>Wan Peng</actor>
-      <actor>Jin Shikang</actor>
-      <actor>Li Ao</actor>
-      <actor>Lu Yongzhuo</actor>
-    </credits>
-    <date>2020</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.7/10</value>
-    </star-rating>
-  </programme>
   <programme start="20261219000000 +0000" stop="20261219010000 +0000" channel="Podcast">
     <title lang="fa">اسلاید</title>
     <title lang="en">اسلاید</title>
@@ -4405,9 +4189,9 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>4.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219003000 +0000" stop="20261219043000 +0000" channel="fight">
-    <title lang="fa">جوجیتسو قهرمانی جهان</title>
-    <title lang="en">جوجیتسو قهرمانی جهان</title>
+  <programme start="20261219163000 +0000" stop="20261219193000 +0000" channel="fight">
+    <title lang="fa">لیگ حرفه ای کشتی آمریکا</title>
+    <title lang="en">لیگ حرفه ای کشتی آمریکا</title>
     <desc lang="fa">[زبان اصلی]</desc>
     <rating>
       <value>1.0</value>
@@ -5453,114 +5237,6 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220211600 +0000" channel="China">
-    <title lang="fa">نظارت طولانی</title>
-    <title lang="en">The Long Watch</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/lYDwHYOR8PROQfSJGZ8LqvwUVcW.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] در پرونده‌ای از دوران هزارساله که بر روابط دو سوی تنگه اثر می‌گذارد، نبردی پنهان میان نیروهای خارجی و مأموران چینی جریان دارد. اواخر دهه ۹۰، چون‌شیاو تازه‌کار و مأمور برجسته ما چی با هم توطئه‌ها را خنثی می‌کنند، اما گذر زمان سرنوشت همه را دگرگون می‌کند.</desc>
-    <sub-title lang="fa">قسمت ۲۱</sub-title>
-    <episode-num system="onscreen">S01E21</episode-num>
-    <episode-num system="xmltv_ns">0.20.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Priest</director>
-      <actor>Wang Kai</actor>
-      <actor>Peng Yuchang</actor>
-      <actor>Ou Hao</actor>
-      <actor>Zhou Yiran</actor>
-      <actor>Zu Feng</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>6.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220214300 +0000" channel="China">
-    <title lang="fa">تجدید دیدار در گذر زمان</title>
-    <title lang="en">Reunion Across Time</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/paT5tPcLd1ukkgIi1HH3n4aoiyQ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] پس از کشتار ۳۰۰ هزار نفر در حمله بای‌چی به یینگ، چو لی برای بازگرداندن زمان می‌جنگد اما کشته می‌شود. او و سونگ زی‌یوان ۴۹ روز به گذشته برمی‌گردند و برای جلوگیری از فاجعه و کشف پیوندشان در زندگی پیشین، ناچارند با هم متحد شوند.</desc>
-    <sub-title lang="fa">قسمت ۲۳</sub-title>
-    <episode-num system="onscreen">S01E23</episode-num>
-    <episode-num system="xmltv_ns">0.22.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Mikael Salomon</director>
-      <actor>Xu Xiaonuo</actor>
-      <actor>Yu Xuanchen</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">ماجراجویی</category>
-    <star-rating system="IMDB">
-      <value>10.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220231800 +0000" channel="China">
-    <title lang="fa">سرعت و عشق</title>
-    <title lang="en">Speed and Love</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] پس از طلاق والدینش، جیانگ مو دوباره با برادرخوانده‌اش جین چائو روبه‌رو می‌شود؛ جوانی سرد و زخم‌خورده که در تایلند زندگی خطرناکی دارد. با وجود فاصله و رنج‌ها، عشق و پایداری او آن‌ها را به سوی ترمیم، رستگاری و بازسازی پیوندشان می‌برد.</desc>
-    <sub-title lang="fa">قسمت ۷</sub-title>
-    <episode-num system="onscreen">S01E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <actor>Yu Shuxin</actor>
-      <actor>He Yu</actor>
-    </credits>
-    <date>2025</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <star-rating system="IMDB">
-      <value>8.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220233000 +0000" stop="20261221001000 +0000" channel="China">
-    <title lang="fa">ملاقات با شما</title>
-    <title lang="en">Meeting You</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/chIMbVzcXIBDdS47LB3UdGcBJFe.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] عشق غیرمنتظره‌ای میان نابغه‌ای گوشه‌گیر و دختری پرشور و اجتماعی شکل می‌گیرد و مرزهای ارتباط و رفاقت را به چالش می‌کشد.</desc>
-    <sub-title lang="fa">قسمت ۱۹</sub-title>
-    <episode-num system="onscreen">S01E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Zheng Yi</director>
-      <actor>Guo Junchen</actor>
-      <actor>Wan Peng</actor>
-      <actor>Jin Shikang</actor>
-      <actor>Li Ao</actor>
-      <actor>Lu Yongzhuo</actor>
-    </credits>
-    <date>2020</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.7/10</value>
-    </star-rating>
-  </programme>
   <programme start="20261220004500 +0000" stop="20261220030000 +0000" channel="Podcast">
     <title lang="fa">آیا اینستاگرام می‌خواهد به یوتیوب بعدی تبدیل شود؟</title>
     <title lang="en">Instagram Wants to be YouTube Now?</title>
@@ -5660,32 +5336,16 @@ https://www.imdb.com/title/tt3816666/</desc>
     </credits>
     <category lang="fa">گفتگو محور</category>
   </programme>
-  <programme start="20261220123000 +0000" stop="20261220141500 +0000" channel="Podcast">
-    <title lang="fa">چرا فعالان پشت‌پرده دنیای هوش مصنوعی بی‌سروصدا سرمایه‌هایشان را جابه‌جا می‌کنند؟</title>
-    <title lang="en">Why AI Insiders Are Quietly Moving Their Money</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=N7Nb4sI-64Y</desc>
+  <programme start="20261220123000 +0000" stop="20261220150000 +0000" channel="Podcast">
+    <title lang="fa">ذهن ناخودآگاهتان را از نو برنامه‌ریزی کنید تا زندگی و رفتارتان را متحول کنید</title>
+    <title lang="en">Rewire Your Subconscious To TRANSFORM Your Life &amp; Behavior</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=tUD2DaYMyY0</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
-      <actor>Tom Bilyeu</actor>
+      <actor>Rich Roll</actor>
     </credits>
-  </programme>
-  <programme start="20261220141500 +0000" stop="20261220150000 +0000" channel="Podcast">
-    <title lang="fa">برنامه تولیدی تکنولوژی</title>
-    <title lang="en">برنامه تولیدی تکنولوژی</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57336.20260920-204403.png" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57336.20260920-204403.png" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] پرسش والدین، تجربه کودکان</desc>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <date>1405</date>
-    <country lang="fa">ایران</country>
-    <category lang="fa">خانوادگی</category>
-    <category lang="fa">روانشناسی</category>
   </programme>
   <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="Podcast">
     <title lang="fa">مصائب شیرین</title>
@@ -6355,120 +6015,15 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">اجتماعی</category>
     <category lang="fa">هنری</category>
   </programme>
-  <programme start="20261220001500 +0000" stop="20261220010000 +0000" channel="family">
-    <title lang="fa">الکس رایدر</title>
-    <title lang="en">Alex Rider</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72420.20261211-012754.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-70068.20261126-213455.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] زمانی که الکس رایدر جوان متوجه میشود که عمویش ایان در هنگام انجام ‌وظیفه به عنوان جاسوس بریتانیایی کشته شده‌ است و نه در تصادف رانندگی ، همه چیز برای او تغییر می‌کند</desc>
-    <episode-num system="onscreen">S02E08</episode-num>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director> Guy Burt</director>
-      <actor>Otto FarrantVicky McClureBrenock O'Connor</actor>
-    </credits>
-    <date>2020</date>
-    <country lang="fa">انگلستان</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">ماجراجویی</category>
-    <star-rating system="IMDB">
-      <value>7.5/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220013000 +0000" stop="20261220021300 +0000" channel="family">
-    <title lang="fa">سیلو</title>
-    <title lang="en">Silo</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-46331.20261211-012917.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-46331.20261210-153944.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] در آینده‌ای ویران و سمی، هزاران نفر در یک سیلوی بزرگ زیر زمین زندگی می‌کنند. پس از اینکه کلانتر سیلو قانونی اساسی را نقض می‌کند و ساکنان به طرز مرموزی می‌میرند، مهندس جولیت شروع به کشف رازهای شوکه‌کننده و حقیقت درباره سیلو می‌کند.</desc>
-    <sub-title lang="fa">از خون نزدیک‌تر</sub-title>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Brian K. Vaughan</director>
-      <actor>Mike Vogel</actor>
-      <actor>Rachelle Lefevre</actor>
-      <actor>Alexander Koch</actor>
-      <actor>Eddie Cahill</actor>
-      <actor>Colin Ford</actor>
-    </credits>
-    <date>2013</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">ماجراجویی</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <star-rating system="IMDB">
-      <value>7.1/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220024500 +0000" stop="20261220032600 +0000" channel="family">
-    <title lang="fa">سلطــان تولســا</title>
-    <title lang="en">Tulsa King</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/rOYLWCdAifpUtPlTf1WHxyaxeMt.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] دوایت &quot;ژنرال&quot; مانفردی، رئیس مافیا در نیویورک، پس از ۲۵ سال از زندان آزاد می‌شود و به دستور رئیسش به تلسا، اوکلاهما تبعید می‌شود. او متوجه می‌شود که خانواده‌اش به فکر منافع او نیستند و به تدریج یک گروه جدید تشکیل می‌دهد.</desc>
-    <sub-title lang="fa">هیچ‌چیز تمام نشده است</sub-title>
-    <episode-num system="onscreen">S03E08</episode-num>
-    <episode-num system="xmltv_ns">2.7.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Taylor Sheridan</director>
-      <actor>Sylvester Stallone</actor>
-      <actor>Martin Starr</actor>
-      <actor>Jay Will</actor>
-      <actor>Vincent Piazza</actor>
-      <actor>Annabella Sciorra</actor>
-    </credits>
-    <date>2025</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">جنایی</category>
-    <star-rating system="IMDB">
-      <value>8.3/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220040000 +0000" stop="20261220041500 +0000" channel="family">
-    <title lang="fa">حلقه‌های قدرت</title>
-    <title lang="en">The Rings of Power</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-55872.20260917-065243.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-55831.20260911-195320.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] داستان‌های ساخت حلقۀ قدرت، ظهور ارباب تاریکی سائورون، سقوط پادشاهی نومه‌نور و آخرین اتحاد بین الف‌ها و انسان ها را روایت می‌کند.</desc>
-    <episode-num system="onscreen">S03E02</episode-num>
-    <episode-num system="xmltv_ns">2.1.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director> Patrick McKay</director>
-      <actor>Morfydd ClarkIsmael Cruz CordovaRobert Aramayo</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">ماجراجویی</category>
-    <star-rating system="IMDB">
-      <value>6.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220054500 +0000" stop="20261220062500 +0000" channel="family">
+  <programme start="20261220214500 +0000" stop="20261220221800 +0000" channel="family">
     <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
     <title lang="en">Percy Jackson and the Olympians</title>
     <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <sub-title lang="fa">ما یک گورخر را به لاس‌وگاس می‌بریم</sub-title>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
     <rating>
       <value>PG</value>
     </rating>
@@ -6489,14 +6044,14 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220070000 +0000" stop="20261220075000 +0000" channel="family">
+  <programme start="20261220230000 +0000" stop="20261220235000 +0000" channel="family">
     <title lang="fa">جزیره گنج</title>
     <title lang="en">Treasure Island</title>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72985.20261218-070922.jpg" width="780" height="439"/>
     <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-72947.20261212-123200.jpg" width="500" height="750"/>
     <desc lang="fa">[دوبله] جیم هاوکینز نقشه گنج را کشف می کند، اما اقدامات مادرش بس، هر دوی آنها را در معرض خطر قرار می دهد. در کشتی هیسپانیولا، آنها تهدیدات جان سیلور دزد دریایی و مامور آرون گراهام را در حالی که اتحادها تغییر می کند و بقا در بقا متوقف می شود، بررسی می کنند.</desc>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
     <rating>
       <value>+14</value>
     </rating>
@@ -6512,111 +6067,13 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>4.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220081500 +0000" stop="20261220090000 +0000" channel="family">
-    <title lang="fa">الکس رایدر</title>
-    <title lang="en">Alex Rider</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72420.20261211-012754.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-70068.20261126-213455.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] زمانی که الکس رایدر جوان متوجه میشود که عمویش ایان در هنگام انجام ‌وظیفه به عنوان جاسوس بریتانیایی کشته شده‌ است و نه در تصادف رانندگی ، همه چیز برای او تغییر می‌کند</desc>
-    <episode-num system="onscreen">S02E08</episode-num>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
+  <programme start="20261220003000 +0000" stop="20261220033000 +0000" channel="fight">
+    <title lang="fa">لیگ حرفه ای کشتی آمریکا</title>
+    <title lang="en">لیگ حرفه ای کشتی آمریکا</title>
+    <desc lang="fa">[زبان اصلی]</desc>
     <rating>
-      <value>+14</value>
+      <value>1.0</value>
     </rating>
-    <credits>
-      <director> Guy Burt</director>
-      <actor>Otto FarrantVicky McClureBrenock O'Connor</actor>
-    </credits>
-    <date>2020</date>
-    <country lang="fa">انگلستان</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">ماجراجویی</category>
-    <star-rating system="IMDB">
-      <value>7.5/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220093000 +0000" stop="20261220101300 +0000" channel="family">
-    <title lang="fa">سیلو</title>
-    <title lang="en">Silo</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-46331.20261211-012917.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-46331.20261210-153944.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] در آینده‌ای ویران و سمی، هزاران نفر در یک سیلوی بزرگ زیر زمین زندگی می‌کنند. پس از اینکه کلانتر سیلو قانونی اساسی را نقض می‌کند و ساکنان به طرز مرموزی می‌میرند، مهندس جولیت شروع به کشف رازهای شوکه‌کننده و حقیقت درباره سیلو می‌کند.</desc>
-    <sub-title lang="fa">از خون نزدیک‌تر</sub-title>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Brian K. Vaughan</director>
-      <actor>Mike Vogel</actor>
-      <actor>Rachelle Lefevre</actor>
-      <actor>Alexander Koch</actor>
-      <actor>Eddie Cahill</actor>
-      <actor>Colin Ford</actor>
-    </credits>
-    <date>2013</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">ماجراجویی</category>
-    <category lang="fa">علمی-تخیلی</category>
-    <star-rating system="IMDB">
-      <value>7.1/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220104500 +0000" stop="20261220112600 +0000" channel="family">
-    <title lang="fa">سلطــان تولســا</title>
-    <title lang="en">Tulsa King</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/rOYLWCdAifpUtPlTf1WHxyaxeMt.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] دوایت &quot;ژنرال&quot; مانفردی، رئیس مافیا در نیویورک، پس از ۲۵ سال از زندان آزاد می‌شود و به دستور رئیسش به تلسا، اوکلاهما تبعید می‌شود. او متوجه می‌شود که خانواده‌اش به فکر منافع او نیستند و به تدریج یک گروه جدید تشکیل می‌دهد.</desc>
-    <sub-title lang="fa">هیچ‌چیز تمام نشده است</sub-title>
-    <episode-num system="onscreen">S03E08</episode-num>
-    <episode-num system="xmltv_ns">2.7.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Taylor Sheridan</director>
-      <actor>Sylvester Stallone</actor>
-      <actor>Martin Starr</actor>
-      <actor>Jay Will</actor>
-      <actor>Vincent Piazza</actor>
-      <actor>Annabella Sciorra</actor>
-    </credits>
-    <date>2025</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">جنایی</category>
-    <star-rating system="IMDB">
-      <value>8.3/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220120000 +0000" stop="20261220121500 +0000" channel="family">
-    <title lang="fa">حلقه‌های قدرت</title>
-    <title lang="en">The Rings of Power</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-55872.20260917-065243.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-55831.20260911-195320.jpg" width="500" height="750"/>
-    <desc lang="fa">[دوبله] داستان‌های ساخت حلقۀ قدرت، ظهور ارباب تاریکی سائورون، سقوط پادشاهی نومه‌نور و آخرین اتحاد بین الف‌ها و انسان ها را روایت می‌کند.</desc>
-    <episode-num system="onscreen">S03E02</episode-num>
-    <episode-num system="xmltv_ns">2.1.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director> Patrick McKay</director>
-      <actor>Morfydd ClarkIsmael Cruz CordovaRobert Aramayo</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">ماجراجویی</category>
-    <star-rating system="IMDB">
-      <value>6.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220130000 +0000" stop="20261220132500 +0000" channel="junior">
     <title lang="fa">کماندار نوجوان</title>
@@ -7868,190 +7325,16 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221003000 +0000" stop="20261221011500 +0000" channel="China">
-    <title lang="fa">عشق پنهان</title>
-    <title lang="en">The Hidden Love</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/gpgB8by5EIl6n4yiZ5Yd58tGIjx.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-319467.20261209-143502.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] سانگ ژی عاشق دوان جیا شو، پسری می شود که اغلب برای بازی در اتاق برادر بزرگترش به خانه او می آید. او هفت سال از او بزرگتر است. سانگ ژی در جوانی به دوان جیا ژو علاقه داشت، اما ارتباط آنها قطع شد...</desc>
-    <sub-title lang="fa">قسمت اول</sub-title>
-    <episode-num system="onscreen">S01E11</episode-num>
-    <episode-num system="xmltv_ns">0.10.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <director>مو شیانگ تونگ شیو</director>
-      <actor>Zhai Yiying</actor>
-      <actor>Shen Haonan</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261221043000 +0000" stop="20261221051600 +0000" channel="China">
-    <title lang="fa">نظارت طولانی</title>
-    <title lang="en">The Long Watch</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/lYDwHYOR8PROQfSJGZ8LqvwUVcW.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] در پرونده‌ای از دوران هزارساله که بر روابط دو سوی تنگه اثر می‌گذارد، نبردی پنهان میان نیروهای خارجی و مأموران چینی جریان دارد. اواخر دهه ۹۰، چون‌شیاو تازه‌کار و مأمور برجسته ما چی با هم توطئه‌ها را خنثی می‌کنند، اما گذر زمان سرنوشت همه را دگرگون می‌کند.</desc>
-    <sub-title lang="fa">قسمت ۲۱</sub-title>
-    <episode-num system="onscreen">S01E21</episode-num>
-    <episode-num system="xmltv_ns">0.20.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Priest</director>
-      <actor>Wang Kai</actor>
-      <actor>Peng Yuchang</actor>
-      <actor>Ou Hao</actor>
-      <actor>Zhou Yiran</actor>
-      <actor>Zu Feng</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>6.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261221053000 +0000" stop="20261221054300 +0000" channel="China">
-    <title lang="fa">تجدید دیدار در گذر زمان</title>
-    <title lang="en">Reunion Across Time</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/paT5tPcLd1ukkgIi1HH3n4aoiyQ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] پس از کشتار ۳۰۰ هزار نفر در حمله بای‌چی به یینگ، چو لی برای بازگرداندن زمان می‌جنگد اما کشته می‌شود. او و سونگ زی‌یوان ۴۹ روز به گذشته برمی‌گردند و برای جلوگیری از فاجعه و کشف پیوندشان در زندگی پیشین، ناچارند با هم متحد شوند.</desc>
-    <sub-title lang="fa">قسمت ۲۳</sub-title>
-    <episode-num system="onscreen">S01E23</episode-num>
-    <episode-num system="xmltv_ns">0.22.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Mikael Salomon</director>
-      <actor>Xu Xiaonuo</actor>
-      <actor>Yu Xuanchen</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">ماجراجویی</category>
-    <star-rating system="IMDB">
-      <value>10.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261221063000 +0000" stop="20261221071800 +0000" channel="China">
-    <title lang="fa">سرعت و عشق</title>
-    <title lang="en">Speed and Love</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] پس از طلاق والدینش، جیانگ مو دوباره با برادرخوانده‌اش جین چائو روبه‌رو می‌شود؛ جوانی سرد و زخم‌خورده که در تایلند زندگی خطرناکی دارد. با وجود فاصله و رنج‌ها، عشق و پایداری او آن‌ها را به سوی ترمیم، رستگاری و بازسازی پیوندشان می‌برد.</desc>
-    <sub-title lang="fa">قسمت ۷</sub-title>
-    <episode-num system="onscreen">S01E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <actor>Yu Shuxin</actor>
-      <actor>He Yu</actor>
-    </credits>
-    <date>2025</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <star-rating system="IMDB">
-      <value>8.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261221073000 +0000" stop="20261221081000 +0000" channel="China">
-    <title lang="fa">ملاقات با شما</title>
-    <title lang="en">Meeting You</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/chIMbVzcXIBDdS47LB3UdGcBJFe.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] عشق غیرمنتظره‌ای میان نابغه‌ای گوشه‌گیر و دختری پرشور و اجتماعی شکل می‌گیرد و مرزهای ارتباط و رفاقت را به چالش می‌کشد.</desc>
-    <sub-title lang="fa">قسمت ۱۹</sub-title>
-    <episode-num system="onscreen">S01E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-    <rating>
-      <value>+13</value>
-    </rating>
-    <credits>
-      <director>Zheng Yi</director>
-      <actor>Guo Junchen</actor>
-      <actor>Wan Peng</actor>
-      <actor>Jin Shikang</actor>
-      <actor>Li Ao</actor>
-      <actor>Lu Yongzhuo</actor>
-    </credits>
-    <date>2020</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.7/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261221083000 +0000" stop="20261221091500 +0000" channel="China">
-    <title lang="fa">عشق پنهان</title>
-    <title lang="en">The Hidden Love</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/gpgB8by5EIl6n4yiZ5Yd58tGIjx.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-319467.20261209-143502.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] سانگ ژی عاشق دوان جیا شو، پسری می شود که اغلب برای بازی در اتاق برادر بزرگترش به خانه او می آید. او هفت سال از او بزرگتر است. سانگ ژی در جوانی به دوان جیا ژو علاقه داشت، اما ارتباط آنها قطع شد...</desc>
-    <sub-title lang="fa">قسمت اول</sub-title>
-    <episode-num system="onscreen">S01E11</episode-num>
-    <episode-num system="xmltv_ns">0.10.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <director>مو شیانگ تونگ شیو</director>
-      <actor>Zhai Yiying</actor>
-      <actor>Shen Haonan</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261221003000 +0000" stop="20261221021500 +0000" channel="Podcast">
-    <title lang="fa">چرا فعالان پشت‌پرده دنیای هوش مصنوعی بی‌سروصدا سرمایه‌هایشان را جابه‌جا می‌کنند؟</title>
-    <title lang="en">Why AI Insiders Are Quietly Moving Their Money</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=N7Nb4sI-64Y</desc>
+  <programme start="20261221003000 +0000" stop="20261221030000 +0000" channel="Podcast">
+    <title lang="fa">ذهن ناخودآگاهتان را از نو برنامه‌ریزی کنید تا زندگی و رفتارتان را متحول کنید</title>
+    <title lang="en">Rewire Your Subconscious To TRANSFORM Your Life &amp; Behavior</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=tUD2DaYMyY0</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
-      <actor>Tom Bilyeu</actor>
+      <actor>Rich Roll</actor>
     </credits>
-  </programme>
-  <programme start="20261221021500 +0000" stop="20261221030000 +0000" channel="Podcast">
-    <title lang="fa">برنامه تولیدی تکنولوژی</title>
-    <title lang="en">برنامه تولیدی تکنولوژی</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57336.20260920-204403.png" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57336.20260920-204403.png" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] پرسش والدین، تجربه کودکان</desc>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <date>1405</date>
-    <country lang="fa">ایران</country>
-    <category lang="fa">خانوادگی</category>
-    <category lang="fa">روانشناسی</category>
   </programme>
   <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="Podcast">
     <title lang="fa">مصائب شیرین</title>
@@ -8460,6 +7743,58 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">مستند</category>
     <star-rating system="IMDB">
       <value>4.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221214500 +0000" stop="20261221222700 +0000" channel="family">
+    <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
+    <title lang="en">Percy Jackson and the Olympians</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
+    <sub-title lang="fa">حقیقت را می‌فهمیم، البته نه کاملاً</sub-title>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Rick Riordan, Jonathan E. Steinberg</director>
+      <actor>Walker Scobell</actor>
+      <actor>Leah Sava Jeffries</actor>
+      <actor>Aryan Simhadri</actor>
+      <actor>Charlie Bushnell</actor>
+      <actor>Tamara Smart</actor>
+    </credits>
+    <date>2023</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>7.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221230000 +0000" stop="20261221235000 +0000" channel="family">
+    <title lang="fa">جزیره گنج</title>
+    <title lang="en">Treasure Island</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72985.20261218-070922.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-72947.20261212-123200.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] جیم هاوکینز نقشه گنج را کشف می کند، اما اقدامات مادرش بس، هر دوی آنها را در معرض خطر قرار می دهد. در کشتی هیسپانیولا، آنها تهدیدات جان سیلور دزد دریایی و مامور آرون گراهام را در حالی که اتحادها تغییر می کند و بقا در بقا متوقف می شود، بررسی می کنند.</desc>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <actor>Tom SweetDavid OyelowoJack Huston</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>4.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261221130000 +0000" stop="20261221132500 +0000" channel="junior">
@@ -9781,6 +9116,58 @@ https://www.imdb.com/title/tt3816666/</desc>
     </rating>
     <category lang="fa">اجتماعی</category>
   </programme>
+  <programme start="20261222214500 +0000" stop="20261222222700 +0000" channel="family">
+    <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
+    <title lang="en">Percy Jackson and the Olympians</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
+    <sub-title lang="fa">پیشگویی به حقیقت می‌پیوندد</sub-title>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Rick Riordan, Jonathan E. Steinberg</director>
+      <actor>Walker Scobell</actor>
+      <actor>Leah Sava Jeffries</actor>
+      <actor>Aryan Simhadri</actor>
+      <actor>Charlie Bushnell</actor>
+      <actor>Tamara Smart</actor>
+    </credits>
+    <date>2023</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>7.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261222235000 +0000" channel="family">
+    <title lang="fa">جزیره گنج</title>
+    <title lang="en">Treasure Island</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72985.20261218-070922.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-72947.20261212-123200.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] جیم هاوکینز نقشه گنج را کشف می کند، اما اقدامات مادرش بس، هر دوی آنها را در معرض خطر قرار می دهد. در کشتی هیسپانیولا، آنها تهدیدات جان سیلور دزد دریایی و مامور آرون گراهام را در حالی که اتحادها تغییر می کند و بقا در بقا متوقف می شود، بررسی می کنند.</desc>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <actor>Tom SweetDavid OyelowoJack Huston</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>4.8/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261222130000 +0000" stop="20261222132500 +0000" channel="junior">
     <title lang="fa">کماندار نوجوان</title>
     <title lang="en">Robin Hood's Big Adventure</title>
@@ -11056,6 +10443,62 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">اجتماعی</category>
     <category lang="fa">هنری</category>
   </programme>
+  <programme start="20261223214500 +0000" stop="20261223222900 +0000" channel="family">
+    <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
+    <title lang="en">Percy Jackson and the Olympians</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
+    <sub-title lang="fa">دوج‌بال با آدم‌خوارها</sub-title>
+    <episode-num system="onscreen">S02E01</episode-num>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Rick Riordan, Jonathan E. Steinberg</director>
+      <actor>Walker Scobell</actor>
+      <actor>Leah Sava Jeffries</actor>
+      <actor>Aryan Simhadri</actor>
+      <actor>Charlie Bushnell</actor>
+      <actor>Tamara Smart</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>7.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="family">
+    <title lang="fa">سرزمین‌های خشک</title>
+    <title lang="en">Scrublands</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72985.20261218-070922.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/iFRUtxh7OHLqoER6oflO6DWNaQJ.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در یک شهر کوچک، یک کشیش به سمت مومنانش آتش می‌گشاید و پنج نفر را می‌کشد. یک سال بعد، یک خبرنگار برای تحقیق درباره این فاجعه به آنجا می‌آید و با کاوش در عمق ماجرا، خود را در مسابقه‌ای برای کشف حقیقت و نجات جانش می‌یابد.</desc>
+    <sub-title lang="fa">قسمت چهارم</sub-title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Felicity Packard, Timothy Lee</director>
+      <actor>Luke Arnold</actor>
+      <actor>Bella Heathcote</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">استرالیا</country>
+    <country lang="fa">بریتانیا</country>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>7.3/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261223130000 +0000" stop="20261223132500 +0000" channel="junior">
     <title lang="fa">کماندار نوجوان</title>
     <title lang="en">Robin Hood's Big Adventure</title>
@@ -11986,7 +11429,7 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223024500 +0000" stop="20261223034100 +0000" channel="reality">
+  <programme start="20261223025000 +0000" stop="20261223034600 +0000" channel="reality">
     <title lang="fa">عشق کور است: هلند</title>
     <title lang="en">Love Is Blind: Netherlands</title>
     <icon src="https://image.tmdb.org/t/p/w1280/dpqXlE4UN9KGG7vYvAISYQpD27B.jpg" width="780" height="439"/>
@@ -12005,7 +11448,6 @@ https://www.imdb.com/title/tt3816666/</desc>
     </credits>
     <date>2026</date>
     <country lang="fa">هلند</country>
-    <category lang="fa">کمدی</category>
     <category lang="fa">رئالیتی شو</category>
     <star-rating system="IMDB">
       <value>7.5/10</value>
@@ -12134,7 +11576,7 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223104500 +0000" stop="20261223114100 +0000" channel="reality">
+  <programme start="20261223105000 +0000" stop="20261223114600 +0000" channel="reality">
     <title lang="fa">عشق کور است: هلند</title>
     <title lang="en">Love Is Blind: Netherlands</title>
     <icon src="https://image.tmdb.org/t/p/w1280/dpqXlE4UN9KGG7vYvAISYQpD27B.jpg" width="780" height="439"/>
@@ -12153,7 +11595,6 @@ https://www.imdb.com/title/tt3816666/</desc>
     </credits>
     <date>2026</date>
     <country lang="fa">هلند</country>
-    <category lang="fa">کمدی</category>
     <category lang="fa">رئالیتی شو</category>
     <star-rating system="IMDB">
       <value>7.5/10</value>
@@ -12534,6 +11975,62 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>4.0/10</value>
     </star-rating>
   </programme>
+  <programme start="20261224214500 +0000" stop="20261224223100 +0000" channel="family">
+    <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
+    <title lang="en">Percy Jackson and the Olympians</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
+    <sub-title lang="fa">حملهٔ کبوترهای شیطانی</sub-title>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Rick Riordan, Jonathan E. Steinberg</director>
+      <actor>Walker Scobell</actor>
+      <actor>Leah Sava Jeffries</actor>
+      <actor>Aryan Simhadri</actor>
+      <actor>Charlie Bushnell</actor>
+      <actor>Tamara Smart</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>7.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261224230000 +0000" stop="20261224235000 +0000" channel="family">
+    <title lang="fa">سرزمین‌های خشک</title>
+    <title lang="en">Scrublands</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72985.20261218-070922.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/iFRUtxh7OHLqoER6oflO6DWNaQJ.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در یک شهر کوچک، یک کشیش به سمت مومنانش آتش می‌گشاید و پنج نفر را می‌کشد. یک سال بعد، یک خبرنگار برای تحقیق درباره این فاجعه به آنجا می‌آید و با کاوش در عمق ماجرا، خود را در مسابقه‌ای برای کشف حقیقت و نجات جانش می‌یابد.</desc>
+    <sub-title lang="fa">قسمت دوم</sub-title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Felicity Packard, Timothy Lee</director>
+      <actor>Luke Arnold</actor>
+      <actor>Bella Heathcote</actor>
+    </credits>
+    <date>2023</date>
+    <country lang="fa">استرالیا</country>
+    <country lang="fa">بریتانیا</country>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>6.9/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261224130000 +0000" stop="20261224132500 +0000" channel="junior">
     <title lang="fa">کماندار نوجوان</title>
     <title lang="en">Robin Hood's Big Adventure</title>
@@ -12898,70 +12395,44 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224010000 +0000" stop="20261224013300 +0000" channel="korea">
-    <title lang="fa">مروارید سرخ</title>
-    <title lang="en">Pearl in Red</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/oQzp6JxTqjESsEkWsnmGYgvP5Ur.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/oX8k9Pzl8HSnoKuiwPawPIoNfyE.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] زنی که مرگش را باور کرده بودند با فرزندش بازمی‌گردد، و زنی دیگر برای انتقام جای خواهر دوقلویش را می‌گیرد. سال‌ها بعد، زنی شبیه دختر مقتول با کنار گذاشتن هویت خود برای انتقام پدرش قدم برمی‌دارد. وقتی هر دو هویت‌شان را فدای انتقام می‌کنند، سرنوشت‌شان چه خواهد شد؟</desc>
-    <sub-title lang="fa">حقیقتِ مدفون</sub-title>
-    <episode-num system="onscreen">S01E78</episode-num>
-    <episode-num system="xmltv_ns">0.77.</episode-num>
+  <programme start="20261224203000 +0000" stop="20261224213000 +0000" channel="korea">
+    <title lang="fa">محافظ من</title>
+    <title lang="en">Oh! My Guard</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/jFpUscK4vAj2F6pZH1ZT20cO6sw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/dg4IIruyBEtSgjW5fdXi46xrSzC.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] یک بازیگر اغراق‌کار و احساساتی ناگهان با زنی مرموز روبه‌رو می‌شود که خود را قهرمان یک سریال تلویزیونی می‌داند؛ از این دیدار، عشقی غیرمنتظره و پرآشوب شکل می‌گیرد.</desc>
+    <sub-title lang="fa">هاه‌را از خانه بیرون می‌زند</sub-title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
     <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Kim Seo-jung</director>
-      <actor>Park Jin-hee</actor>
-      <actor>Nam Sang-ji</actor>
-      <actor>Choi Jae-sung</actor>
-      <actor>Kim Hee-jung</actor>
-      <actor>Kim Kyung-bo</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">کره جنوبی</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">جنایی</category>
-  </programme>
-  <programme start="20261224043000 +0000" stop="20261224054000 +0000" channel="korea">
-    <title lang="fa">میز نهایی</title>
-    <title lang="en">Final Table</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] در «The Table: K-Chef 2026»، برترین سرآشپزهای کره برای کسب عنوان بهترین آشپز کشور روبه‌روی هم قرار می‌گیرند. کریس کی مرموز، سونگ‌ئیِ در آستانه نجات رستورانش، وو-جینِ کمال‌گرا و دیگر آشپزهای پرماجرا در نبردی داغ و احساسی می‌جنگند؛ رقابتی که به همدلی و آرامش با غذا ختم می‌شود.</desc>
-    <sub-title lang="fa">قسمت ۱۲</sub-title>
-    <episode-num system="onscreen">S01E12</episode-num>
-    <episode-num system="xmltv_ns">0.11.</episode-num>
-    <rating>
-      <value>+14</value>
+      <value>+15</value>
     </rating>
     <credits>
       <director>Millmill, Seonok</director>
-      <actor>Ahn Hyo-seop</actor>
-      <actor>Hong Hwa-yeon</actor>
-      <actor>Chang Ryul</actor>
-      <actor>Eugene Jung</actor>
-      <actor>Jang Young-nam</actor>
+      <actor>Jung Yong-hwa</actor>
+      <actor>Hong Seung-hee</actor>
+      <actor>Lee Yi-kyung</actor>
+      <actor>Park You-na</actor>
+      <actor>Han Chae-a</actor>
     </credits>
     <date>2026</date>
     <country lang="fa">کره جنوبی</country>
     <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
+    <category lang="fa">علمی-تخیلی</category>
     <category lang="fa">فانتزی</category>
     <star-rating system="IMDB">
       <value>8.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224060000 +0000" stop="20261224072200 +0000" channel="korea">
+  <programme start="20261224220000 +0000" stop="20261224231800 +0000" channel="korea">
     <title lang="fa">۱۰۰ روز فریب</title>
     <title lang="en">100 Days of Deception</title>
     <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
-    <sub-title lang="fa">قسمت ۱۴</sub-title>
-    <episode-num system="onscreen">S01E14</episode-num>
-    <episode-num system="xmltv_ns">0.13.</episode-num>
+    <sub-title lang="fa">قسمت ۱۵</sub-title>
+    <episode-num system="onscreen">S01E15</episode-num>
+    <episode-num system="xmltv_ns">0.14.</episode-num>
     <rating>
       <value>+14</value>
     </rating>
@@ -12982,15 +12453,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224073000 +0000" stop="20261224083500 +0000" channel="korea">
+  <programme start="20261224233000 +0000" stop="20261225003600 +0000" channel="korea">
     <title lang="fa">دروغ بی نقص </title>
     <title lang="en">The Perfect Lie</title>
     <icon src="https://image.tmdb.org/t/p/w1280/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/frvRrn3QclVP76RkBBKEmwcXEaV.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] پس از یک قرار دل‌انگیز، جونهو، جراح قلبی با لبخندی بی‌نقص، و جی‌سون، معلم-کتابدار آزاداندیش، شبی خاص را با هم می‌گذرانند. اما فردا در کلانتری با خاطره‌هایی کاملاً متفاوت روبه‌رو می‌شوند و نتیجه‌ای شوکه‌کننده از دروغ‌سنج زندگی‌شان را زیرورو می‌کند.</desc>
-    <sub-title lang="fa">آن شب</sub-title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <sub-title lang="fa">دو چهره</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
     <rating>
       <value>+14</value>
     </rating>
@@ -13010,32 +12481,6 @@ https://www.imdb.com/title/tt3816666/</desc>
     <star-rating system="IMDB">
       <value>7.7/10</value>
     </star-rating>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224093300 +0000" channel="korea">
-    <title lang="fa">مروارید سرخ</title>
-    <title lang="en">Pearl in Red</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/oQzp6JxTqjESsEkWsnmGYgvP5Ur.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/oX8k9Pzl8HSnoKuiwPawPIoNfyE.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] زنی که مرگش را باور کرده بودند با فرزندش بازمی‌گردد، و زنی دیگر برای انتقام جای خواهر دوقلویش را می‌گیرد. سال‌ها بعد، زنی شبیه دختر مقتول با کنار گذاشتن هویت خود برای انتقام پدرش قدم برمی‌دارد. وقتی هر دو هویت‌شان را فدای انتقام می‌کنند، سرنوشت‌شان چه خواهد شد؟</desc>
-    <sub-title lang="fa">حقیقتِ مدفون</sub-title>
-    <episode-num system="onscreen">S01E78</episode-num>
-    <episode-num system="xmltv_ns">0.77.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Kim Seo-jung</director>
-      <actor>Park Jin-hee</actor>
-      <actor>Nam Sang-ji</actor>
-      <actor>Choi Jae-sung</actor>
-      <actor>Kim Hee-jung</actor>
-      <actor>Kim Kyung-bo</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">کره جنوبی</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">جنایی</category>
   </programme>
   <programme start="20261224203000 +0000" stop="20261224211400 +0000" channel="medical">
     <title lang="fa">اورژانس: اولین تجربهٔ امدادگران</title>
@@ -14034,6 +13479,492 @@ https://www.imdb.com/title/tt3816666/</desc>
     </rating>
     <category lang="fa">اجتماعی</category>
   </programme>
+  <programme start="20261225001500 +0000" stop="20261225010000 +0000" channel="family">
+    <title lang="fa">الکس رایدر</title>
+    <title lang="en">Alex Rider</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72420.20261211-012754.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-70068.20261126-213455.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] زمانی که الکس رایدر جوان متوجه میشود که عمویش ایان در هنگام انجام ‌وظیفه به عنوان جاسوس بریتانیایی کشته شده‌ است و نه در تصادف رانندگی ، همه چیز برای او تغییر می‌کند</desc>
+    <episode-num system="onscreen">S03E05</episode-num>
+    <episode-num system="xmltv_ns">2.4.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director> Guy Burt</director>
+      <actor>Otto FarrantVicky McClureBrenock O'Connor</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">انگلستان</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>7.5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225013000 +0000" stop="20261225020900 +0000" channel="family">
+    <title lang="fa">سیلو</title>
+    <title lang="en">Silo</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-46331.20261211-012917.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-46331.20261210-153944.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در آینده‌ای ویران و سمی، هزاران نفر در یک سیلوی بزرگ زیر زمین زندگی می‌کنند. پس از اینکه کلانتر سیلو قانونی اساسی را نقض می‌کند و ساکنان به طرز مرموزی می‌میرند، مهندس جولیت شروع به کشف رازهای شوکه‌کننده و حقیقت درباره سیلو می‌کند.</desc>
+    <sub-title lang="fa">فورس ماژور</sub-title>
+    <episode-num system="onscreen">S02E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Brian K. Vaughan</director>
+      <actor>Mike Vogel</actor>
+      <actor>Rachelle Lefevre</actor>
+      <actor>Alexander Koch</actor>
+      <actor>Eddie Cahill</actor>
+      <actor>Colin Ford</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <star-rating system="IMDB">
+      <value>7.1/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225024500 +0000" stop="20261225032900 +0000" channel="family">
+    <title lang="fa">سلطــان تولســا</title>
+    <title lang="en">Tulsa King</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/rOYLWCdAifpUtPlTf1WHxyaxeMt.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] دوایت &quot;ژنرال&quot; مانفردی، رئیس مافیا در نیویورک، پس از ۲۵ سال از زندان آزاد می‌شود و به دستور رئیسش به تلسا، اوکلاهما تبعید می‌شود. او متوجه می‌شود که خانواده‌اش به فکر منافع او نیستند و به تدریج یک گروه جدید تشکیل می‌دهد.</desc>
+    <sub-title lang="fa">توقیف و منع</sub-title>
+    <episode-num system="onscreen">S04E03</episode-num>
+    <episode-num system="xmltv_ns">3.2.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Taylor Sheridan</director>
+      <actor>Sylvester Stallone</actor>
+      <actor>Martin Starr</actor>
+      <actor>Jay Will</actor>
+      <actor>Vincent Piazza</actor>
+      <actor>Annabella Sciorra</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>8.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225041500 +0000" channel="family">
+    <title lang="fa">حلقه‌های قدرت</title>
+    <title lang="en">The Rings of Power</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-55872.20260917-065243.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-55831.20260911-195320.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] داستان‌های ساخت حلقۀ قدرت، ظهور ارباب تاریکی سائورون، سقوط پادشاهی نومه‌نور و آخرین اتحاد بین الف‌ها و انسان ها را روایت می‌کند.</desc>
+    <episode-num system="onscreen">S03E07</episode-num>
+    <episode-num system="xmltv_ns">2.6.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director> Patrick McKay</director>
+      <actor>Morfydd ClarkIsmael Cruz CordovaRobert Aramayo</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>6.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225054500 +0000" stop="20261225063100 +0000" channel="family">
+    <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
+    <title lang="en">Percy Jackson and the Olympians</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
+    <sub-title lang="fa">حملهٔ کبوترهای شیطانی</sub-title>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Rick Riordan, Jonathan E. Steinberg</director>
+      <actor>Walker Scobell</actor>
+      <actor>Leah Sava Jeffries</actor>
+      <actor>Aryan Simhadri</actor>
+      <actor>Charlie Bushnell</actor>
+      <actor>Tamara Smart</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>7.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225075000 +0000" channel="family">
+    <title lang="fa">سرزمین‌های خشک</title>
+    <title lang="en">Scrublands</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72985.20261218-070922.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/iFRUtxh7OHLqoER6oflO6DWNaQJ.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در یک شهر کوچک، یک کشیش به سمت مومنانش آتش می‌گشاید و پنج نفر را می‌کشد. یک سال بعد، یک خبرنگار برای تحقیق درباره این فاجعه به آنجا می‌آید و با کاوش در عمق ماجرا، خود را در مسابقه‌ای برای کشف حقیقت و نجات جانش می‌یابد.</desc>
+    <sub-title lang="fa">قسمت دوم</sub-title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Felicity Packard, Timothy Lee</director>
+      <actor>Luke Arnold</actor>
+      <actor>Bella Heathcote</actor>
+    </credits>
+    <date>2023</date>
+    <country lang="fa">استرالیا</country>
+    <country lang="fa">بریتانیا</country>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>6.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225081500 +0000" stop="20261225090000 +0000" channel="family">
+    <title lang="fa">الکس رایدر</title>
+    <title lang="en">Alex Rider</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72420.20261211-012754.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-70068.20261126-213455.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] زمانی که الکس رایدر جوان متوجه میشود که عمویش ایان در هنگام انجام ‌وظیفه به عنوان جاسوس بریتانیایی کشته شده‌ است و نه در تصادف رانندگی ، همه چیز برای او تغییر می‌کند</desc>
+    <episode-num system="onscreen">S03E05</episode-num>
+    <episode-num system="xmltv_ns">2.4.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director> Guy Burt</director>
+      <actor>Otto FarrantVicky McClureBrenock O'Connor</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">انگلستان</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>7.5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225093000 +0000" stop="20261225100900 +0000" channel="family">
+    <title lang="fa">سیلو</title>
+    <title lang="en">Silo</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-46331.20261211-012917.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-46331.20261210-153944.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در آینده‌ای ویران و سمی، هزاران نفر در یک سیلوی بزرگ زیر زمین زندگی می‌کنند. پس از اینکه کلانتر سیلو قانونی اساسی را نقض می‌کند و ساکنان به طرز مرموزی می‌میرند، مهندس جولیت شروع به کشف رازهای شوکه‌کننده و حقیقت درباره سیلو می‌کند.</desc>
+    <sub-title lang="fa">فورس ماژور</sub-title>
+    <episode-num system="onscreen">S02E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Brian K. Vaughan</director>
+      <actor>Mike Vogel</actor>
+      <actor>Rachelle Lefevre</actor>
+      <actor>Alexander Koch</actor>
+      <actor>Eddie Cahill</actor>
+      <actor>Colin Ford</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <star-rating system="IMDB">
+      <value>7.1/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225104500 +0000" stop="20261225112900 +0000" channel="family">
+    <title lang="fa">سلطــان تولســا</title>
+    <title lang="en">Tulsa King</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/rOYLWCdAifpUtPlTf1WHxyaxeMt.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] دوایت &quot;ژنرال&quot; مانفردی، رئیس مافیا در نیویورک، پس از ۲۵ سال از زندان آزاد می‌شود و به دستور رئیسش به تلسا، اوکلاهما تبعید می‌شود. او متوجه می‌شود که خانواده‌اش به فکر منافع او نیستند و به تدریج یک گروه جدید تشکیل می‌دهد.</desc>
+    <sub-title lang="fa">توقیف و منع</sub-title>
+    <episode-num system="onscreen">S04E03</episode-num>
+    <episode-num system="xmltv_ns">3.2.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Taylor Sheridan</director>
+      <actor>Sylvester Stallone</actor>
+      <actor>Martin Starr</actor>
+      <actor>Jay Will</actor>
+      <actor>Vincent Piazza</actor>
+      <actor>Annabella Sciorra</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>8.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261225121500 +0000" channel="family">
+    <title lang="fa">حلقه‌های قدرت</title>
+    <title lang="en">The Rings of Power</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-55872.20260917-065243.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-55831.20260911-195320.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] داستان‌های ساخت حلقۀ قدرت، ظهور ارباب تاریکی سائورون، سقوط پادشاهی نومه‌نور و آخرین اتحاد بین الف‌ها و انسان ها را روایت می‌کند.</desc>
+    <episode-num system="onscreen">S03E07</episode-num>
+    <episode-num system="xmltv_ns">2.6.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director> Patrick McKay</director>
+      <actor>Morfydd ClarkIsmael Cruz CordovaRobert Aramayo</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>6.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225134500 +0000" stop="20261225142400 +0000" channel="family">
+    <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
+    <title lang="en">Percy Jackson and the Olympians</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
+    <sub-title lang="fa">سوارِ آندرومدا، شاهزاده‌خانم</sub-title>
+    <episode-num system="onscreen">S02E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Rick Riordan, Jonathan E. Steinberg</director>
+      <actor>Walker Scobell</actor>
+      <actor>Leah Sava Jeffries</actor>
+      <actor>Aryan Simhadri</actor>
+      <actor>Charlie Bushnell</actor>
+      <actor>Tamara Smart</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>7.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225150000 +0000" stop="20261225154600 +0000" channel="family">
+    <title lang="fa">سرزمین‌های خشک</title>
+    <title lang="en">Scrublands</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72985.20261218-070922.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/iFRUtxh7OHLqoER6oflO6DWNaQJ.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در یک شهر کوچک، یک کشیش به سمت مومنانش آتش می‌گشاید و پنج نفر را می‌کشد. یک سال بعد، یک خبرنگار برای تحقیق درباره این فاجعه به آنجا می‌آید و با کاوش در عمق ماجرا، خود را در مسابقه‌ای برای کشف حقیقت و نجات جانش می‌یابد.</desc>
+    <sub-title lang="fa">قسمت ۳</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Felicity Packard, Timothy Lee</director>
+      <actor>Luke Arnold</actor>
+      <actor>Bella Heathcote</actor>
+    </credits>
+    <date>2023</date>
+    <country lang="fa">استرالیا</country>
+    <country lang="fa">بریتانیا</country>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>6.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225161500 +0000" stop="20261225170000 +0000" channel="family">
+    <title lang="fa">الکس رایدر</title>
+    <title lang="en">Alex Rider</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72420.20261211-012754.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-70068.20261126-213455.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] زمانی که الکس رایدر جوان متوجه میشود که عمویش ایان در هنگام انجام ‌وظیفه به عنوان جاسوس بریتانیایی کشته شده‌ است و نه در تصادف رانندگی ، همه چیز برای او تغییر می‌کند</desc>
+    <episode-num system="onscreen">S03E06</episode-num>
+    <episode-num system="xmltv_ns">2.5.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director> Guy Burt</director>
+      <actor>Otto FarrantVicky McClureBrenock O'Connor</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">انگلستان</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>7.5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225173000 +0000" stop="20261225180800 +0000" channel="family">
+    <title lang="fa">سیلو</title>
+    <title lang="en">Silo</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/cid-46331.20261211-012917.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-46331.20261210-153944.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در آینده‌ای ویران و سمی، هزاران نفر در یک سیلوی بزرگ زیر زمین زندگی می‌کنند. پس از اینکه کلانتر سیلو قانونی اساسی را نقض می‌کند و ساکنان به طرز مرموزی می‌میرند، مهندس جولیت شروع به کشف رازهای شوکه‌کننده و حقیقت درباره سیلو می‌کند.</desc>
+    <sub-title lang="fa">مکاشفه</sub-title>
+    <episode-num system="onscreen">S02E04</episode-num>
+    <episode-num system="xmltv_ns">1.3.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Brian K. Vaughan</director>
+      <actor>Mike Vogel</actor>
+      <actor>Rachelle Lefevre</actor>
+      <actor>Alexander Koch</actor>
+      <actor>Eddie Cahill</actor>
+      <actor>Colin Ford</actor>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <star-rating system="IMDB">
+      <value>7.1/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225184500 +0000" stop="20261225192900 +0000" channel="family">
+    <title lang="fa">سلطــان تولســا</title>
+    <title lang="en">Tulsa King</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/rOYLWCdAifpUtPlTf1WHxyaxeMt.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] دوایت &quot;ژنرال&quot; مانفردی، رئیس مافیا در نیویورک، پس از ۲۵ سال از زندان آزاد می‌شود و به دستور رئیسش به تلسا، اوکلاهما تبعید می‌شود. او متوجه می‌شود که خانواده‌اش به فکر منافع او نیستند و به تدریج یک گروه جدید تشکیل می‌دهد.</desc>
+    <sub-title lang="fa">نقطهٔ شروع</sub-title>
+    <episode-num system="onscreen">S04E04</episode-num>
+    <episode-num system="xmltv_ns">3.3.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Taylor Sheridan</director>
+      <actor>Sylvester Stallone</actor>
+      <actor>Martin Starr</actor>
+      <actor>Jay Will</actor>
+      <actor>Vincent Piazza</actor>
+      <actor>Annabella Sciorra</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>8.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225200000 +0000" stop="20261225201500 +0000" channel="family">
+    <title lang="fa">حلقه‌های قدرت</title>
+    <title lang="en">The Rings of Power</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-55872.20260917-065243.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/seid-55831.20260911-195320.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] داستان‌های ساخت حلقۀ قدرت، ظهور ارباب تاریکی سائورون، سقوط پادشاهی نومه‌نور و آخرین اتحاد بین الف‌ها و انسان ها را روایت می‌کند.</desc>
+    <episode-num system="onscreen">S03E08</episode-num>
+    <episode-num system="xmltv_ns">2.7.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director> Patrick McKay</director>
+      <actor>Morfydd ClarkIsmael Cruz CordovaRobert Aramayo</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>6.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225214500 +0000" stop="20261225222400 +0000" channel="family">
+    <title lang="fa">پرسی جکسون و المپ‌نشینان</title>
+    <title lang="en">Percy Jackson and the Olympians</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/ia2RRScDR0X7Elw6S49u3peLJTx.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] پرسی جکسون در یک مأموریت خطرناک است. او باید از دست هیولاها فرار کند و خدایان را فریب دهد تا میخ استاد زئوس را به او برگرداند و از جنگی بزرگ جلوگیری کند. با کمک دوستانش، آنابث و گروور، پرسی در این سفر به پاسخ‌هایی درباره‌ی جایگاهش در دنیا و سرنوشتش نزدیک‌تر می‌شود.</desc>
+    <sub-title lang="fa">سوارِ آندرومدا، شاهزاده‌خانم</sub-title>
+    <episode-num system="onscreen">S02E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <director>Rick Riordan, Jonathan E. Steinberg</director>
+      <actor>Walker Scobell</actor>
+      <actor>Leah Sava Jeffries</actor>
+      <actor>Aryan Simhadri</actor>
+      <actor>Charlie Bushnell</actor>
+      <actor>Tamara Smart</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>7.3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261225234600 +0000" channel="family">
+    <title lang="fa">سرزمین‌های خشک</title>
+    <title lang="en">Scrublands</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-72985.20261218-070922.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/iFRUtxh7OHLqoER6oflO6DWNaQJ.jpg" width="500" height="750"/>
+    <desc lang="fa">[دوبله] در یک شهر کوچک، یک کشیش به سمت مومنانش آتش می‌گشاید و پنج نفر را می‌کشد. یک سال بعد، یک خبرنگار برای تحقیق درباره این فاجعه به آنجا می‌آید و با کاوش در عمق ماجرا، خود را در مسابقه‌ای برای کشف حقیقت و نجات جانش می‌یابد.</desc>
+    <sub-title lang="fa">قسمت ۳</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Felicity Packard, Timothy Lee</director>
+      <actor>Luke Arnold</actor>
+      <actor>Bella Heathcote</actor>
+    </credits>
+    <date>2023</date>
+    <country lang="fa">استرالیا</country>
+    <country lang="fa">بریتانیا</country>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <star-rating system="IMDB">
+      <value>6.9/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261225010000 +0000" stop="20261225012500 +0000" channel="junior">
     <title lang="fa">کماندار نوجوان</title>
     <title lang="en">Robin Hood's Big Adventure</title>
@@ -14877,6 +14808,305 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">فانتزی</category>
     <star-rating system="IMDB">
       <value>7.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225010000 +0000" stop="20261225044500 +0000" channel="korea">
+    <title lang="fa">تی‌اکس‌تی موآ کان </title>
+    <title lang="en"> TXT Tubatu MOA Conference</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/fwiU2R0a5r8s6C73BVfTni4lqEy.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/fOCgk2WYU09UOtY2KuzTe84P4ey.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] کنسرتی ویژه و اختصاصی برای MOA به مناسبت هفتمین سالگرد آغاز به کار TOMORROW X TOGETHER؛ با اجرای زنده‌ای پرقدرت از گروه و سولوهای خاصی که استعداد منحصربه‌فرد هر عضو را به نمایش می‌گذارد.</desc>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <actor>Choi Soo-bin</actor>
+      <actor>Choi Yeon-jun</actor>
+      <actor>Choi Beom-gyu</actor>
+      <actor>Kang Tae-hyun</actor>
+      <actor>Huening Kai</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <country lang="fa">ژاپن</country>
+    <category lang="fa">مستند</category>
+    <category lang="fa">موزیکال</category>
+    <star-rating system="IMDB">
+      <value>5.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225043000 +0000" stop="20261225053000 +0000" channel="korea">
+    <title lang="fa">محافظ من</title>
+    <title lang="en">Oh! My Guard</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/jFpUscK4vAj2F6pZH1ZT20cO6sw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/dg4IIruyBEtSgjW5fdXi46xrSzC.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] یک بازیگر اغراق‌کار و احساساتی ناگهان با زنی مرموز روبه‌رو می‌شود که خود را قهرمان یک سریال تلویزیونی می‌داند؛ از این دیدار، عشقی غیرمنتظره و پرآشوب شکل می‌گیرد.</desc>
+    <sub-title lang="fa">هاه‌را از خانه بیرون می‌زند</sub-title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Millmill, Seonok</director>
+      <actor>Jung Yong-hwa</actor>
+      <actor>Hong Seung-hee</actor>
+      <actor>Lee Yi-kyung</actor>
+      <actor>Park You-na</actor>
+      <actor>Han Chae-a</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225060000 +0000" stop="20261225071800 +0000" channel="korea">
+    <title lang="fa">۱۰۰ روز فریب</title>
+    <title lang="en">100 Days of Deception</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
+    <sub-title lang="fa">قسمت ۱۵</sub-title>
+    <episode-num system="onscreen">S01E15</episode-num>
+    <episode-num system="xmltv_ns">0.14.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Ryu Bo-ri, Yoo In-sik, Kim Yoon-jin</director>
+      <actor>Kim You-jung</actor>
+      <actor>Jinyoung</actor>
+      <actor>Kim Hyun-joo</actor>
+      <actor>Lee Mu-saeng</actor>
+      <actor>Jin Sun-kyu</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225073000 +0000" stop="20261225083600 +0000" channel="korea">
+    <title lang="fa">دروغ بی نقص </title>
+    <title lang="en">The Perfect Lie</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/frvRrn3QclVP76RkBBKEmwcXEaV.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پس از یک قرار دل‌انگیز، جونهو، جراح قلبی با لبخندی بی‌نقص، و جی‌سون، معلم-کتابدار آزاداندیش، شبی خاص را با هم می‌گذرانند. اما فردا در کلانتری با خاطره‌هایی کاملاً متفاوت روبه‌رو می‌شوند و نتیجه‌ای شوکه‌کننده از دروغ‌سنج زندگی‌شان را زیرورو می‌کند.</desc>
+    <sub-title lang="fa">دو چهره</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Baek Jae-young</director>
+      <actor>Yoo Yeon-seok</actor>
+      <actor>Seo Hyun-jin</actor>
+      <actor>Ok Ja-yeon</actor>
+      <actor>Kim Ji-hyun</actor>
+      <actor>Lee Chun-hee</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225090000 +0000" stop="20261225124500 +0000" channel="korea">
+    <title lang="fa">تی‌اکس‌تی موآ کان </title>
+    <title lang="en"> TXT Tubatu MOA Conference</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/fwiU2R0a5r8s6C73BVfTni4lqEy.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/fOCgk2WYU09UOtY2KuzTe84P4ey.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] کنسرتی ویژه و اختصاصی برای MOA به مناسبت هفتمین سالگرد آغاز به کار TOMORROW X TOGETHER؛ با اجرای زنده‌ای پرقدرت از گروه و سولوهای خاصی که استعداد منحصربه‌فرد هر عضو را به نمایش می‌گذارد.</desc>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <actor>Choi Soo-bin</actor>
+      <actor>Choi Yeon-jun</actor>
+      <actor>Choi Beom-gyu</actor>
+      <actor>Kang Tae-hyun</actor>
+      <actor>Huening Kai</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <country lang="fa">ژاپن</country>
+    <category lang="fa">مستند</category>
+    <category lang="fa">موزیکال</category>
+    <star-rating system="IMDB">
+      <value>5.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225123000 +0000" stop="20261225133100 +0000" channel="korea">
+    <title lang="fa">محافظ من</title>
+    <title lang="en">Oh! My Guard</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/jFpUscK4vAj2F6pZH1ZT20cO6sw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/dg4IIruyBEtSgjW5fdXi46xrSzC.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] یک بازیگر اغراق‌کار و احساساتی ناگهان با زنی مرموز روبه‌رو می‌شود که خود را قهرمان یک سریال تلویزیونی می‌داند؛ از این دیدار، عشقی غیرمنتظره و پرآشوب شکل می‌گیرد.</desc>
+    <sub-title lang="fa">سه سال بیرون از زمان</sub-title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Millmill, Seonok</director>
+      <actor>Jung Yong-hwa</actor>
+      <actor>Hong Seung-hee</actor>
+      <actor>Lee Yi-kyung</actor>
+      <actor>Park You-na</actor>
+      <actor>Han Chae-a</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <category lang="fa">فانتزی</category>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225153000 +0000" channel="korea">
+    <title lang="fa">۱۰۰ روز فریب</title>
+    <title lang="en">100 Days of Deception</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
+    <sub-title lang="fa">قسمت شانزدهم</sub-title>
+    <episode-num system="onscreen">S01E16</episode-num>
+    <episode-num system="xmltv_ns">0.15.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Ryu Bo-ri, Yoo In-sik, Kim Yoon-jin</director>
+      <actor>Kim You-jung</actor>
+      <actor>Jinyoung</actor>
+      <actor>Kim Hyun-joo</actor>
+      <actor>Lee Mu-saeng</actor>
+      <actor>Jin Sun-kyu</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225170600 +0000" channel="korea">
+    <title lang="fa">دروغ بی نقص </title>
+    <title lang="en">The Perfect Lie</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/frvRrn3QclVP76RkBBKEmwcXEaV.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پس از یک قرار دل‌انگیز، جونهو، جراح قلبی با لبخندی بی‌نقص، و جی‌سون، معلم-کتابدار آزاداندیش، شبی خاص را با هم می‌گذرانند. اما فردا در کلانتری با خاطره‌هایی کاملاً متفاوت روبه‌رو می‌شوند و نتیجه‌ای شوکه‌کننده از دروغ‌سنج زندگی‌شان را زیرورو می‌کند.</desc>
+    <sub-title lang="fa">بومرنگ</sub-title>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Baek Jae-young</director>
+      <actor>Yoo Yeon-seok</actor>
+      <actor>Seo Hyun-jin</actor>
+      <actor>Ok Ja-yeon</actor>
+      <actor>Kim Ji-hyun</actor>
+      <actor>Lee Chun-hee</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225173000 +0000" stop="20261225191400 +0000" channel="korea">
+    <title lang="fa">معامله بزرگ</title>
+    <title lang="en">Big Deal</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/4wy0J3W2jh47abtSJSqBqiX4Aot.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/xNMCrhjrREzadbJtYjaUA3idPwm.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] در سال ۱۹۹۷ و هم‌زمان با بحران مالی آسیا، شرکت بزرگ سوجوی گوکبو در آستانه ورشکستگی است. این-بوم، مشاور جاه‌طلب یک شرکت سرمایه‌گذاری جهانی، برای تصاحب آن برمی‌گردد و با نقاب نجات‌دهنده به مدیر وفادار شرکت نزدیک می‌شود، اما هرچه بیشتر پیش می‌رود، سرنوشت غیرمنتظره‌ای در انتظارش است.</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Yoo Hai-jin</actor>
+      <actor>Lee Je-hoon</actor>
+      <actor>Son Hyun-joo</actor>
+      <actor>Choi Young-jun</actor>
+      <actor>Byron Mann</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <star-rating system="IMDB">
+      <value>6.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225203000 +0000" stop="20261225213100 +0000" channel="korea">
+    <title lang="fa">محافظ من</title>
+    <title lang="en">Oh! My Guard</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/jFpUscK4vAj2F6pZH1ZT20cO6sw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/dg4IIruyBEtSgjW5fdXi46xrSzC.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] یک بازیگر اغراق‌کار و احساساتی ناگهان با زنی مرموز روبه‌رو می‌شود که خود را قهرمان یک سریال تلویزیونی می‌داند؛ از این دیدار، عشقی غیرمنتظره و پرآشوب شکل می‌گیرد.</desc>
+    <sub-title lang="fa">سه سال بیرون از زمان</sub-title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Millmill, Seonok</director>
+      <actor>Jung Yong-hwa</actor>
+      <actor>Hong Seung-hee</actor>
+      <actor>Lee Yi-kyung</actor>
+      <actor>Park You-na</actor>
+      <actor>Han Chae-a</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">علمی-تخیلی</category>
+    <category lang="fa">فانتزی</category>
+  </programme>
+  <programme start="20261225220000 +0000" stop="20261225233000 +0000" channel="korea">
+    <title lang="fa">۱۰۰ روز فریب</title>
+    <title lang="en">100 Days of Deception</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
+    <sub-title lang="fa">قسمت شانزدهم</sub-title>
+    <episode-num system="onscreen">S01E16</episode-num>
+    <episode-num system="xmltv_ns">0.15.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Ryu Bo-ri, Yoo In-sik, Kim Yoon-jin</director>
+      <actor>Kim You-jung</actor>
+      <actor>Jinyoung</actor>
+      <actor>Kim Hyun-joo</actor>
+      <actor>Lee Mu-saeng</actor>
+      <actor>Jin Sun-kyu</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.9/10</value>
     </star-rating>
   </programme>
   <programme start="20261225001500 +0000" stop="20261225003700 +0000" channel="medical">
