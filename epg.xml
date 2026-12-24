@@ -3450,6 +3450,7 @@
   </programme>
   <programme start="20261225141500 +0000" stop="20261225151500 +0000" channel="cinema">
     <title lang="fa">—</title>
+    <icon src="https://image.tmdb.org/t/p/w500/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس]</desc>
     <rating>
       <value>1.0</value>
@@ -7123,6 +7124,7 @@
   </programme>
   <programme start="20261226021500 +0000" stop="20261226031500 +0000" channel="cinema">
     <title lang="fa">—</title>
+    <icon src="https://image.tmdb.org/t/p/w500/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس]</desc>
     <rating>
       <value>1.0</value>
